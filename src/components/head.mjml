@@ -1,0 +1,178 @@
+<mj-head>
+  <mj-breakpoint width="480px" />
+
+  <mj-attributes>
+    <mj-all font-family="Arial, Helvetica, sans-serif" />
+    <!-- Body 16/24, Regular, Ink -->
+    <mj-text
+      font-size="16px"
+      line-height="24px"
+      font-weight="400"
+      color="#171717"
+      padding="0"
+    />
+    <!-- btn-primary -->
+    <mj-button
+      name="btn-primary"
+      align="center"
+      font-family="Arial, Helvetica, sans-serif"
+      font-size="16px"
+      font-weight="400"
+      line-height="24px"
+      background-color="#324734"
+      color="#FFFFFF"
+      border-radius="20px"
+      inner-padding="12px 24px"
+      padding="0"
+      css-class="btn-primary t-body"
+    />
+    <!-- btn-text -->
+    <mj-class
+      name="btn-text"
+      align="center"
+      font-family="Arial, Helvetica, sans-serif"
+      font-size="16px"
+      font-weight="400"
+      line-height="24px"
+      color="#324734"
+      border-radius="20px"
+      inner-padding="12px 24px"
+      padding="0"
+      text-decoration:
+      none;
+      css-class="btn-text t-body"
+    />
+    <!-- Секции, колонки и разделители -->
+    <mj-section background-color="#FFFFFF" padding="0" />
+    <mj-class name="block-box" padding="32px 24px" />
+    <mj-column padding="0" />
+    <mj-image padding="0" />
+    <mj-divider border-color="#DEDEDE" border-width="1px" padding="0" />
+  </mj-attributes>
+
+  <mj-style inline="inline">
+    .h1 { font-family: Arial, Helvetica, sans-serif; font-size: 36px;
+    line-height: 44px; font-weight: 400; } .h2 { font-family: Arial, Helvetica,
+    sans-serif; font-size: 30px; line-height: 38px; font-weight: 400; } .h3 {
+    font-family: Arial, Helvetica, sans-serif; font-size: 24px; line-height:
+    31px; font-weight: 400; } .h4 { font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px; line-height: 25px; font-weight: 400; } .t-body {
+    font-family: Arial, Helvetica, sans-serif; font-size: 16px; line-height:
+    24px; font-weight: 400; } .t-body-sm { font-family: Arial, Helvetica,
+    sans-serif; font-size: 14px; line-height: 21px; font-weight: 400; }
+    .t-caption { font-family: Arial, Helvetica, sans-serif; font-size: 12px;
+    line-height: 17px; font-weight: 400; } .t-eyebrow { font-family: Arial,
+    Helvetica, sans-serif; font-size: 11px; line-height: 15px; font-weight: 400;
+    letter-spacing: 0.04em; text-transform: uppercase; } .t-footer {
+    font-family: Arial, Helvetica, sans-serif; font-size: 10px; line-height:
+    14px; font-weight: 400; } .c-white { color: #f8f7f4 !important; } .c-ink {
+    color: #171717 !important; } .c-secondary { color: #666666 !important; }
+    .c-green { color: #4b574d !important; } .c-amber { color: #ea5734
+    !important; } .card-border { border: 1px solid #dedede; }
+  </mj-style>
+
+  <mj-style>
+    @media only screen and (max-width: 480px) { .h1, .h1 div { font-size: 30px
+    !important; line-height: 38px !important; } .h2, .h2 div { font-size: 24px
+    !important; line-height: 31px !important; } .h3, .h3 div { font-size: 24px
+    !important; line-height: 31px !important; } .h4, .h4 div { font-size: 18px
+    !important; line-height: 25px !important; } }
+  </mj-style>
+
+  <mj-style>
+    .btn-primary table:hover, .btn-primary td:hover, .btn-primary a:hover {
+    background-color: #4b574d !important; border-radius: 20px !important; }
+    .btn-text a { display: inline-block; padding: 12px 24px; border-radius:
+    20px; color: #324734; text-decoration: none; } .btn-text a:hover { color:
+    #4b574d !important; } .btn-clean { padding: 0px 0px 32px !important;
+    max-width: 600px !important; } @media only screen and (max-width: 480px) {
+    .btn-primary, .btn-primary table, .btn-primary td, .btn-primary a,
+    .btn-text, .btn-text > div, .btn-text a { width: 100% !important; max-width:
+    100% !important; box-sizing: border-box !important; text-decoration: none;
+    color: #4b574d; } .btn-primary a, .btn-text a { display: block !important;
+    text-align: center !important; } .btn-clean { padding: 0px 16px 24px
+    !important; max-width: 480px !important; } }
+  </mj-style>
+
+  <mj-style>
+    a[x-apple-data-detectors], u + #body a, #MessageViewBody a { color: inherit
+    !important; text-decoration: none !important; font-size: inherit !important;
+    font-family: inherit !important; font-weight: inherit !important;
+    line-height: inherit !important; } .block-box > table > tbody > tr > td {
+    padding: 32px 24px !important; } .block-box .mj-column-per-100 > table >
+    tbody > tr > table > tbody > tr:not(:last-child) { padding-bottom: 24px
+    !important; } .hero-avatar img { width: 50px !important; height: 50px
+    !important; border: 1px solid #ea5734 !important; border-radius: 999px
+    !important; box-sizing: border-box !important; } .card-grid { width: 100%
+    !important; padding: 0 16px 32px 16px !important; box-sizing: border-box
+    !important; } .full-text { min-height: 109px; } @media only screen and
+    (max-width: 480px) { .block-box > table > tbody > tr > td { padding: 24px
+    16px !important; } .block-box .mj-column-per-100 > table > tbody > tr >
+    table > tbody > tr:not(:last-child) { padding-bottom: 16px !important; }
+    .card-col { display: block !important; width: 100% !important; } .card-grid
+    { width: 100% !important; padding: 0 8px 24px 8px !important; box-sizing:
+    border-box !important; } .full-text { height: 100% !important; min-height:
+    auto !important; } }
+  </mj-style>
+
+  <mj-style>
+    .img-300 table, .img-300 img { width: 100% !important; height: 300px
+    !important; object-fit: cover !important; border-radius: 12px !important; }
+    .img-200 table, .img-200 img { width: 100% !important; height: 200px
+    !important; object-fit: cover !important; border-radius: 12px !important; }
+    .img-card table, .img-card img { width: 100% !important; height: 205px
+    !important; object-fit: cover !important; border-radius: 12px !important; }
+    @media only screen and (max-width: 480px) { .img-300 table, .img-300 img {
+    width: 100% !important; height: 200px !important; object-fit: cover
+    !important; border-radius: 12px !important; } .img-card table, .img-card img
+    { width: 100% !important; height: 265px !important; object-fit: cover
+    !important; border-radius: 12px !important; } }
+  </mj-style>
+
+  <mj-style>
+    .list-thumb-cell { width: auto !important; vertical-align: middle
+    !important; text-align: center !important; } .list-content-cell {
+    vertical-align: middle !important; text-align: left !important; }
+    .card--cover .list-thumb-cell { padding: 24px 0 24px 24px !important;
+    height: 100% !important; } .card--cover .list-content-cell { width: auto
+    !important; max-width: 240px !important; min-width: 220px !important; }
+    .card--cover .list-thumb-cell img { display: inline-block !important;
+    min-width: 120px !important; max-width: 220px !important; width: 100%
+    !important; height: auto !important; min-height: 231px !important;
+    object-fit: cover !important; object-position: center center !important;
+    border-radius: 8px !important; } .card--contain .list-thumb-cell { padding:
+    24px 0 24px 24px !important; } .card--contain .list-thumb-cell img {
+    display: inline-block !important; min-width: 120px !important; max-height:
+    220px !important; width: auto !important; height: auto !important;
+    object-fit: contain !important; object-position: center center !important;
+    border-radius: 8px !important; } @media only screen and (max-width: 480px) {
+    .list-thumb-cell, .list-content-cell { display: block !important; width:
+    100% !important; box-sizing: border-box !important; } .list-content-cell {
+    padding: 16px !important; } .list-content-cell a { display: block
+    !important; width: 100% !important; box-sizing: border-box !important; }
+    .card--cover .list-thumb-cell { max-width: 100% !important; padding: 16px
+    16px 0 16px !important; height: 200px !important; } .card--cover
+    .list-content-cell { max-width: 100% !important; } .card--cover
+    .list-thumb-cell img { display: block !important; width: 100% !important;
+    max-width: 100% !important; max-height: 100% !important; min-height: auto
+    !important; height: auto !important; object-fit: cover !important; }
+    .card--contain .list-thumb-cell { padding: 16px 16px 0 16px !important;
+    height: 200px !important; } .card--contain .list-thumb-cell img { display:
+    block !important; margin: 0 auto !important; width: auto !important;
+    max-width: 100% !important; max-height: 100% !important; height: auto
+    !important; object-fit: contain !important; } }
+  </mj-style>
+
+  <mj-style>
+    @media only screen and (max-width: 480px) { .product-card-section { padding:
+    0 16px 24px 16px !important; } .product-price-row, .product-cta-row {
+    display: block !important; width: 100% !important; } .product-price-cell,
+    .product-cta-cell { display: block !important; width: 100% !important;
+    text-align: left !important; box-sizing: border-box !important; }
+    .product-price-cell { margin-bottom: 16px !important; } .product-price-inner
+    { width: 100% !important; } .product-price-value-cell { text-align: right
+    !important; white-space: nowrap !important; } .product-cta-cell a { display:
+    block !important; width: 100% !important; box-sizing: border-box !important;
+    } }
+  </mj-style>
+</mj-head>

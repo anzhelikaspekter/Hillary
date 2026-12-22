@@ -1,0 +1,851 @@
+<mjml>
+  <mj-include path="../../components/head.mjml" />
+
+  <mj-body background-color="#FFFFFF" width="600px">
+    <!-- Header -->
+    <mj-include path="../../components/header.mjml" />
+    <!-- Hero -->
+    <mj-section
+      mj-class="block-box"
+      css-class="block-box"
+      background-color="#F8F7F4"
+    >
+      <mj-column width="100%">
+        <mj-image
+          src="../../../assets/banners/nurture-hero-1.png"
+          alt="Сироватка та крем HiLLARY Cosmetics на світлому камені"
+          width="552px"
+          height="300px"
+          border-radius="12px"
+          css-class="img-300"
+          padding-top="0"
+          padding-bottom="24px"
+        />
+
+        <mj-text
+          align="center"
+          color="#4B574D"
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="36px"
+          font-weight="400"
+          line-height="44px"
+          css-class="h1"
+          font-style="italic"
+          padding-top="0"
+          padding-bottom="16px"
+        >
+          Сироватка чи крем?
+        </mj-text>
+
+        <mj-text
+          align="center"
+          color="#171717"
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="16px"
+          font-weight="400"
+          line-height="24px"
+          css-class="t-body"
+          padding-top="0"
+        >
+          Не обирайте щось одне замість іншого. У кожного засобу своя роль, тому разом вони працюють точніше: сироватка закриває прицільний запит, а крем утримує комфорт.
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <!-- Products -->
+    <mj-section
+      mj-class="block-box"
+      css-class="block-box"
+      background-color="#F1ECE6"
+    >
+      <mj-column width="100%">
+        <mj-text
+          align="center"
+          color="#4B574D"
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="30px"
+          font-weight="400"
+          line-height="38px"
+          css-class="h2"
+          padding-top="0"
+          padding-bottom="24px"
+        >
+          Два засоби, різні задачі
+        </mj-text>
+      </mj-column>
+
+      <mj-column width="50%" padding="4px" css-class="card-col">
+        <mj-text padding="0">
+          <table
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="100%"
+            style="
+              background-color: #ffffff;
+              border: 1px solid #dedede;
+              border-radius: 12px;
+              border-collapse: separate;
+              overflow: hidden;
+            "
+          >
+            <tr>
+              <td style="padding: 0; font-size: 0; line-height: 0">
+                <img
+                  src="../../../assets/products/nurture-product-1.png"
+                  alt="Сироватка у флаконі з піпеткою HiLLARY"
+                  width="260"
+                  height="200"
+                  style="
+                    display: block;
+                    width: 100%;
+                    height: 205px;
+                    object-fit: cover;
+                    border-radius: 12px 12px 0 0;
+                  "
+                  css-class="img-card"
+                />
+              </td>
+            </tr>
+            <tr>
+              <td
+                valign="top"
+                style="padding: 24px; font-family: Helvetica, Arial, sans-serif"
+              >
+                <div
+                  style="
+                    font-size: 18px;
+                    font-weight: 400;
+                    line-height: 25px;
+                    color: #171717;
+                    padding-bottom: 8px;
+                  "
+                >
+                  Сироватка
+                </div>
+                <div
+                  style="
+                    font-size: 14px;
+                    font-weight: 400;
+                    line-height: 21px;
+                    color: #171717;
+                  "
+                >
+                  Концентрована формула під конкретний стан шкіри: зволоження, рівний тон, заспокоєння або антивіковий догляд.
+                </div>
+              </td>
+            </tr>
+          </table>
+        </mj-text>
+      </mj-column>
+
+      <mj-column width="50%" padding="4px" css-class="card-col">
+        <mj-text padding="0">
+          <table
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="100%"
+            style="
+              background-color: #ffffff;
+              border: 1px solid #dedede;
+              border-radius: 12px;
+              border-collapse: separate;
+              overflow: hidden;
+            "
+          >
+            <tr>
+              <td style="padding: 0; font-size: 0; line-height: 0">
+                <img
+                  src="../../../assets/products/nurture-product-2.png"
+                  alt="Крем для обличчя у баночці HiLLARY"
+                  width="260"
+                  height="200"
+                  style="
+                    display: block;
+                    width: 100%;
+                    height: 205px;
+                    object-fit: cover;
+                    border-radius: 12px 12px 0 0;
+                  "
+                  css-class="img-card"
+                />
+              </td>
+            </tr>
+            <tr>
+              <td
+                valign="top"
+                style="padding: 24px; font-family: Helvetica, Arial, sans-serif"
+              >
+                <div
+                  style="
+                    font-size: 18px;
+                    font-weight: 400;
+                    line-height: 25px;
+                    color: #171717;
+                    padding-bottom: 8px;
+                  "
+                >
+                  Крем
+                </div>
+                <div
+                  style="
+                    font-size: 14px;
+                    font-weight: 400;
+                    line-height: 21px;
+                    color: #171717;
+                    height: 126px;
+                  "
+                  class="full-text"
+                >
+                  Підтримує зволоженість, зменшує втрату вологи та допомагає захисному бар'єру шкіри.
+                </div>
+              </td>
+            </tr>
+          </table>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <!-- Quote -->
+    <mj-section
+      mj-class="block-box"
+      css-class="block-box"
+      background-color="#4B574D"
+    >
+      <mj-column width="100%">
+        <mj-text
+          align="center"
+          color="#F8F7F4"
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="18px"
+          font-weight="400"
+          line-height="25px"
+          css-class="h4"
+        >
+          Сироватка та крем не конкурують між собою, а доповнюють один одного.
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <!-- Steps -->
+    <mj-section
+      mj-class="block-box"
+      css-class="block-box"
+      background-color="#F8F7F4"
+    >
+      <mj-column width="100%">
+        <mj-text
+          align="center"
+          color="#4B574D"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="30px"
+          font-weight="400"
+          line-height="38px"
+          css-class="h2"
+          padding-top="0"
+          padding-bottom="8px"
+        >
+          Як поєднувати їх у догляді
+        </mj-text>
+
+        <mj-text
+          align="center"
+          color="#171717"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="16px"
+          font-weight="400"
+          line-height="24px"
+          css-class="t-body"
+          padding-top="0"
+          padding-bottom="24px"
+        >
+          Послідовність на щодень:
+        </mj-text>
+
+        <mj-text padding="0">
+          <table
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="100%"
+          >
+            <tr>
+              <td style="padding-bottom: 8px">
+                <table
+                  role="presentation"
+                  cellpadding="0"
+                  cellspacing="0"
+                  border="0"
+                  width="100%"
+                  style="
+                    background-color: #ffffff;
+                    border: 1px solid #dedede;
+                    border-radius: 12px;
+                    border-collapse: separate;
+                  "
+                >
+                  <tr>
+                    <td
+                      valign="top"
+                      width="50"
+                      style="padding: 16px 0 16px 16px; width: 50px"
+                    >
+                      <table
+                        role="presentation"
+                        cellpadding="0"
+                        cellspacing="0"
+                        border="0"
+                        width="50"
+                        height="50"
+                        style="
+                          width: 50px;
+                          height: 50px;
+                          background-color: #ea5734;
+                          border-radius: 8px;
+                          border-collapse: separate;
+                        "
+                      >
+                        <tr>
+                          <td
+                            align="center"
+                            valign="middle"
+                            style="
+                              font-family: Helvetica, Arial, sans-serif;
+                              font-size: 18px;
+                              font-weight: 400;
+                              line-height: 25px;
+                              color: #f1ece6;
+                              text-align: center;
+                            "
+                            css-class="h3"
+                          >
+                            01
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                    <td
+                      valign="top"
+                      style="
+                        padding: 16px;
+                        font-family: Helvetica, Arial, sans-serif;
+                      "
+                    >
+                      <div
+                        style="
+                          font-size: 18px;
+                          font-weight: 400;
+                          line-height: 25px;
+                          color: #171717;
+                          margin: 0 0 4px 0;
+                        "
+                        css-class="h3"
+                      >
+                        Очищення
+                      </div>
+                      <div
+                        style="
+                          font-size: 16px;
+                          font-weight: 400;
+                          line-height: 24px;
+                          color: #171717;
+                          margin: 0;
+                        "
+                        css-class="t-body"
+                      >
+                        Змийте забруднення, щоб підготувати шкіру до наступних кроків.
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding-bottom: 8px">
+                <table
+                  role="presentation"
+                  cellpadding="0"
+                  cellspacing="0"
+                  border="0"
+                  width="100%"
+                  style="
+                    background-color: #ffffff;
+                    border: 1px solid #dedede;
+                    border-radius: 12px;
+                    border-collapse: separate;
+                  "
+                >
+                  <tr>
+                    <td
+                      valign="top"
+                      width="50"
+                      style="padding: 16px 0 16px 16px; width: 50px"
+                    >
+                      <table
+                        role="presentation"
+                        cellpadding="0"
+                        cellspacing="0"
+                        border="0"
+                        width="50"
+                        height="50"
+                        style="
+                          width: 50px;
+                          height: 50px;
+                          background-color: #ea5734;
+                          border-radius: 8px;
+                          border-collapse: separate;
+                        "
+                      >
+                        <tr>
+                          <td
+                            align="center"
+                            valign="middle"
+                            style="
+                              font-family: Helvetica, Arial, sans-serif;
+                              font-size: 18px;
+                              font-weight: 400;
+                              line-height: 25px;
+                              color: #f1ece6;
+                              text-align: center;
+                            "
+                            css-class="h3"
+                          >
+                            02
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                    <td
+                      valign="top"
+                      style="
+                        padding: 16px;
+                        font-family: Helvetica, Arial, sans-serif;
+                      "
+                    >
+                      <div
+                        style="
+                          font-size: 18px;
+                          font-weight: 400;
+                          line-height: 25px;
+                          color: #171717;
+                          margin: 0 0 4px 0;
+                        "
+                        css-class="h3"
+                      >
+                        Тонізація
+                      </div>
+                      <div
+                        style="
+                          font-size: 16px;
+                          font-weight: 400;
+                          line-height: 24px;
+                          color: #171717;
+                          margin: 0;
+                        "
+                        css-class="t-body"
+                      >
+                        Нанесіть тонер під стан шкіри.
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding-bottom: 8px">
+                <table
+                  role="presentation"
+                  cellpadding="0"
+                  cellspacing="0"
+                  border="0"
+                  width="100%"
+                  style="
+                    background-color: #ffffff;
+                    border: 1px solid #dedede;
+                    border-radius: 12px;
+                    border-collapse: separate;
+                  "
+                >
+                  <tr>
+                    <td
+                      valign="top"
+                      width="50"
+                      style="padding: 16px 0 16px 16px; width: 50px"
+                    >
+                      <table
+                        role="presentation"
+                        cellpadding="0"
+                        cellspacing="0"
+                        border="0"
+                        width="50"
+                        height="50"
+                        style="
+                          width: 50px;
+                          height: 50px;
+                          background-color: #ea5734;
+                          border-radius: 8px;
+                          border-collapse: separate;
+                        "
+                      >
+                        <tr>
+                          <td
+                            align="center"
+                            valign="middle"
+                            style="
+                              font-family: Helvetica, Arial, sans-serif;
+                              font-size: 18px;
+                              font-weight: 400;
+                              line-height: 25px;
+                              color: #f1ece6;
+                              text-align: center;
+                            "
+                            css-class="h3"
+                          >
+                            03
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                    <td
+                      valign="top"
+                      style="
+                        padding: 16px;
+                        font-family: Helvetica, Arial, sans-serif;
+                      "
+                    >
+                      <div
+                        style="
+                          font-size: 18px;
+                          font-weight: 400;
+                          line-height: 25px;
+                          color: #171717;
+                          margin: 0 0 4px 0;
+                        "
+                        css-class="h3"
+                      >
+                        Сироватка
+                      </div>
+                      <div
+                        style="
+                          font-size: 16px;
+                          font-weight: 400;
+                          line-height: 24px;
+                          color: #171717;
+                          margin: 0;
+                        "
+                        css-class="t-body"
+                      >
+                        Розподіліть кілька крапель легкими рухами.
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding-bottom: 0">
+                <table
+                  role="presentation"
+                  cellpadding="0"
+                  cellspacing="0"
+                  border="0"
+                  width="100%"
+                  style="
+                    background-color: #ffffff;
+                    border: 1px solid #dedede;
+                    border-radius: 12px;
+                    border-collapse: separate;
+                  "
+                >
+                  <tr>
+                    <td
+                      valign="top"
+                      width="50"
+                      style="padding: 16px 0 16px 16px; width: 50px"
+                    >
+                      <table
+                        role="presentation"
+                        cellpadding="0"
+                        cellspacing="0"
+                        border="0"
+                        width="50"
+                        height="50"
+                        style="
+                          width: 50px;
+                          height: 50px;
+                          background-color: #ea5734;
+                          border-radius: 8px;
+                          border-collapse: separate;
+                        "
+                      >
+                        <tr>
+                          <td
+                            align="center"
+                            valign="middle"
+                            style="
+                              font-family: Helvetica, Arial, sans-serif;
+                              font-size: 18px;
+                              font-weight: 400;
+                              line-height: 25px;
+                              color: #f1ece6;
+                              text-align: center;
+                            "
+                            css-class="h3"
+                          >
+                            04
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                    <td
+                      valign="top"
+                      style="
+                        padding: 16px;
+                        font-family: Helvetica, Arial, sans-serif;
+                      "
+                    >
+                      <div
+                        style="
+                          font-size: 18px;
+                          font-weight: 400;
+                          line-height: 25px;
+                          color: #171717;
+                          margin: 0 0 4px 0;
+                        "
+                        css-class="h3"
+                      >
+                        Крем
+                      </div>
+                      <div
+                        style="
+                          font-size: 16px;
+                          font-weight: 400;
+                          line-height: 24px;
+                          color: #171717;
+                          margin: 0;
+                        "
+                        css-class="t-body"
+                      >
+                        Зафіксуйте догляд, щоб шкіра залишалася м'якою та зволоженою.
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </mj-text>
+
+        <mj-text
+          align="left"
+          color="#171717"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="16px"
+          font-weight="400"
+          line-height="24px"
+          css-class="t-body"
+          font-style="italic"
+          padding-top="24px"
+          padding-bottom="0"
+        >
+          Уранці не забувайте про сонцезахист.
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <!-- Info -->
+    <mj-section padding="0" background-color="#F8F7F4">
+      <mj-column width="100%" padding="0">
+        <mj-image
+          src="../../../assets/banners/nurture-banner-3.png"
+          alt="Текстура крему та крапля сироватки HiLLARY"
+          width="600px"
+          height="300px"
+          border-radius="0px !important"
+          css-class="img-300"
+          padding="0"
+        />
+      </mj-column>
+
+      <mj-column width="100%" mj-class="block-box" css-class="block-box">
+        <mj-text
+          align="center"
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="30px"
+          font-weight="400"
+          line-height="38px"
+          color="#4B574D"
+          css-class="h3"
+          padding-top="0"
+          padding-bottom="16px"
+        >
+          Не знаєте, яку сироватку взяти?
+        </mj-text>
+
+        <mj-text
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="16px"
+          font-weight="400"
+          line-height="24px"
+          color="#171717"
+          css-class="t-body"
+          padding-top="0"
+          padding-bottom="16px"
+        >
+          Орієнтуйтеся на те, чого бракує шкірі зараз:
+        </mj-text>
+
+        <mj-text padding="0 0 8px 0">
+          <table
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="100%"
+            style="
+              background-color: #ffffff;
+              border: 1px solid #dedede;
+              border-radius: 8px;
+              border-collapse: separate;
+            "
+          >
+            <tr>
+              <td
+                style="
+                  padding: 12px 16px;
+                  font-family: Helvetica, Arial, sans-serif;
+                  font-size: 16px;
+                  line-height: 24px;
+                  color: #171717;
+                "
+              >
+                <strong style="font-weight: 700">Для зволоження:</strong> формули з гіалуроновою кислотою.
+              </td>
+            </tr>
+          </table>
+        </mj-text>
+
+        <mj-text padding="0 0 8px 0">
+          <table
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="100%"
+            style="
+              background-color: #ffffff;
+              border: 1px solid #dedede;
+              border-radius: 8px;
+              border-collapse: separate;
+            "
+          >
+            <tr>
+              <td
+                style="
+                  padding: 12px 16px;
+                  font-family: Helvetica, Arial, sans-serif;
+                  font-size: 16px;
+                  line-height: 24px;
+                  color: #171717;
+                "
+              >
+                <strong style="font-weight: 700">Для заспокоєння:</strong> засоби з центелою.
+              </td>
+            </tr>
+          </table>
+        </mj-text>
+
+        <mj-text padding="0 0 0 0">
+          <table
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="100%"
+            style="
+              background-color: #ffffff;
+              border: 1px solid #dedede;
+              border-radius: 8px;
+              border-collapse: separate;
+            "
+          >
+            <tr>
+              <td
+                style="
+                  padding: 12px 16px;
+                  font-family: Helvetica, Arial, sans-serif;
+                  font-size: 16px;
+                  line-height: 24px;
+                  color: #171717;
+                "
+              >
+                <strong style="font-weight: 700">Для вирівнювання тону:</strong> варіанти з вітаміном С.
+              </td>
+            </tr>
+          </table>
+        </mj-text>
+
+        <mj-text
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="14px"
+          font-weight="400"
+          line-height="17px"
+          color="#666666"
+          css-class="t-body-sm"
+          padding-top="16px"
+          padding-bottom="0"
+        >
+          Дивіться на склад і реакцію своєї шкіри, а не лише на назву.
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <!-- CTA -->
+    <mj-section
+      mj-class="block-box"
+      css-class="block-box"
+      background-color="#F1ECE6"
+    >
+      <mj-column width="100%">
+        <mj-text
+          align="center"
+          color="#4B574D"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="30px"
+          font-weight="400"
+          line-height="38px"
+          css-class="h2"
+          padding-top="0"
+          padding-bottom="16px"
+        >
+          Підберіть сироватку під свій догляд
+        </mj-text>
+
+        <mj-text
+          align="center"
+          color="#171717"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="16px"
+          font-weight="400"
+          line-height="24px"
+          css-class="t-body"
+          padding-top="0"
+          padding-bottom="24px"
+        >
+          У каталозі HiLLARY є сироватки під різні стани шкіри, тож легко зібрати пару до вашого крему.
+        </mj-text>
+
+        <mj-button
+          href="#/catalog/serums?utm_content=nurture_1_serum_cta"
+          css-class="btn-primary"
+        >
+          Відкрити каталог
+        </mj-button>
+      </mj-column>
+    </mj-section>
+    <!-- Footer -->
+    <mj-include path="../../components/footer.mjml" />
+  </mj-body>
+</mjml>

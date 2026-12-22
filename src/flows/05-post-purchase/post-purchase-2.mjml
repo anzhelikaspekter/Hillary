@@ -1,0 +1,572 @@
+<mjml>
+  <mj-include path="../../components/head.mjml" />
+
+  <mj-body background-color="#FFFFFF" width="600px">
+    <!-- Header -->
+    <mj-include path="../../components/header.mjml" />
+    <!-- Hero -->
+    <mj-section
+      mj-class="block-box"
+      css-class="block-box"
+      background-color="#F8F7F4"
+    >
+      <mj-column width="100%">
+        <mj-image
+          src="../../../assets/banners/post-purchase-hero-1.png"
+          alt="Сироватка Hillary Smart Hyaluronic та крем Hillary VitaSun Daily Defense Cream SPF 50+"
+          width="50px"
+          height="50px"
+          padding="0 0 16px 0"
+          border-radius="999px"
+          css-class="hero-avatar"
+        />
+
+        <mj-text
+          align="center"
+          color="#4B574D"
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="30px"
+          font-weight="400"
+          line-height="38px"
+          css-class="h2"
+          padding-top="0"
+          padding-bottom="16px"
+        >
+          Як вам нові засоби?
+        </mj-text>
+
+        <mj-text
+          align="center"
+          color="#171717"
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="16px"
+          font-weight="400"
+          line-height="24px"
+          css-class="t-body"
+          padding-top="0"
+          padding-bottom="24px"
+        >
+          Минуло два тижні з моменту отримання замовлення HiLLARY. Сподіваємося, ви вже встигли їх спробувати. Поділіться враженнями та розкажіть, чи підійшли вам продукти.
+        </mj-text>
+      </mj-column>
+
+      <mj-column width="100%" padding="0">
+        <mj-text padding="0 0 16px 0">
+          <table
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="100%"
+            style="
+              background-color: #ffffff;
+              border: 1px solid #dedede;
+              border-radius: 12px;
+              border-collapse: separate;
+            "
+          >
+            <tr>
+              <td style="padding: 24px 24px 16px 24px">
+                <img
+                  src="../../../assets/products/post-purchase-product-1.png"
+                  alt="Флакон сироватки Hillary Smart Hyaluronic на травертині"
+                  width="504"
+                  height="300"
+                  css-class="img-300"
+                  style="
+                    display: block;
+                    width: 100%;
+                    max-width: 552px;
+                    height: auto;
+                    max-height: 300px;
+                    object-fit: cover;
+                    border-radius: 8px;
+                    border: 0;
+                  "
+                />
+              </td>
+            </tr>
+
+            <tr>
+              <td
+                class="product-card-body"
+                style="
+                  padding: 0 24px 24px 24px;
+                  font-family: Helvetica, Arial, sans-serif;
+                  color: #171717;
+                "
+              >
+                <div
+                  style="
+                    font-size: 24px;
+                    font-weight: 400;
+                    line-height: 31px;
+                    color: #171717;
+                    padding-top: 0;
+                    padding-bottom: 4px;
+                  "
+                  css-class="h3"
+                >
+                  Hillary Smart Hyaluronic
+                </div>
+                <div
+                  style="
+                    font-size: 12px;
+                    font-weight: 400;
+                    line-height: 17px;
+                    color: #666666;
+                    padding-top: 0;
+                    padding-bottom: 16px;
+                  "
+                  css-class="t-caption"
+                >
+                  Гіалуронова сироватка для обличчя · 30 мл
+                </div>
+
+                <div
+                  style="
+                    font-size: 18px;
+                    font-weight: 700;
+                    line-height: 25px;
+                    color: #171717;
+                    padding-top: 0;
+                    padding-bottom: 8px;
+                  "
+                  css-class="h4"
+                >
+                  Як вам сироватка?
+                </div>
+                <div
+                  style="
+                    font-size: 16px;
+                    font-weight: 400;
+                    line-height: 24px;
+                    color: #171717;
+                    padding-top: 0;
+                    padding-bottom: 24px;
+                  "
+                  css-class="t-body"
+                >
+                  Чи сподобалася текстура? Як відчувається шкіра після нанесення? Чи зручно користуватися нею щодня?
+                </div>
+
+                <table
+                  role="presentation"
+                  cellpadding="0"
+                  cellspacing="0"
+                  border="0"
+                  width="100%"
+                >
+                  <tr>
+                    <td
+                      align="center"
+                      style="
+                        font-family: Helvetica, Arial, sans-serif;
+                        font-size: 16px;
+                        font-weight: 700;
+                        line-height: 24px;
+                        color: #171717;
+                        padding-top: 0;
+                        padding-bottom: 16px;
+                      "
+                    >
+                      Оцініть продукт
+                    </td>
+                  </tr>
+
+                  <tr>
+                    <td align="center" style="padding-bottom: 24px">
+                      <table
+                        role="presentation"
+                        cellpadding="0"
+                        cellspacing="0"
+                        border="0"
+                      >
+                        <tr>
+                          <td style="padding: 0 4px">
+                            <a
+                              href="#/product/smart-hyaluronic?rating=1&amp;utm_content=review_star_1&amp;utm_term=smart_hyaluronic"
+                              aria-label="Оцінка 1 з 5"
+                              style="
+                                font-family: Helvetica, Arial, sans-serif;
+                                font-size: 24px;
+                                line-height: 24px;
+                                color: #ea5734;
+                                text-decoration: none;
+                              "
+                            >
+                              &#9734;
+                            </a>
+                          </td>
+                          <td style="padding: 0 4px">
+                            <a
+                              href="#/product/smart-hyaluronic?rating=2&amp;utm_content=review_star_2&amp;utm_term=smart_hyaluronic"
+                              aria-label="Оцінка 2 з 5"
+                              style="
+                                font-family: Helvetica, Arial, sans-serif;
+                                font-size: 24px;
+                                line-height: 24px;
+                                color: #ea5734;
+                                text-decoration: none;
+                              "
+                            >
+                              &#9734;
+                            </a>
+                          </td>
+                          <td style="padding: 0 4px">
+                            <a
+                              href="#/product/smart-hyaluronic?rating=3&amp;utm_content=review_star_3&amp;utm_term=smart_hyaluronic"
+                              aria-label="Оцінка 3 з 5"
+                              style="
+                                font-family: Helvetica, Arial, sans-serif;
+                                font-size: 24px;
+                                line-height: 24px;
+                                color: #ea5734;
+                                text-decoration: none;
+                              "
+                            >
+                              &#9734;
+                            </a>
+                          </td>
+                          <td style="padding: 0 4px">
+                            <a
+                              href="#/product/smart-hyaluronic?rating=4&amp;utm_content=review_star_4&amp;utm_term=smart_hyaluronic"
+                              aria-label="Оцінка 4 з 5"
+                              style="
+                                font-family: Helvetica, Arial, sans-serif;
+                                font-size: 24px;
+                                line-height: 24px;
+                                color: #ea5734;
+                                text-decoration: none;
+                              "
+                            >
+                              &#9734;
+                            </a>
+                          </td>
+                          <td style="padding: 0 4px">
+                            <a
+                              href="#/product/smart-hyaluronic?rating=5&amp;utm_content=review_star_5&amp;utm_term=smart_hyaluronic"
+                              aria-label="Оцінка 5 з 5"
+                              style="
+                                font-family: Helvetica, Arial, sans-serif;
+                                font-size: 24px;
+                                line-height: 24px;
+                                color: #ea5734;
+                                text-decoration: none;
+                              "
+                            >
+                              &#9734;
+                            </a>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td align="center" class="review-cta-btn-cell">
+                      <a
+                        href="#/product/smart-hyaluronic?utm_content=review_card_cta&amp;utm_term=smart_hyaluronic"
+                        style="
+                          display: inline-block;
+                          background-color: #324734;
+                          color: #f1ece6;
+                          font-family: Helvetica, Arial, sans-serif;
+                          font-size: 16px;
+                          font-weight: 400;
+                          line-height: 24px;
+                          text-decoration: none;
+                          padding: 12px 24px;
+                          border-radius: 999px;
+                          text-align: center;
+                          white-space: nowrap;
+                        "
+                      >
+                        Залишити відгук
+                      </a>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </mj-text>
+
+        <mj-text padding="0">
+          <table
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="100%"
+            style="
+              background-color: #ffffff;
+              border: 1px solid #dedede;
+              border-radius: 12px;
+              border-collapse: separate;
+            "
+          >
+            <tr>
+              <td style="padding: 24px 24px 16px 24px">
+                <img
+                  src="../../../assets/products/post-purchase-product-2.png"
+                  alt="Тюбик сонцезахисного крему Hillary VitaSun Daily Defense Cream SPF 50+ на камені"
+                  width="504"
+                  height="300"
+                  css-class="img-300"
+                  style="
+                    display: block;
+                    width: 100%;
+                    max-width: 552px;
+                    height: auto;
+                    max-height: 300px;
+                    object-fit: cover;
+                    border-radius: 8px;
+                    border: 0;
+                  "
+                />
+              </td>
+            </tr>
+
+            <tr>
+              <td
+                class="product-card-body"
+                style="
+                  padding: 0 24px 24px 24px;
+                  font-family: Helvetica, Arial, sans-serif;
+                  color: #171717;
+                "
+              >
+                <div
+                  style="
+                    font-size: 24px;
+                    font-weight: 400;
+                    line-height: 31px;
+                    color: #171717;
+                    padding-top: 0;
+                    padding-bottom: 4px;
+                  "
+                  css-class="h3"
+                >
+                  Hillary VitaSun Daily Defense Cream SPF 50+
+                </div>
+                <div
+                  style="
+                    font-size: 12px;
+                    font-weight: 400;
+                    line-height: 17px;
+                    color: #666666;
+                    padding-top: 0;
+                    padding-bottom: 16px;
+                  "
+                  css-class="t-caption"
+                >
+                  Сонцезахисний крем для обличчя · 50 мл
+                </div>
+
+                <div
+                  style="
+                    font-size: 18px;
+                    font-weight: 700;
+                    line-height: 25px;
+                    color: #171717;
+                    padding-top: 0;
+                    padding-bottom: 8px;
+                  "
+                  css-class="h4"
+                >
+                  А як вам сонцезахисний крем?
+                </div>
+                <div
+                  style="
+                    font-size: 16px;
+                    font-weight: 400;
+                    line-height: 24px;
+                    color: #171717;
+                    padding-top: 0;
+                    padding-bottom: 24px;
+                  "
+                  css-class="t-body"
+                >
+                  Чи легко він лягає на шкіру? Як поводиться протягом дня? Чи підходить текстура і чи комфортно наносити його під макіяж?
+                </div>
+
+                <table
+                  role="presentation"
+                  cellpadding="0"
+                  cellspacing="0"
+                  border="0"
+                  width="100%"
+                >
+                  <tr>
+                    <td
+                      align="center"
+                      style="
+                        font-family: Helvetica, Arial, sans-serif;
+                        font-size: 16px;
+                        font-weight: 700;
+                        line-height: 24px;
+                        color: #171717;
+                        padding-top: 0;
+                        padding-bottom: 16px;
+                      "
+                    >
+                      Оцініть продукт
+                    </td>
+                  </tr>
+                  <tr>
+                    <td align="center" style="padding-bottom: 24px">
+                      <table
+                        role="presentation"
+                        cellpadding="0"
+                        cellspacing="0"
+                        border="0"
+                      >
+                        <tr>
+                          <td style="padding: 0 4px">
+                            <a
+                              href="#/catalog/vitasun-spf50?rating=1&amp;utm_content=post_purchase_2_vitasun_star_1"
+                              aria-label="Оцінка 1 з 5"
+                              style="
+                                font-family: Helvetica, Arial, sans-serif;
+                                font-size: 24px;
+                                line-height: 24px;
+                                color: #ea5734;
+                                text-decoration: none;
+                              "
+                            >
+                              &#9734;
+                            </a>
+                          </td>
+                          <td style="padding: 0 4px">
+                            <a
+                              href="#/catalog/vitasun-spf50?rating=2&amp;utm_content=post_purchase_2_vitasun_star_2"
+                              aria-label="Оцінка 2 з 5"
+                              style="
+                                font-family: Helvetica, Arial, sans-serif;
+                                font-size: 24px;
+                                line-height: 24px;
+                                color: #ea5734;
+                                text-decoration: none;
+                              "
+                            >
+                              &#9734;
+                            </a>
+                          </td>
+                          <td style="padding: 0 4px">
+                            <a
+                              href="#/catalog/vitasun-spf50?rating=3&amp;utm_content=post_purchase_2_vitasun_star_3"
+                              aria-label="Оцінка 3 з 5"
+                              style="
+                                font-family: Helvetica, Arial, sans-serif;
+                                font-size: 24px;
+                                line-height: 24px;
+                                color: #ea5734;
+                                text-decoration: none;
+                              "
+                            >
+                              &#9734;
+                            </a>
+                          </td>
+                          <td style="padding: 0 4px">
+                            <a
+                              href="#/catalog/vitasun-spf50?rating=4&amp;utm_content=post_purchase_2_vitasun_star_4"
+                              aria-label="Оцінка 4 з 5"
+                              style="
+                                font-family: Helvetica, Arial, sans-serif;
+                                font-size: 24px;
+                                line-height: 24px;
+                                color: #ea5734;
+                                text-decoration: none;
+                              "
+                            >
+                              &#9734;
+                            </a>
+                          </td>
+                          <td style="padding: 0 4px">
+                            <a
+                              href="#/catalog/vitasun-spf50?rating=5&amp;utm_content=post_purchase_2_vitasun_star_5"
+                              aria-label="Оцінка 5 з 5"
+                              style="
+                                font-family: Helvetica, Arial, sans-serif;
+                                font-size: 24px;
+                                line-height: 24px;
+                                color: #ea5734;
+                                text-decoration: none;
+                              "
+                            >
+                              &#9734;
+                            </a>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td align="center" class="review-cta-btn-cell">
+                      <a
+                        href="#/catalog/vitasun-spf50#reviews?utm_content=post_purchase_2_vitasun_review_cta"
+                        style="
+                          display: inline-block;
+                          background-color: #324734;
+                          color: #f1ece6;
+                          font-family: Helvetica, Arial, sans-serif;
+                          font-size: 16px;
+                          font-weight: 400;
+                          line-height: 24px;
+                          text-decoration: none;
+                          padding: 12px 24px;
+                          border-radius: 999px;
+                          text-align: center;
+                          white-space: nowrap;
+                        "
+                      >
+                        Залишити відгук
+                      </a>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <!-- CTA -->
+    <mj-section
+      mj-class="block-box"
+      css-class="block-box"
+      background-color="#F1ECE6"
+    >
+      <mj-column width="100%">
+        <mj-text
+          align="center"
+          color="#4B574D"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="30px"
+          font-weight="400"
+          line-height="38px"
+          css-class="h2"
+          padding-top="0"
+          padding-bottom="16px"
+        >
+          Дякуємо, що обираєте HiLLARY
+        </mj-text>
+
+        <mj-text
+          align="center"
+          color="#171717"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="16px"
+          font-weight="400"
+          line-height="24px"
+          css-class="t-body"
+          padding-top="0"
+        >
+          Ваші відгуки допомагають іншим легше зорієнтуватися у виборі, а нам точніше розуміти ваші очікування.
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <!-- Footer -->
+    <mj-include path="../../components/footer.mjml" />
+  </mj-body>
+</mjml>

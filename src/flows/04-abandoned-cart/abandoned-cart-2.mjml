@@ -1,0 +1,900 @@
+<mjml>
+  <mj-include path="../../components/head.mjml" />
+
+  <mj-body background-color="#FFFFFF" width="600px">
+    <!-- Header -->
+    <mj-include path="../../components/header.mjml" />
+    <!-- Hero -->
+    <mj-section
+      mj-class="block-box"
+      css-class="block-box"
+      background-color="#F8F7F4"
+    >
+      <mj-column width="100%">
+        <mj-text
+          align="center"
+          color="#4B574D"
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="36px"
+          font-weight="400"
+          line-height="44px"
+          css-class="h1"
+          padding-top="0"
+          padding-bottom="16px"
+        >
+          Ще трохи про ваш вибір
+        </mj-text>
+
+        <mj-text
+          align="center"
+          color="#171717"
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="16px"
+          font-weight="400"
+          line-height="24px"
+          css-class="t-body"
+          padding-top="0"
+          padding-bottom="24px"
+        >
+          Ви поклали засоби HiLLARY у кошик, але ще не оформили покупку. Підказуємо деталі, щоб простіше було вирішити.
+        </mj-text>
+      </mj-column>
+
+      <mj-column width="100%" padding="0">
+        <mj-text padding="0">
+          <table
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="100%"
+            style="
+              background-color: #ffffff;
+              border: 1px solid #dedede;
+              border-radius: 12px;
+              border-collapse: separate;
+            "
+          >
+            <tr>
+              <td style="padding: 24px 24px 16px 24px">
+                <img
+                  src="../../../assets/products/browse-abandonment-product-3.png"
+                  alt="Сироватка Hillary Pure Hyaluronic на травертині з краплями текстури"
+                  width="504"
+                  height="300"
+                  css-class="img-300"
+                  style="
+                    display: block;
+                    width: 100%;
+                    max-width: 552px;
+                    height: auto;
+                    max-height: 300px;
+                    object-fit: cover;
+                    border-radius: 8px;
+                    border: 0;
+                  "
+                />
+              </td>
+            </tr>
+
+            <tr>
+              <td
+                class="product-card-body"
+                style="
+                  padding: 0 24px 24px 24px;
+                  font-family: Helvetica, Arial, sans-serif;
+                  color: #171717;
+                "
+              >
+                <div
+                  style="
+                    font-size: 24px;
+                    font-weight: 400;
+                    line-height: 31px;
+                    color: #171717;
+                    padding-bottom: 4px;
+                  "
+                  css-class="h3"
+                >
+                  Hillary Pure Hyaluronic
+                </div>
+                <div
+                  style="
+                    font-size: 12px;
+                    font-weight: 400;
+                    line-height: 17px;
+                    color: #666666;
+                    padding-bottom: 16px;
+                  "
+                  css-class="t-caption"
+                >
+                  Гіалуронова зволожувальна сироватка
+                </div>
+
+                <div
+                  style="
+                    font-size: 18px;
+                    font-weight: 700;
+                    line-height: 25px;
+                    color: #171717;
+                    padding-bottom: 8px;
+                  "
+                  css-class="h4"
+                >
+                  Опис продукту
+                </div>
+                <div
+                  style="
+                    font-size: 16px;
+                    font-weight: 400;
+                    line-height: 24px;
+                    color: #171717;
+                    padding-bottom: 16px;
+                  "
+                  css-class="t-body"
+                >
+                  Розробка технологів Hillary Cosmetics для інтенсивного зволоження. Поєднання гіалуронової та поліглутамінової кислот утримує вологу, пом'якшує шкіру та освіжає вигляд.
+                </div>
+
+                <table
+                  role="presentation"
+                  cellpadding="0"
+                  cellspacing="0"
+                  border="0"
+                  width="100%"
+                >
+                  <tr class="product-price-row">
+                    <td
+                      valign="middle"
+                      class="product-price-cell"
+                      style="
+                        font-family: Helvetica, Arial, sans-serif;
+                        color: #171717;
+                      "
+                    >
+                      <table
+                        role="presentation"
+                        cellpadding="0"
+                        cellspacing="0"
+                        border="0"
+                        class="product-price-inner"
+                        style="width: auto"
+                      >
+                        <tr>
+                          <td
+                            valign="middle"
+                            style="
+                              font-size: 16px;
+                              font-weight: 400;
+                              line-height: 24px;
+                              color: #171717;
+                              padding-right: 24px;
+                              white-space: nowrap;
+                            "
+                            css-class="t-body"
+                          >
+                            Ціна
+                          </td>
+                          <td
+                            valign="middle"
+                            class="product-price-value-cell"
+                            style="color: #171717; white-space: nowrap"
+                          >
+                            <span
+                              style="
+                                font-size: 24px;
+                                font-weight: 700;
+                                line-height: 32px;
+                                margin-right: 4px;
+                              "
+                              css-class="h3"
+                            >
+                              726
+                            </span>
+                            <span
+                              style="
+                                font-size: 16px;
+                                font-weight: 700;
+                                line-height: 24px;
+                              "
+                              css-class="t-body"
+                            >
+                              грн
+                            </span>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                    <td align="right" valign="middle" class="product-cta-cell">
+                      <a
+                        href="#/catalog/pure-hyaluronic?utm_content=cart_2_product_cta"
+                        style="
+                          display: inline-block;
+                          background-color: #324734;
+                          color: #f1ece6;
+                          font-family: Helvetica, Arial, sans-serif;
+                          font-size: 16px;
+                          font-weight: 400;
+                          line-height: 24px;
+                          text-decoration: none;
+                          padding: 12px 24px;
+                          border-radius: 999px;
+                          text-align: center;
+                          white-space: nowrap;
+                        "
+                      >
+                        Переглянути продукт
+                      </a>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <!-- Steps -->
+    <mj-section
+      mj-class="block-box"
+      css-class="block-box"
+      background-color="#F1ECE6"
+    >
+      <mj-column width="100%" padding="0">
+        <mj-text padding="0">
+          <table
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="100%"
+            style="
+              background-color: #f8f7f4;
+              border: 1px solid #dedede;
+              border-radius: 12px;
+              border-collapse: separate;
+            "
+          >
+            <tr>
+              <td
+                class="info-card-body"
+                style="
+                  padding: 24px;
+                  font-family: Helvetica, Arial, sans-serif;
+                  color: #171717;
+                "
+              >
+                <div
+                  style="
+                    font-size: 24px;
+                    font-weight: 400;
+                    line-height: 31px;
+                    color: #4b574d;
+                    padding-top: 0;
+                    padding-bottom: 24px;
+                  "
+                  css-class="h3"
+                >
+                  Як наносити
+                </div>
+
+                <table
+                  role="presentation"
+                  cellpadding="0"
+                  cellspacing="0"
+                  border="0"
+                  width="100%"
+                  style="margin-bottom: 24px"
+                >
+                  <tr>
+                    <td
+                      valign="top"
+                      width="40"
+                      style="
+                        width: 40px;
+                        font-family: Helvetica, Arial, sans-serif;
+                        font-size: 18px;
+                        font-weight: 400;
+                        line-height: 25px;
+                        color: #ea5734;
+                        white-space: nowrap;
+                      "
+                      css-class="h4"
+                    >
+                      01
+                    </td>
+                    <td
+                      valign="top"
+                      style="
+                        font-family: Helvetica, Arial, sans-serif;
+                        font-size: 16px;
+                        font-weight: 400;
+                        line-height: 22px;
+                        color: #171717;
+                        padding-top: 0;
+                        padding-bottom: 16px;
+                      "
+                      css-class="t-body"
+                    >
+                      Умийте обличчя й злегка промокніть м'яким рушником, щоб шкіра лишалася трохи вологою.
+                    </td>
+                  </tr>
+                  <tr>
+                    <td
+                      valign="top"
+                      width="40"
+                      style="
+                        width: 40px;
+                        font-family: Helvetica, Arial, sans-serif;
+                        font-size: 18px;
+                        font-weight: 400;
+                        line-height: 25px;
+                        color: #ea5734;
+                        white-space: nowrap;
+                      "
+                      css-class="h4"
+                    >
+                      02
+                    </td>
+                    <td
+                      valign="top"
+                      style="
+                        font-family: Helvetica, Arial, sans-serif;
+                        font-size: 16px;
+                        font-weight: 400;
+                        line-height: 22px;
+                        color: #171717;
+                        padding-top: 0;
+                        padding-bottom: 16px;
+                      "
+                      css-class="t-body"
+                    >
+                      Візьміть трохи сироватки та розподіліть по обличчю, шиї й декольте.
+                    </td>
+                  </tr>
+                  <tr>
+                    <td
+                      valign="top"
+                      width="40"
+                      style="
+                        width: 40px;
+                        font-family: Helvetica, Arial, sans-serif;
+                        font-size: 18px;
+                        font-weight: 400;
+                        line-height: 25px;
+                        color: #ea5734;
+                        white-space: nowrap;
+                      "
+                      css-class="h4"
+                    >
+                      03
+                    </td>
+                    <td
+                      valign="top"
+                      style="
+                        font-family: Helvetica, Arial, sans-serif;
+                        font-size: 16px;
+                        font-weight: 400;
+                        line-height: 22px;
+                        color: #171717;
+                        padding-top: 0;
+                        padding-bottom: 16px;
+                      "
+                    >
+                      Легкими масажними рухами доведіть до повного вбирання.
+                    </td>
+                  </tr>
+                  <tr>
+                    <td
+                      valign="top"
+                      width="40"
+                      style="
+                        width: 40px;
+                        font-family: Helvetica, Arial, sans-serif;
+                        font-size: 18px;
+                        font-weight: 400;
+                        line-height: 25px;
+                        color: #ea5734;
+                        white-space: nowrap;
+                      "
+                      css-class="h4"
+                    >
+                      04
+                    </td>
+                    <td
+                      valign="top"
+                      style="
+                        font-family: Helvetica, Arial, sans-serif;
+                        font-size: 16px;
+                        font-weight: 400;
+                        line-height: 22px;
+                        color: #171717;
+                        padding-top: 0;
+                        padding-bottom: 0;
+                      "
+                    >
+                      Зверху нанесіть денний або нічний крем.
+                    </td>
+                  </tr>
+                </table>
+
+                <table
+                  role="presentation"
+                  cellpadding="0"
+                  cellspacing="0"
+                  border="0"
+                  width="100%"
+                  style="
+                    background-color: #f1ece6;
+                    border: 1px solid #dedede;
+                    border-radius: 8px;
+                    border-collapse: separate;
+                    margin-bottom: 24px;
+                  "
+                >
+                  <tr>
+                    <td
+                      align="center"
+                      style="
+                        padding: 16px;
+                        font-family: Helvetica, Arial, sans-serif;
+                        font-size: 16px;
+                        font-style: italic;
+                        font-weight: 400;
+                        line-height: 22px;
+                        color: #171717;
+                        text-align: center;
+                      "
+                    >
+                      Користуйтеся щодня, вранці та ввечері.
+                    </td>
+                  </tr>
+                </table>
+
+                <div
+                  style="
+                    font-size: 24px;
+                    font-weight: 400;
+                    line-height: 31px;
+                    color: #171717;
+                    padding-top: 0;
+                    padding-bottom: 24px;
+                  "
+                  css-class="h3"
+                >
+                  Поради з використання
+                </div>
+
+                <div
+                  style="
+                    font-size: 16px;
+                    font-weight: 400;
+                    line-height: 24px;
+                    color: #171717;
+                    padding-top: 0;
+                    padding-bottom: 16px;
+                  "
+                  css-class="t-body"
+                >
+                  <strong style="color: #ea5734; font-weight: 700"
+                    >Для додаткового живлення:</strong> змішайте дві краплі Pure Hyaluronic із двома краплями олії жожоба. Нанесіть на чисту вологу шкіру легкими поплескуваннями.
+                </div>
+
+                <div
+                  style="
+                    font-size: 16px;
+                    font-weight: 400;
+                    line-height: 24px;
+                    color: #171717;
+                    padding-top: 0;
+                    padding-bottom: 16px;
+                  "
+                  css-class="t-body"
+                >
+                  <strong style="color: #ea5734; font-weight: 700"
+                    >На вечір:</strong> поєднуйте сироватку з олійним флюїдом Hillary або олією жожоба. Формули доповнюють одна одну.
+                </div>
+
+                <div
+                  style="
+                    font-size: 16px;
+                    font-weight: 400;
+                    line-height: 24px;
+                    color: #171717;
+                    padding-top: 0;
+                    padding-bottom: 0;
+                  "
+                  css-class="t-body"
+                >
+                  <strong style="color: #ea5734; font-weight: 700"
+                    >У мороз:</strong> якщо надворі нижче 0 °C, дайте сироватці вбратися 30 хвилин перед виходом.
+                </div>
+              </td>
+            </tr>
+          </table>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <!-- Quote -->
+    <mj-section
+      mj-class="block-box"
+      css-class="block-box"
+      background-color="#4B574D"
+    >
+      <mj-column width="100%">
+        <mj-text
+          align="center"
+          color="#F8F7F4"
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="30px"
+          font-weight="400"
+          line-height="38px"
+          css-class="h2"
+          padding-top="0"
+          padding-bottom="16px"
+        >
+          Догляд, який залишається надовго
+        </mj-text>
+
+        <mj-text
+          align="center"
+          color="#F8F7F4"
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="16px"
+          font-weight="400"
+          line-height="24px"
+          css-class="t-body"
+          padding-top="0"
+        >
+          Нам важливо, щоб баночка не просто стояла на полиці, а реально працювала на вашу шкіру й волосся.
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <!-- Reviews -->
+    <mj-section
+      mj-class="block-box"
+      css-class="block-box"
+      background-color="#F1ECE6"
+    >
+      <mj-column width="100%">
+        <mj-text
+          align="center"
+          color="#4B574D"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="30px"
+          font-weight="400"
+          line-height="38px"
+          css-class="h2"
+          padding-top="0"
+          padding-bottom="24px"
+        >
+          Що кажуть покупці
+        </mj-text>
+
+        <mj-text padding="0">
+          <table
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="100%"
+          >
+            <tr>
+              <td style="padding-bottom: 8px">
+                <table
+                  role="presentation"
+                  cellpadding="0"
+                  cellspacing="0"
+                  border="0"
+                  width="100%"
+                  style="
+                    background-color: #ffffff;
+                    border: 1px solid #dedede;
+                    border-radius: 8px;
+                    border-collapse: separate;
+                  "
+                >
+                  <tr>
+                    <td style="padding: 16px">
+                      <table
+                        role="presentation"
+                        cellpadding="0"
+                        cellspacing="0"
+                        border="0"
+                        width="100%"
+                        style="margin-bottom: 16px"
+                      >
+                        <tr>
+                          <td
+                            valign="middle"
+                            style="
+                              font-family: Helvetica, Arial, sans-serif;
+                              font-size: 18px;
+                              font-weight: 400;
+                              line-height: 25px;
+                              color: #171717;
+                            "
+                          >
+                            Дар&rsquo;я Коровченко
+                          </td>
+                          <td
+                            align="right"
+                            valign="middle"
+                            aria-label="5 з 5"
+                            style="
+                              font-family: Helvetica, Arial, sans-serif;
+                              font-size: 15px;
+                              line-height: 16px;
+                              letter-spacing: 2px;
+                              color: #ea5734;
+                              white-space: nowrap;
+                            "
+                          >
+                            &#9733;&#9733;&#9733;&#9733;&#9733;
+                          </td>
+                        </tr>
+                      </table>
+
+                      <div
+                        style="
+                          font-family: Helvetica, Arial, sans-serif;
+                          font-size: 16px;
+                          font-style: italic;
+                          font-weight: 400;
+                          line-height: 24px;
+                          color: #171717;
+                          margin: 0;
+                        "
+                      >
+                        &laquo;Сироватка просто супер! Чудово зволожує, швидко
+                        поглинається, не скочується і не липне. Буду брати ще.
+                        Рекомендую!&raquo;
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                <table
+                  role="presentation"
+                  cellpadding="0"
+                  cellspacing="0"
+                  border="0"
+                  width="100%"
+                  style="
+                    background-color: #ffffff;
+                    border: 1px solid #dedede;
+                    border-radius: 8px;
+                    border-collapse: separate;
+                  "
+                >
+                  <tr>
+                    <td style="padding: 16px">
+                      <table
+                        role="presentation"
+                        cellpadding="0"
+                        cellspacing="0"
+                        border="0"
+                        width="100%"
+                        style="margin-bottom: 16px"
+                      >
+                        <tr>
+                          <td
+                            valign="middle"
+                            style="
+                              font-family: Helvetica, Arial, sans-serif;
+                              font-size: 18px;
+                              font-weight: 400;
+                              line-height: 25px;
+                              color: #171717;
+                            "
+                          >
+                            Скорина Ірина
+                          </td>
+                          <td
+                            align="right"
+                            valign="middle"
+                            aria-label="5 з 5"
+                            style="
+                              font-family: Helvetica, Arial, sans-serif;
+                              font-size: 15px;
+                              line-height: 16px;
+                              letter-spacing: 2px;
+                              color: #ea5734;
+                              white-space: nowrap;
+                            "
+                          >
+                            &#9733;&#9733;&#9733;&#9733;&#9733;
+                          </td>
+                        </tr>
+                      </table>
+
+                      <div
+                        style="
+                          font-family: Helvetica, Arial, sans-serif;
+                          font-size: 16px;
+                          font-style: italic;
+                          font-weight: 400;
+                          line-height: 24px;
+                          color: #171717;
+                          margin: 0;
+                        "
+                      >
+                        &laquo;Прекрасно зволожує, шкіра доглянута і наповнена.
+                        Подобається дуже.&raquo;
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <!-- CTA -->
+    <mj-section
+      mj-class="block-box"
+      css-class="block-box"
+      background-color="#F8F7F4"
+    >
+      <mj-column width="100%">
+        <mj-text
+          align="center"
+          color="#4B574D"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="30px"
+          font-weight="400"
+          line-height="38px"
+          css-class="h2"
+          padding-top="0"
+          padding-bottom="8px"
+        >
+          Замовлення в кілька кліків
+        </mj-text>
+
+        <mj-text
+          align="center"
+          color="#171717"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="16px"
+          font-weight="400"
+          line-height="24px"
+          css-class="t-body"
+          padding-top="0"
+          padding-bottom="24px"
+        >
+          Оберіть оплату й доставку та чекайте на посилку HiLLARY.
+        </mj-text>
+
+        <mj-text padding="0 0 8px 0" css-class="step-card-wrap">
+          <table
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="100%"
+            style="
+              background-color: #ffffff;
+              border: 1px solid #dedede;
+              border-radius: 12px;
+              border-collapse: separate;
+            "
+          >
+            <tr>
+              <td
+                width="56"
+                valign="middle"
+                style="padding: 16px 0 16px 16px; width: 56px"
+              >
+                <img
+                  src="../../../assets/icons/pay.png"
+                  alt="Іконка гаманця"
+                  width="40"
+                  height="40"
+                  style="display: block; width: 40px; height: 40px; border: 0"
+                />
+              </td>
+              <td valign="middle" style="padding: 16px 16px 16px 16px">
+                <div
+                  style="
+                    font-family: Helvetica, Arial, sans-serif;
+                    font-size: 18px;
+                    font-weight: 400;
+                    line-height: 25px;
+                    color: #171717;
+                    margin: 0 0 4px 0;
+                  "
+                >
+                  Зручна оплата
+                </div>
+                <div
+                  style="
+                    font-family: Helvetica, Arial, sans-serif;
+                    font-size: 14px;
+                    font-weight: 400;
+                    line-height: 21px;
+                    color: #666666;
+                    margin: 0;
+                  "
+                >
+                  Карткою онлайн або післяплатою.
+                </div>
+              </td>
+            </tr>
+          </table>
+        </mj-text>
+
+        <mj-text padding="0 0 24px 0" css-class="step-card-wrap">
+          <table
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="100%"
+            style="
+              background-color: #ffffff;
+              border: 1px solid #dedede;
+              border-radius: 12px;
+              border-collapse: separate;
+            "
+          >
+            <tr>
+              <td
+                width="56"
+                valign="middle"
+                style="padding: 16px 0 16px 16px; width: 56px"
+              >
+                <img
+                  src="../../../assets/icons/delivery.png"
+                  alt="Іконка доставки"
+                  width="40"
+                  height="40"
+                  style="display: block; width: 40px; height: 40px; border: 0"
+                />
+              </td>
+              <td valign="middle" style="padding: 16px 16px 16px 16px">
+                <div
+                  style="
+                    font-family: Helvetica, Arial, sans-serif;
+                    font-size: 18px;
+                    font-weight: 400;
+                    line-height: 25px;
+                    color: #171717;
+                    margin: 0 0 4px 0;
+                  "
+                >
+                  Доставка по Україні
+                </div>
+                <div
+                  style="
+                    font-family: Helvetica, Arial, sans-serif;
+                    font-size: 14px;
+                    font-weight: 400;
+                    line-height: 21px;
+                    color: #666666;
+                    margin: 0;
+                  "
+                >
+                  Новою Поштою та Укрпоштою.
+                </div>
+              </td>
+            </tr>
+          </table>
+        </mj-text>
+
+        <mj-button
+          href="#/checkout?utm_content=cart_2_checkout_cta"
+          css-class="btn-primary"
+        >
+          Завершити замовлення
+        </mj-button>
+      </mj-column>
+    </mj-section>
+    <!-- Footer -->
+    <mj-include path="../../components/footer.mjml" />
+  </mj-body>
+</mjml>

@@ -1,0 +1,499 @@
+<mjml>
+  <mj-include path="../../components/head.mjml" />
+
+  <mj-body background-color="#FFFFFF" width="600px">
+    <!-- Header -->
+    <mj-include path="../../components/header.mjml" />
+    <!-- Hero -->
+    <mj-section
+      mj-class="block-box"
+      css-class="block-box"
+      background-color="#F8F7F4"
+    >
+      <mj-column width="100%">
+        <mj-image
+          src="../../../assets/banners/welcome-hero-3.png"
+          alt="Набір бестселерів HiLLARY Cosmetics у коробці"
+          width="552px"
+          height="300px"
+          border-radius="12px"
+          css-class="img-300"
+          padding-top="0"
+          padding-bottom="24px"
+        />
+
+        <mj-text
+          align="center"
+          color="#4B574D"
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="36px"
+          font-weight="400"
+          line-height="44px"
+          css-class="h1"
+          padding-top="0"
+          padding-bottom="16px"
+        >
+          Фаворити, які варто спробувати
+        </mj-text>
+
+        <mj-text
+          align="center"
+          color="#171717"
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="16px"
+          font-weight="400"
+          line-height="24px"
+          css-class="t-body"
+          padding-top="0"
+          padding-bottom="24px"
+        >
+          Вже придивилися до HiLLARY? Ми зібрали засоби, до яких покупці повертаються найчастіше, щоб вам було простіше зробити перший вибір.
+        </mj-text>
+
+        <mj-text padding="8px 0 8px 0">
+          <table
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="100%"
+            class="card--contain"
+            style="
+              background-color: #ffffff;
+              border: 1px solid #dedede;
+              border-radius: 12px;
+              border-collapse: separate;
+            "
+          >
+            <tr class="list-card-row">
+              <td
+                valign="middle"
+                width="240"
+                class="list-thumb-cell"
+                style="
+                  padding: 24px 0 24px 24px;
+                  width: 240px;
+                  text-align: center;
+                  vertical-align: middle;
+                "
+              >
+                <img
+                  src="../../../assets/products/welcome-product-1.png"
+                  alt="Лінійка засобів Vitamin C Anti-Aging Care HiLLARY"
+                  width="240"
+                  height="189"
+                  style="
+                    display: inline-block;
+                    max-width: 100%;
+                    max-height: 200px;
+                    width: auto;
+                    height: auto;
+                    object-fit: contain;
+                    object-position: center center;
+                    border-radius: 8px;
+                    border: 0;
+                  "
+                />
+              </td>
+              <td
+                valign="middle"
+                class="list-content-cell"
+                style="padding: 24px; font-family: Helvetica, Arial, sans-serif"
+              >
+                <div
+                  style="
+                    font-size: 18px;
+                    font-weight: 400;
+                    line-height: 25px;
+                    color: #171717;
+                    padding-top: 0;
+                    padding-bottom: 16px;
+                  "
+                >
+                  Vitamin C Anti-Aging Care
+                </div>
+                <div
+                  style="
+                    font-size: 14px;
+                    font-weight: 400;
+                    line-height: 21px;
+                    color: #171717;
+                    padding-top: 0;
+                    padding-bottom: 24px;
+                  "
+                >
+                  Догляд із вітаміном С для тих, хто хоче підтримувати пружність, рівний тон і природне сяйво шкіри.
+                </div>
+                <div>
+                  <a
+                    href="#/catalog/vitamin-c-anti-aging-care?utm_content=welcome_3_vitamin_c_cta"
+                    style="
+                      display: inline-block;
+                      background-color: #324734;
+                      color: #f1ece6;
+                      font-family: Helvetica, Arial, sans-serif;
+                      font-size: 16px;
+                      font-weight: 400;
+                      line-height: 24px;
+                      text-decoration: none;
+                      padding: 12px 24px;
+                      border-radius: 999px;
+                      text-align: center;
+                    "
+                  >
+                    Детальніше про засіб
+                  </a>
+                </div>
+              </td>
+            </tr>
+          </table>
+        </mj-text>
+
+        <mj-text padding="0 0 8px 0">
+          <table
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="100%"
+            class="card--contain"
+            style="
+              background-color: #ffffff;
+              border: 1px solid #dedede;
+              border-radius: 12px;
+              border-collapse: separate;
+            "
+          >
+            <tr class="list-card-row">
+              <td
+                valign="middle"
+                width="240"
+                class="list-thumb-cell"
+                style="
+                  padding: 24px 0 24px 24px;
+                  width: 240px;
+                  text-align: center;
+                  vertical-align: middle;
+                "
+              >
+                <img
+                  src="../../../assets/products/welcome-product-2.png"
+                  alt="Сироватки Niacinamide та Centella HiLLARY"
+                  width="240"
+                  height="189"
+                  style="
+                    display: inline-block;
+                    max-width: 100%;
+                    max-height: 200px;
+                    width: auto;
+                    height: auto;
+                    object-fit: contain;
+                    object-position: center center;
+                    border-radius: 8px;
+                    border: 0;
+                  "
+                />
+              </td>
+              <td
+                valign="middle"
+                class="list-content-cell"
+                style="padding: 24px; font-family: Helvetica, Arial, sans-serif"
+              >
+                <div
+                  style="
+                    font-size: 18px;
+                    font-weight: 400;
+                    line-height: 25px;
+                    color: #171717;
+                    padding-top: 0;
+                    padding-bottom: 16px;
+                  "
+                >
+                  Niacinamide &amp; Centella
+                </div>
+                <div
+                  style="
+                    font-size: 14px;
+                    font-weight: 400;
+                    line-height: 21px;
+                    color: #171717;
+                    padding-top: 0;
+                    padding-bottom: 24px;
+                  "
+                >
+                  Поєднання ніацинаміду та центели, два знайомі компоненти для щоденного догляду. Комплекс допомагає підтримувати баланс і комфорт шкіри.
+                </div>
+                <div>
+                  <a
+                    href="#/catalog/niacinamide-centella?utm_content=welcome_3_niacinamide_cta"
+                    style="
+                      display: inline-block;
+                      background-color: #324734;
+                      color: #f1ece6;
+                      font-family: Helvetica, Arial, sans-serif;
+                      font-size: 16px;
+                      font-weight: 400;
+                      line-height: 24px;
+                      text-decoration: none;
+                      padding: 12px 24px;
+                      border-radius: 999px;
+                      text-align: center;
+                    "
+                  >
+                    Детальніше про засіб
+                  </a>
+                </div>
+              </td>
+            </tr>
+          </table>
+        </mj-text>
+
+        <mj-text padding="0">
+          <table
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="100%"
+            class="card--contain"
+            style="
+              background-color: #ffffff;
+              border: 1px solid #dedede;
+              border-radius: 12px;
+              border-collapse: separate;
+            "
+          >
+            <tr class="list-card-row">
+              <td
+                valign="middle"
+                width="240"
+                class="list-thumb-cell"
+                style="
+                  padding: 24px;
+                  width: 240px;
+                  text-align: center;
+                  vertical-align: middle;
+                "
+              >
+                <img
+                  src="../../../assets/products/welcome-product-3.png"
+                  alt="Комплекс відновлення з центелою та патчами HiLLARY"
+                  width="240"
+                  height="189"
+                  style="
+                    display: inline-block;
+                    max-width: 100%;
+                    max-height: 200px;
+                    width: auto;
+                    height: auto;
+                    object-fit: contain;
+                    object-position: center center;
+                    border-radius: 8px;
+                    border: 0;
+                  "
+                />
+              </td>
+              <td
+                valign="middle"
+                class="list-content-cell"
+                style="padding: 24px; font-family: Helvetica, Arial, sans-serif"
+              >
+                <div
+                  style="
+                    font-size: 18px;
+                    font-weight: 400;
+                    line-height: 25px;
+                    color: #171717;
+                    padding-top: 0;
+                    padding-bottom: 16px;
+                  "
+                >
+                  Centella Soothing Recovery Set
+                </div>
+                <div
+                  style="
+                    font-size: 14px;
+                    font-weight: 400;
+                    line-height: 21px;
+                    color: #171717;
+                    padding-top: 0;
+                    padding-bottom: 24px;
+                  "
+                >
+                  Набір із центелою для заспокоєння та відновлення шкіри. Засоби підібрані так, щоб делікатно працювати в одній схемі.
+                </div>
+                <div>
+                  <a
+                    href="#/catalog/centella-soothing-recovery-set?utm_content=welcome_3_centella_cta"
+                    style="
+                      display: inline-block;
+                      background-color: #324734;
+                      color: #f1ece6;
+                      font-family: Helvetica, Arial, sans-serif;
+                      font-size: 16px;
+                      font-weight: 400;
+                      line-height: 24px;
+                      text-decoration: none;
+                      padding: 12px 24px;
+                      border-radius: 999px;
+                      text-align: center;
+                    "
+                  >
+                    Детальніше про засіб
+                  </a>
+                </div>
+              </td>
+            </tr>
+          </table>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <!-- Propose -->
+    <mj-section
+      mj-class="block-box"
+      css-class="block-box hero-section"
+      background-color="#F1ECE6"
+    >
+      <mj-column width="100%">
+        <mj-image
+          src="../../../assets/banners/welcome-hero-4.png"
+          alt="Подарунковий набір косметики HiLLARY Cosmetics"
+          width="552px"
+          height="300px"
+          border-radius="12px"
+          css-class="img-300"
+          padding-top="0"
+          padding-bottom="24px"
+        />
+
+        <mj-text
+          align="center"
+          color="#4B574D"
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="30px"
+          font-weight="400"
+          line-height="38px"
+          css-class="h2"
+          padding-top="0"
+          padding-bottom="16px"
+        >
+          Знижка 10% на перше замовлення
+        </mj-text>
+
+        <mj-text
+          align="center"
+          color="#171717"
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="16px"
+          font-weight="400"
+          line-height="24px"
+          css-class="t-body"
+          padding-top="0"
+          padding-bottom="24px"
+        >
+          Раді, що ви з нами, і даруємо 10% знижки на першу покупку. Заберіть засоби, які хочете спробувати на практиці.
+        </mj-text>
+
+        <mj-text padding="0 0 24px 0" css-class="promocode-wrap">
+          <table
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="100%"
+            style="
+              background-color: #f8f7f4;
+              border: 1px solid #dedede;
+              border-radius: 8px;
+              border-collapse: separate;
+            "
+          >
+            <tr>
+              <td
+                align="center"
+                valign="middle"
+                style="
+                  padding: 24px 32px;
+                  font-family: Helvetica, Arial, sans-serif;
+                  font-size: 24px;
+                  font-weight: 400;
+                  line-height: 31px;
+                  color: #171717;
+                "
+              >
+                Ваш промокод:
+                <strong style="font-weight: 700">WELCOME10</strong>
+              </td>
+            </tr>
+          </table>
+        </mj-text>
+
+        <mj-button
+          href="#/catalog?promo=WELCOME10&amp;utm_content=welcome_3_promo_cta"
+          css-class="btn-primary"
+        >
+          Скористатися пропозицією
+        </mj-button>
+
+        <mj-text
+          align="left"
+          color="#666666"
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="12px"
+          font-weight="400"
+          line-height="17px"
+          css-class="t-caption"
+          padding-top="16px"
+          padding-bottom="0"
+        >
+          Промокод діє один раз на перше замовлення протягом 7 календарних днів після отримання листа. Не поєднується з іншими промокодами, накопичувальною знижкою та сертифікатами і не діє на товари з поточними знижками.
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <!-- CTA  -->
+    <mj-section
+      mj-class="block-box"
+      css-class="block-box"
+      background-color="#F8F7F4"
+    >
+      <mj-column width="100%">
+        <mj-text
+          align="center"
+          color="#4B574D"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="30px"
+          font-weight="400"
+          line-height="38px"
+          css-class="h2"
+          padding-top="0"
+          padding-bottom="16px"
+        >
+          Ваш догляд починається з правильного вибору
+        </mj-text>
+
+        <mj-text
+          align="center"
+          color="#171717"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="16px"
+          font-weight="400"
+          line-height="24px"
+          css-class="t-body"
+          padding-top="0"
+          padding-bottom="24px"
+        >
+          Загляньте в каталог HiLLARY, подивіться на фаворитів і підберіть позиції під свої задачі.
+        </mj-text>
+
+        <mj-button
+          href="#/catalog?utm_content=welcome_3_footer_cta"
+          css-class="btn-primary"
+        >
+          Перейти до каталогу
+        </mj-button>
+      </mj-column>
+    </mj-section>
+    <!-- Footer -->
+    <mj-include path="../../components/footer.mjml" />
+  </mj-body>
+</mjml>

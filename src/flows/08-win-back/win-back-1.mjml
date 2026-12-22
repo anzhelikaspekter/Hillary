@@ -1,0 +1,337 @@
+<mjml>
+  <mj-include path="../../components/head.mjml" />
+
+  <mj-body background-color="#FFFFFF" width="600px">
+    <!-- Header -->
+    <mj-include path="../../components/header.mjml" />
+    <!-- Hero -->
+    <mj-section
+      mj-class="block-box"
+      css-class="block-box"
+      background-color="#F8F7F4"
+    >
+      <mj-column width="100%">
+        <mj-image
+          src="../../../assets/banners/win-back-hero-1.png"
+          alt="Сироватка, сонцезахисний крем, баночка крему та флакони HiLLARY на камені"
+          width="552px"
+          height="300px"
+          border-radius="12px"
+          css-class="img-300"
+          padding-top="0"
+          padding-bottom="24px"
+        />
+
+        <mj-text
+          align="center"
+          color="#4B574D"
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="36px"
+          font-weight="400"
+          line-height="44px"
+          css-class="h1"
+          padding-top="0"
+          padding-bottom="16px"
+        >
+          Давно не бачилися, Анжеліко
+        </mj-text>
+
+        <mj-text
+          align="center"
+          color="#171717"
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="16px"
+          font-weight="400"
+          line-height="24px"
+          css-class="t-body"
+          padding-top="0"
+          padding-bottom="24px"
+        >
+          Сподіваємося, засоби з минулого замовлення вам сподобалися. За цей час у нас оновився асортимент, з'явилися нові комплекси та кілька цікавих позицій. Зазирайте на сайт, коли буде настрій, раптом знайдете щось під поточні потреби.
+        </mj-text>
+
+        <mj-button
+          href="#/catalog?utm_content=winback_1_hero_cta"
+          css-class="btn-primary"
+        >
+          Переглянути каталог
+        </mj-button>
+      </mj-column>
+    </mj-section>
+    <!-- Propose -->
+    <mj-section css-class="card-grid" background-color="#F1ECE6">
+      <mj-column width="100%">
+        <mj-text
+          align="center"
+          color="#4B574D"
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="30px"
+          font-weight="400"
+          line-height="38px"
+          css-class="h2"
+          padding-top="24px"
+          padding-bottom="16px"
+        >
+          Що найчастіше беруть у HiLLARY
+        </mj-text>
+
+        <mj-text
+          align="center"
+          color="#171717"
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="16px"
+          font-weight="400"
+          line-height="24px"
+          css-class="t-body"
+          padding-top="0"
+          padding-bottom="24px"
+        >
+          Ці два продукти рідко затримуються на вітрині й збирають найбільше відгуків.
+        </mj-text>
+      </mj-column>
+
+      <mj-column width="50%" padding="0 4px 4px 8px" css-class="card-col">
+        <mj-text padding="0">
+          <table
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="100%"
+            style="
+              background-color: #ffffff;
+              border: 1px solid #dedede;
+              border-radius: 12px;
+              border-collapse: separate;
+            "
+          >
+            <tr>
+              <td valign="top" style="padding: 24px">
+                <table
+                  role="presentation"
+                  cellpadding="0"
+                  cellspacing="0"
+                  border="0"
+                  width="100%"
+                >
+                  <tr>
+                    <td style="padding: 0 0 24px 0">
+                      <img
+                        src="../../../assets/products/win-back-product-1.png"
+                        alt="Патчі Niacinamide &amp; Centella HiLLARY"
+                        width="224"
+                        height="200"
+                        style="
+                          display: block;
+                          width: 100%;
+                          height: 200px;
+                          object-fit: cover;
+                          border-radius: 8px;
+                        "
+                      />
+                    </td>
+                  </tr>
+                  <tr>
+                    <td
+                      valign="top"
+                      style="font-family: Helvetica, Arial, sans-serif"
+                    >
+                      <div
+                        style="
+                          font-size: 18px;
+                          font-weight: 400;
+                          line-height: 25px;
+                          color: #171717;
+                          padding-bottom: 16px;
+                        "
+                      >
+                        Niacinamide &amp; Centella
+                      </div>
+                      <div
+                        style="
+                          font-size: 14px;
+                          font-weight: 400;
+                          line-height: 21px;
+                          color: #171717;
+                          padding-bottom: 16px;
+                        "
+                      >
+                        Заспокійливі патчі на кожен день, коли хочеться зняти втому й набряклість.
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td valign="bottom" align="center" style="padding: 0">
+                      <mj-text mj-class="btn-text" css-class="btn-text">
+                        <a
+                          href="#/catalog/niacinamide-centella-patches?utm_content=winback_1_patches_cta"
+                          target="_blank"
+                          style="
+                            font-family: Helvetica, Arial, sans-serif;
+                            font-size: 16px;
+                            font-weight: 400;
+                            line-height: 20px;
+                            color: #324734;
+                            text-decoration: none;
+                            display: inline-block;
+                            padding-top: 8px;
+                          "
+                          >Переглянути →</a
+                        >
+                      </mj-text>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </mj-text>
+      </mj-column>
+
+      <mj-column width="50%" padding="0 8px 4px 4px">
+        <mj-text padding="0">
+          <table
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="100%"
+            style="
+              background-color: #ffffff;
+              border: 1px solid #dedede;
+              border-radius: 12px;
+              border-collapse: separate;
+            "
+          >
+            <tr>
+              <td valign="top" style="padding: 24px">
+                <table
+                  role="presentation"
+                  cellpadding="0"
+                  cellspacing="0"
+                  border="0"
+                  width="100%"
+                >
+                  <tr>
+                    <td style="padding: 0 0 24px 0">
+                      <img
+                        src="../../../assets/products/win-back-product-2.png"
+                        alt="Засоби з набору Salicylic Hair &amp; Scalp HiLLARY"
+                        width="224"
+                        height="200"
+                        style="
+                          display: block;
+                          width: 100%;
+                          height: 200px;
+                          object-fit: cover;
+                          border-radius: 8px;
+                        "
+                      />
+                    </td>
+                  </tr>
+                  <tr>
+                    <td
+                      valign="top"
+                      style="font-family: Helvetica, Arial, sans-serif"
+                    >
+                      <div
+                        style="
+                          font-size: 18px;
+                          font-weight: 400;
+                          line-height: 25px;
+                          color: #171717;
+                          padding-bottom: 16px;
+                        "
+                      >
+                        Salicylic Hair &amp; Scalp
+                      </div>
+                      <div
+                        style="
+                          font-size: 14px;
+                          font-weight: 400;
+                          line-height: 21px;
+                          color: #171717;
+                          padding-bottom: 16px;
+                          min-height: 63px;
+                        "
+                        class="full-text"
+                      >
+                        Набір для догляду за шкірою голови та довжиною волосся.
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td valign="bottom" align="center">
+                      <mj-text mj-class="btn-text" css-class="btn-text">
+                        <a
+                          href="#/catalog/salicylic-hair-scalp?utm_content=winback_1_hair_cta"
+                          target="_blank"
+                          style="
+                            font-family: Helvetica, Arial, sans-serif;
+                            font-size: 16px;
+                            font-weight: 400;
+                            line-height: 20px;
+                            color: #324734;
+                            text-decoration: none;
+                            display: inline-block;
+                            padding-top: 8px;
+                          "
+                          >Переглянути →</a
+                        >
+                      </mj-text>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <!-- CTA -->
+    <mj-section
+      mj-class="block-box"
+      css-class="block-box"
+      background-color="#F8F7F4"
+    >
+      <mj-column width="100%">
+        <mj-text
+          align="center"
+          color="#4B574D"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="30px"
+          font-weight="400"
+          line-height="38px"
+          css-class="h2"
+          padding-top="0"
+          padding-bottom="16px"
+        >
+          Ще більше варіантів на сайті
+        </mj-text>
+
+        <mj-text
+          align="center"
+          color="#171717"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="16px"
+          font-weight="400"
+          line-height="24px"
+          css-class="t-body"
+          padding-top="0"
+          padding-bottom="24px"
+        >
+          Окремі баночки для обличчя, тіла та волосся, готові набори й свіжі надходження. Можна зібрати догляд під себе без зайвих кроків.
+        </mj-text>
+
+        <mj-button
+          href="#/catalog?utm_content=winback_1_footer_cta"
+          css-class="btn-primary"
+        >
+          Переглянути весь каталог
+        </mj-button>
+      </mj-column>
+    </mj-section>
+    <!-- Footer -->
+    <mj-include path="../../components/footer.mjml" />
+  </mj-body>
+</mjml>

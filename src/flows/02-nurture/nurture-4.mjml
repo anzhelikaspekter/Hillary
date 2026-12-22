@@ -1,0 +1,399 @@
+<mjml>
+  <mj-include path="../../components/head.mjml" />
+
+  <mj-body background-color="#FFFFFF" width="600px">
+    <!-- Header -->
+    <mj-include path="../../components/header.mjml" />
+    <!-- Hero -->
+    <mj-section
+      mj-class="block-box"
+      css-class="block-box"
+      background-color="#F8F7F4"
+    >
+      <mj-column width="100%">
+        <mj-image
+          src="../../../assets/banners/nurture-hero-4.png"
+          alt="Дівчина відкриває коробку з доглядовою косметикою HiLLARY"
+          width="552px"
+          height="300px"
+          border-radius="12px"
+          css-class="img-300"
+          padding="0"
+          padding-bottom="24px"
+        />
+
+        <mj-text
+          align="center"
+          color="#4B574D"
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="36px"
+          font-weight="400"
+          line-height="44px"
+          css-class="h1"
+          padding-top="0"
+          padding-bottom="16px"
+        >
+          Маємо для вас дещо особливе
+        </mj-text>
+
+        <mj-text
+          align="center"
+          color="#171717"
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="16px"
+          font-weight="400"
+          line-height="24px"
+          css-class="t-body"
+          padding-top="0"
+          padding-bottom="16px"
+        >
+          Ви вже придивилися до догляду HiLLARY. Тепер час вибрати засоби, які
+          легко стануть частиною щоденного догляду.
+        </mj-text>
+
+        <mj-text
+          align="center"
+          color="#4B574D"
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="30px"
+          font-weight="400"
+          line-height="38px"
+          css-class="h2"
+          padding-top="0"
+          padding-bottom="16px"
+        >
+          Знижка 10% на перше замовлення
+        </mj-text>
+
+        <mj-text padding="0 0 24px 0" css-class="promocode-wrap">
+          <table
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="100%"
+            style="
+              background-color: #f8f7f4;
+              border: 1px solid #dedede;
+              border-radius: 8px;
+              border-collapse: separate;
+            "
+          >
+            <tr>
+              <td
+                align="center"
+                valign="middle"
+                style="
+                  padding: 24px 32px;
+                  font-family: Helvetica, Arial, sans-serif;
+                  font-size: 24px;
+                  font-weight: 400;
+                  line-height: 31px;
+                  color: #171717;
+                "
+              >
+                Ваш промокод: <strong style="font-weight: 700">CARE10</strong>
+              </td>
+            </tr>
+          </table>
+        </mj-text>
+
+        <mj-button
+          href="#/catalog?promo=CARE10&amp;utm_content=nurture_4_promo_cta"
+          css-class="btn-primary"
+        >
+          Забрати знижку
+        </mj-button>
+
+        <mj-text
+          align="left"
+          color="#666666"
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="12px"
+          font-weight="400"
+          line-height="17px"
+          css-class="t-caption"
+          padding-top="16px"
+          padding-bottom="0"
+        >
+          Діє 7 днів від моменту отримання листа. Один промокод на перше
+          замовлення, без поєднання з іншими знижками та кодами.
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <!-- Recommendation  -->
+    <mj-section css-class="card-grid" background-color="#F1ECE6">
+      <mj-column width="100%">
+        <mj-text
+          align="center"
+          color="#4B574D"
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="30px"
+          font-weight="400"
+          line-height="38px"
+          css-class="h2"
+          padding-top="24px"
+          padding-bottom="8px"
+        >
+          З чого почати знайомство?
+        </mj-text>
+
+        <mj-text
+          align="center"
+          color="#4B574D"
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="16px"
+          font-weight="400"
+          line-height="25px"
+          css-class="t-body"
+          padding-top="0"
+          padding-bottom="16px"
+        >
+          Дві сироватки, з яких зручно зібрати перший крок.
+        </mj-text>
+      </mj-column>
+
+      <mj-column width="50%" padding="0 4px 4px 8px" css-class="card-col">
+        <mj-text padding="0">
+          <table
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="100%"
+            style="
+              background-color: #ffffff;
+              border: 1px solid #dedede;
+              border-radius: 12px;
+              border-collapse: separate;
+            "
+          >
+            <tr>
+              <td valign="top" style="padding: 24px">
+                <table
+                  role="presentation"
+                  cellpadding="0"
+                  cellspacing="0"
+                  border="0"
+                  width="100%"
+                >
+                  <tr>
+                    <td style="padding: 0 0 24px 0">
+                      <img
+                        src="../../../assets/products/nurture-product-5.png"
+                        alt="Флакон сироватки Hillary Smart Hyaluronic на камені"
+                        width="224"
+                        height="200"
+                        style="
+                          display: block;
+                          width: 100%;
+                          height: 200px;
+                          object-fit: cover;
+                          border-radius: 8px;
+                        "
+                      />
+                    </td>
+                  </tr>
+                  <tr>
+                    <td
+                      valign="top"
+                      style="font-family: Helvetica, Arial, sans-serif"
+                    >
+                      <div
+                        style="
+                          font-size: 18px;
+                          font-weight: 400;
+                          line-height: 25px;
+                          color: #171717;
+                          padding-bottom: 16px;
+                        "
+                      >
+                        Hillary Smart Hyaluronic
+                      </div>
+                      <div
+                        style="
+                          font-size: 14px;
+                          font-weight: 400;
+                          line-height: 21px;
+                          color: #171717;
+                          padding-bottom: 16px;
+                        "
+                      >
+                        Зволоження та свіжий вигляд без відчуття стягнутості.
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td valign="bottom" align="center" style="padding: 0">
+                      <mj-text mj-class="btn-text" css-class="btn-text">
+                        <a
+                          href="#/catalog/smart-hyaluronic?utm_content=nurture_4_hyaluronic_cta"
+                          target="_blank"
+                          style="
+                            font-family: Helvetica, Arial, sans-serif;
+                            font-size: 16px;
+                            font-weight: 400;
+                            line-height: 20px;
+                            color: #324734;
+                            text-decoration: none;
+                            display: inline-block;
+                            padding-top: 8px;
+                          "
+                          >Подивитися сироватку →</a
+                        >
+                      </mj-text>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </mj-text>
+      </mj-column>
+
+      <mj-column width="50%" padding="0 8px 4px 4px">
+        <mj-text padding="0">
+          <table
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="100%"
+            style="
+              background-color: #ffffff;
+              border: 1px solid #dedede;
+              border-radius: 12px;
+              border-collapse: separate;
+            "
+          >
+            <tr>
+              <td valign="top" style="padding: 24px">
+                <table
+                  role="presentation"
+                  cellpadding="0"
+                  cellspacing="0"
+                  border="0"
+                  width="100%"
+                >
+                  <tr>
+                    <td style="padding: 0 0 24px 0">
+                      <img
+                        src="../../../assets/products/nurture-product-6.png"
+                        alt="Флакон сироватки Hillary Multi Niacinamid на камені"
+                        width="224"
+                        height="200"
+                        style="
+                          display: block;
+                          width: 100%;
+                          height: 200px;
+                          object-fit: cover;
+                          border-radius: 8px;
+                        "
+                      />
+                    </td>
+                  </tr>
+                  <tr>
+                    <td
+                      valign="top"
+                      style="font-family: Helvetica, Arial, sans-serif"
+                    >
+                      <div
+                        style="
+                          font-size: 18px;
+                          font-weight: 400;
+                          line-height: 25px;
+                          color: #171717;
+                          padding-bottom: 16px;
+                        "
+                      >
+                        Hillary Multi Niacinamid
+                      </div>
+                      <div
+                        style="
+                          font-size: 14px;
+                          font-weight: 400;
+                          line-height: 21px;
+                          color: #171717;
+                          padding-bottom: 16px;
+                        "
+                      >
+                        Баланс шкіри та менше жирного блиску протягом дня.
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td valign="bottom" align="center">
+                      <mj-text mj-class="btn-text" css-class="btn-text">
+                        <a
+                          href="#/catalog/multi-niacinamid?utm_content=nurture_4_niacinamid_cta"
+                          target="_blank"
+                          style="
+                            font-family: Helvetica, Arial, sans-serif;
+                            font-size: 16px;
+                            font-weight: 400;
+                            line-height: 20px;
+                            color: #324734;
+                            text-decoration: none;
+                            display: inline-block;
+                            padding-top: 8px;
+                          "
+                          >Подивитися сироватку →</a
+                        >
+                      </mj-text>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <!-- CTA -->
+    <mj-section
+      mj-class="block-box"
+      css-class="block-box"
+      background-color="#F8F7F4"
+    >
+      <mj-column width="100%">
+        <mj-text
+          align="center"
+          color="#4B574D"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="30px"
+          font-weight="400"
+          line-height="38px"
+          css-class="h2"
+          padding-top="0"
+          padding-bottom="16px"
+        >
+          Оберіть своє в каталозі
+        </mj-text>
+
+        <mj-text
+          align="center"
+          color="#171717"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="16px"
+          font-weight="400"
+          line-height="24px"
+          css-class="t-body"
+          padding-top="0"
+          padding-bottom="24px"
+        >
+          Загляньте в асортимент HiLLARY, щоб знайти формулу під те, що шкірі
+          потрібно зараз.
+        </mj-text>
+
+        <mj-button
+          href="#/catalog?utm_content=nurture_4_footer_cta"
+          css-class="btn-primary"
+        >
+          Перейти до каталогу
+        </mj-button>
+      </mj-column>
+    </mj-section>
+    <!-- Footer -->
+    <mj-include path="../../components/footer.mjml" />
+  </mj-body>
+</mjml>

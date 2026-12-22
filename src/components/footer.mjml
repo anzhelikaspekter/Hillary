@@ -1,0 +1,110 @@
+<mj-section background-color="#4B574D" padding="24px 16px">
+  <mj-column width="100%">
+    <!-- Заголовок / слоган футера (Body 16/24) -->
+    <mj-text
+      align="center"
+      color="#F1ECE6"
+      font-size="16px"
+      line-height="24px"
+      font-weight="400"
+      padding="0 0 8px 0"
+    >
+      HiLLARY Cosmetics. Догляд для обличчя, тіла й волосся.
+    </mj-text>
+
+    <!-- Подпись команды (Body Small 14/21) -->
+    <mj-text
+      align="center"
+      color="#F1ECE6"
+      font-size="14px"
+      line-height="21px"
+      font-weight="400"
+      padding="0 0 16px 0"
+    >
+      З турботою про вашу красу,<br />
+      Команда HiLLARY
+    </mj-text>
+
+    <!-- Иконки соцсетей (24x24, gap 12px) -->
+    <mj-social
+      mode="horizontal"
+      align="center"
+      icon-size="24px"
+      icon-padding="4px"
+      inner-padding="0"
+      padding="0 0 16px 0"
+    >
+      <mj-social-element
+        name="facebook-noshare"
+        src="../../../assets/icons/facebook.png"
+        href="https://www.facebook.com/hillary.ua/"
+        alt="Facebook"
+        background-color="transparent"
+      />
+      <mj-social-element
+        name="youtube"
+        src="../../../assets/icons/youtube.png"
+        href="https://www.youtube.com/@HillaryCosmetics"
+        alt="YouTube"
+        background-color="transparent"
+      />
+      <mj-social-element
+        name="instagram"
+        src="../../../assets/icons/instagram.png"
+        href="https://www.instagram.com/hillary_cosmetics/"
+        alt="Instagram"
+        background-color="transparent"
+      />
+      <mj-social-element
+        name="telegram"
+        src="../../../assets/icons/telegram.png"
+        href="https://t.me/hillary_cosmetics"
+        alt="Telegram"
+        background-color="transparent"
+      />
+      <mj-social-element
+        name="tiktok"
+        src="../../../assets/icons/tiktok.png"
+        href="https://www.tiktok.com/@hillary_cosmetics"
+        alt="TikTok"
+        background-color="transparent"
+      />
+    </mj-social>
+
+    <!-- Дисклеймер (Eyebrow 11/15) -->
+    <mj-text
+      align="center"
+      color="#F1ECE6"
+      font-size="11px"
+      line-height="15px"
+      font-weight="400"
+      padding="0 0 8px 0"
+    >
+      Ви отримали цей лист, оскільки підписалися на розсилку HiLLARY.
+    </mj-text>
+
+    <!-- Ссылки отписки и политики (Footer 10/14) -->
+    <mj-text
+      align="center"
+      color="#F1ECE6"
+      font-size="10px"
+      line-height="14px"
+      font-weight="400"
+      padding="0"
+    >
+      <a
+        href="{$unsubscribe_url}"
+        style="color: #f1ece6; text-decoration: underline"
+      >
+        Відписатися від розсилки
+      </a>
+      &nbsp;&nbsp;
+      <a
+        href="https://hillary.ua/privacy-policy"
+        style="color: #f1ece6; text-decoration: underline"
+      >
+        Політика конфіденційності
+      </a>
+    </mj-text>
+  </mj-column>
+</mj-section>

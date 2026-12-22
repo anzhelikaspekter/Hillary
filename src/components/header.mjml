@@ -1,0 +1,12 @@
+<mj-section background-color="#F8F7F4" padding="24px 16px" css-class="m-px-16">
+  <mj-column>
+    <mj-image
+      src="../../../assets/icons/logo-hillary.png"
+      href="#"
+      alt="HiLLARY Cosmetics"
+      width="120px"
+      align="center"
+      padding="0"
+    />
+  </mj-column>
+</mj-section>

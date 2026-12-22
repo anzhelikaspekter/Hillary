@@ -1,0 +1,680 @@
+<mjml>
+  <mj-include path="../../components/head.mjml" />
+
+  <mj-body background-color="#FFFFFF" width="600px">
+    <!-- Header -->
+    <mj-include path="../../components/header.mjml" />
+    <!-- Hero -->
+    <mj-section css-class="card-grid" background-color="#F8F7F4">
+      <mj-column width="100%">
+        <mj-image
+          src="../../../assets/banners/nurture-hero-2.png"
+          alt="Засоби HiLLARY Cosmetics на полиці біля раковини"
+          width="552px"
+          height="300px"
+          border-radius="12px"
+          css-class="img-300"
+          padding-top="24px"
+          padding-left="8px"
+          padding-right="8px"
+          padding-bottom="24px"
+        />
+
+        <mj-text
+          align="center"
+          color="#4B574D"
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="36px"
+          font-weight="400"
+          line-height="44px"
+          css-class="h1"
+          padding-top="0"
+          padding-bottom="16px"
+        >
+          Який догляд зараз ближчий вашій шкірі?
+        </mj-text>
+
+        <mj-text
+          align="center"
+          color="#171717"
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="16px"
+          font-weight="400"
+          line-height="24px"
+          css-class="t-body"
+          padding-top="0"
+          padding-bottom="24px"
+        >
+          У кожного стану шкіри свої задачі. Подивіться на розділи нижче, щоб зібрати зрозумілу базу без зайвих баночок.
+        </mj-text>
+      </mj-column>
+
+      <mj-column width="50%" padding="0 4px 4px 8px" css-class="card-col">
+        <mj-text padding="0">
+          <table
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="100%"
+            style="
+              background-color: #ffffff;
+              border: 1px solid #dedede;
+              border-radius: 12px;
+              border-collapse: separate;
+            "
+          >
+            <tr>
+              <td valign="top" style="padding: 24px">
+                <table
+                  role="presentation"
+                  cellpadding="0"
+                  cellspacing="0"
+                  border="0"
+                  width="100%"
+                >
+                  <tr>
+                    <td style="padding: 0 0 24px 0">
+                      <img
+                        src="../../../assets/products/nurture-product-7.png"
+                        alt="Гель та пінка для очищення обличчя HiLLARY"
+                        width="224"
+                        height="200"
+                        style="
+                          display: block;
+                          width: 100%;
+                          height: 200px;
+                          object-fit: cover;
+                          border-radius: 8px;
+                        "
+                      />
+                    </td>
+                  </tr>
+                  <tr>
+                    <td
+                      valign="top"
+                      style="font-family: Helvetica, Arial, sans-serif"
+                    >
+                      <div
+                        style="
+                          font-size: 18px;
+                          font-weight: 400;
+                          line-height: 25px;
+                          color: #171717;
+                          padding-bottom: 16px;
+                        "
+                      >
+                        Очищення
+                      </div>
+                      <div
+                        style="
+                          font-size: 14px;
+                          font-weight: 400;
+                          line-height: 21px;
+                          color: #171717;
+                          padding-bottom: 16px;
+                        "
+                      >
+                        Засоби для щоденного вмивання.
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td valign="bottom" align="center" style="padding: 0">
+                      <mj-text mj-class="btn-text" css-class="btn-text">
+                        <a
+                          href="#/catalog/cleansing?utm_content=nurture_2_cleansing_cta"
+                          target="_blank"
+                          style="
+                            font-family: Helvetica, Arial, sans-serif;
+                            font-size: 16px;
+                            font-weight: 400;
+                            line-height: 20px;
+                            color: #324734;
+                            text-decoration: none;
+                            display: inline-block;
+                            padding-top: 8px;
+                          "
+                          >Переглянути →</a
+                        >
+                      </mj-text>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </mj-text>
+      </mj-column>
+
+      <mj-column width="50%" padding="0 8px 4px 4px">
+        <mj-text padding="0">
+          <table
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="100%"
+            style="
+              background-color: #ffffff;
+              border: 1px solid #dedede;
+              border-radius: 12px;
+              border-collapse: separate;
+            "
+          >
+            <tr>
+              <td valign="top" style="padding: 24px">
+                <table
+                  role="presentation"
+                  cellpadding="0"
+                  cellspacing="0"
+                  border="0"
+                  width="100%"
+                >
+                  <tr>
+                    <td style="padding: 0 0 24px 0">
+                      <img
+                        src="../../../assets/products/nurture-product-8.png"
+                        alt="Сироватка та крем для зволоження шкіри HiLLARY"
+                        width="224"
+                        height="200"
+                        style="
+                          display: block;
+                          width: 100%;
+                          height: 200px;
+                          object-fit: cover;
+                          border-radius: 8px;
+                        "
+                      />
+                    </td>
+                  </tr>
+                  <tr>
+                    <td
+                      valign="top"
+                      style="font-family: Helvetica, Arial, sans-serif"
+                    >
+                      <div
+                        style="
+                          font-size: 18px;
+                          font-weight: 400;
+                          line-height: 25px;
+                          color: #171717;
+                          padding-bottom: 16px;
+                        "
+                      >
+                        Зволоження
+                      </div>
+                      <div
+                        style="
+                          font-size: 14px;
+                          font-weight: 400;
+                          line-height: 21px;
+                          color: #171717;
+                          padding-bottom: 16px;
+                        "
+                      >
+                        Формули для підтримки комфорту й вологи.
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td valign="bottom" align="center">
+                      <mj-text mj-class="btn-text" css-class="btn-text">
+                        <a
+                          href="#/catalog/hydration?utm_content=nurture_2_hydration_cta"
+                          target="_blank"
+                          style="
+                            font-family: Helvetica, Arial, sans-serif;
+                            font-size: 16px;
+                            font-weight: 400;
+                            line-height: 20px;
+                            color: #324734;
+                            text-decoration: none;
+                            display: inline-block;
+                            padding-top: 8px;
+                          "
+                          >Переглянути →</a
+                        >
+                      </mj-text>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </mj-text>
+      </mj-column>
+
+      <mj-column width="50%" padding="4px 4px 0 8px" css-class="card-col">
+        <mj-text padding="0">
+          <table
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="100%"
+            style="
+              background-color: #ffffff;
+              border: 1px solid #dedede;
+              border-radius: 12px;
+              border-collapse: separate;
+            "
+          >
+            <tr>
+              <td valign="top" style="padding: 24px">
+                <table
+                  role="presentation"
+                  cellpadding="0"
+                  cellspacing="0"
+                  border="0"
+                  width="100%"
+                >
+                  <tr>
+                    <td style="padding: 0 0 24px 0">
+                      <img
+                        src="../../../assets/products/nurture-product-9.png"
+                        alt="Сироватка, бустер і крем з центелою HiLLARY"
+                        width="224"
+                        height="200"
+                        style="
+                          display: block;
+                          width: 100%;
+                          height: 200px;
+                          object-fit: cover;
+                          border-radius: 8px;
+                        "
+                      />
+                    </td>
+                  </tr>
+                  <tr>
+                    <td
+                      valign="top"
+                      style="font-family: Helvetica, Arial, sans-serif"
+                    >
+                      <div
+                        style="
+                          font-size: 18px;
+                          font-weight: 400;
+                          line-height: 25px;
+                          color: #171717;
+                          padding-bottom: 16px;
+                        "
+                      >
+                        Додатковий догляд
+                      </div>
+                      <div
+                        style="
+                          font-size: 14px;
+                          font-weight: 400;
+                          line-height: 21px;
+                          color: #171717;
+                          padding-bottom: 16px;
+                        "
+                      >
+                        Прицільні засоби під конкретні запити.
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td valign="bottom" align="center" style="padding: 0">
+                      <mj-text mj-class="btn-text" css-class="btn-text">
+                        <a
+                          href="#/catalog/additional-care?utm_content=nurture_2_additional_cta"
+                          target="_blank"
+                          style="
+                            font-family: Helvetica, Arial, sans-serif;
+                            font-size: 16px;
+                            font-weight: 400;
+                            line-height: 20px;
+                            color: #324734;
+                            text-decoration: none;
+                            display: inline-block;
+                            padding-top: 8px;
+                          "
+                          >Переглянути →</a
+                        >
+                      </mj-text>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </mj-text>
+      </mj-column>
+
+      <mj-column width="50%" padding="4px 8px 0 4px">
+        <mj-text padding="0">
+          <table
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="100%"
+            style="
+              background-color: #ffffff;
+              border: 1px solid #dedede;
+              border-radius: 12px;
+              border-collapse: separate;
+            "
+          >
+            <tr>
+              <td valign="top" style="padding: 24px">
+                <table
+                  role="presentation"
+                  cellpadding="0"
+                  cellspacing="0"
+                  border="0"
+                  width="100%"
+                >
+                  <tr>
+                    <td style="padding: 0 0 24px 0">
+                      <img
+                        src="../../../assets/products/nurture-product-10.png"
+                        alt="Набір засобів HiLLARY у коробці"
+                        width="224"
+                        height="200"
+                        style="
+                          display: block;
+                          width: 100%;
+                          height: 200px;
+                          object-fit: cover;
+                          border-radius: 8px;
+                        "
+                      />
+                    </td>
+                  </tr>
+                  <tr>
+                    <td
+                      valign="top"
+                      style="font-family: Helvetica, Arial, sans-serif"
+                    >
+                      <div
+                        style="
+                          font-size: 18px;
+                          font-weight: 400;
+                          line-height: 25px;
+                          color: #171717;
+                          padding-bottom: 16px;
+                        "
+                      >
+                        Комплексний догляд
+                      </div>
+                      <div
+                        style="
+                          font-size: 14px;
+                          font-weight: 400;
+                          line-height: 21px;
+                          color: #171717;
+                          padding-bottom: 16px;
+                          min-height: 42px;
+                        "
+                        class="full-text"
+                      >
+                        Готові схеми на кожен день.
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td valign="bottom" align="center">
+                      <mj-text mj-class="btn-text" css-class="btn-text">
+                        <a
+                          href="#/catalog/complexes?utm_content=nurture_2_complex_cta"
+                          target="_blank"
+                          style="
+                            font-family: Helvetica, Arial, sans-serif;
+                            font-size: 16px;
+                            font-weight: 400;
+                            line-height: 20px;
+                            color: #324734;
+                            text-decoration: none;
+                            display: inline-block;
+                            padding-top: 8px;
+                          "
+                          >Переглянути →</a
+                        >
+                      </mj-text>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <!-- Recommendation -->
+    <mj-section css-class="card-grid" background-color="#F1ECE6">
+      <mj-column width="100%">
+        <mj-text
+          mj-class="block-box"
+          align="center"
+          color="#4B574D"
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="30px"
+          font-weight="400"
+          line-height="38px"
+          css-class="h2 block-box"
+          padding-bottom="8px"
+        >
+          Рекомендуємо для вашого догляду
+        </mj-text>
+
+        <mj-text
+          align="center"
+          color="#4B574D"
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="16px"
+          font-weight="400"
+          line-height="25px"
+          css-class="t-body"
+          padding-top="0"
+          padding-bottom="24px"
+        >
+          Підібрали два засоби, які добре стають у базову схему
+        </mj-text>
+      </mj-column>
+
+      <mj-column width="100%">
+        <mj-image
+          src="../../../assets/banners/nurture-banner-1.png"
+          alt="Centella Soothing Gel та Milky Glow Toner HiLLARY на камені"
+          width="552px"
+          height="300px"
+          border-radius="12px"
+          css-class="img-300"
+          padding-top="0"
+          padding-left="8px"
+          padding-right="8px"
+          padding-bottom="8px"
+        />
+      </mj-column>
+
+      <mj-column width="50%" padding="8px" css-class="card-col">
+        <mj-text padding="0">
+          <table
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="100%"
+            style="
+              background-color: #ffffff;
+              border: 1px solid #dedede;
+              border-radius: 12px;
+              border-collapse: separate;
+              overflow: hidden;
+            "
+          >
+            <tr>
+              <td style="padding: 0; font-size: 0; line-height: 0">
+                <img
+                  src="../../../assets/products/nurture-product-3.png"
+                  alt="Очищувальний гель Centella Soothing Gel HiLLARY"
+                  width="260"
+                  height="200"
+                  style="
+                    display: block;
+                    width: 100%;
+                    height: 200px;
+                    object-fit: cover;
+                    border-radius: 12px 12px 0 0;
+                  "
+                />
+              </td>
+            </tr>
+            <tr>
+              <td
+                valign="top"
+                style="padding: 24px; font-family: Helvetica, Arial, sans-serif"
+              >
+                <div
+                  style="
+                    font-size: 18px;
+                    font-weight: 400;
+                    line-height: 25px;
+                    color: #171717;
+                    padding-bottom: 8px;
+                  "
+                >
+                  Centella Soothing Gel
+                </div>
+                <div
+                  style="
+                    font-size: 14px;
+                    font-weight: 400;
+                    line-height: 21px;
+                    color: #171717;
+                  "
+                >
+                  М'яко очищує та допомагає зберігати відчуття комфорту. Підійде на щодень, у тому числі для чутливої шкіри.
+                </div>
+              </td>
+            </tr>
+          </table>
+        </mj-text>
+      </mj-column>
+
+      <mj-column width="50%" padding="8px" css-class="card-col">
+        <mj-text padding="0">
+          <table
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="100%"
+            style="
+              background-color: #ffffff;
+              border: 1px solid #dedede;
+              border-radius: 12px;
+              border-collapse: separate;
+              overflow: hidden;
+            "
+          >
+            <tr>
+              <td style="padding: 0; font-size: 0; line-height: 0">
+                <img
+                  src="../../../assets/products/nurture-product-4.png"
+                  alt="Тонер Milky Glow Toner HiLLARY"
+                  width="260"
+                  height="200"
+                  style="
+                    display: block;
+                    width: 100%;
+                    height: 200px;
+                    object-fit: cover;
+                    border-radius: 12px 12px 0 0;
+                  "
+                />
+              </td>
+            </tr>
+            <tr>
+              <td
+                valign="top"
+                style="padding: 24px; font-family: Helvetica, Arial, sans-serif"
+              >
+                <div
+                  style="
+                    font-size: 18px;
+                    font-weight: 400;
+                    line-height: 25px;
+                    color: #171717;
+                    padding-bottom: 8px;
+                  "
+                >
+                  Milky Glow Toner
+                </div>
+                <div
+                  style="
+                    font-size: 14px;
+                    font-weight: 400;
+                    line-height: 21px;
+                    color: #171717;
+                    min-height: 84px;
+                  "
+                  class="full-text"
+                >
+                  Зволожує, вирівнює тон і додає свіжості. Завершує очищення та готує шкіру до наступного кроку.
+                </div>
+              </td>
+            </tr>
+          </table>
+        </mj-text>
+      </mj-column>
+
+      <mj-column width="100%" padding="16px 8px 0 8px">
+        <mj-button
+          href="#/catalog/recommended?utm_content=nurture_2_recommended_cta"
+          css-class="btn-primary"
+        >
+          Переглянути рекомендовані засоби
+        </mj-button>
+      </mj-column>
+    </mj-section>
+    <!-- CTA -->
+    <mj-section
+      mj-class="block-box"
+      css-class="block-box"
+      background-color="#F8F7F4"
+    >
+      <mj-column width="100%">
+        <mj-text
+          align="center"
+          color="#4B574D"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="30px"
+          font-weight="400"
+          line-height="38px"
+          css-class="h2"
+          padding-top="0"
+          padding-bottom="16px"
+        >
+          Підберіть свій варіант у каталозі
+        </mj-text>
+
+        <mj-text
+          align="center"
+          color="#171717"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="16px"
+          font-weight="400"
+          line-height="24px"
+          css-class="t-body"
+          padding-top="0"
+          padding-bottom="24px"
+        >
+          Зазирніть в асортимент HiLLARY та виберіть продукти під поточний стан шкіри.
+        </mj-text>
+
+        <mj-button
+          href="#/catalog?utm_content=nurture_2_catalog_cta"
+          css-class="btn-primary"
+        >
+          Перейти до каталогу
+        </mj-button>
+      </mj-column>
+    </mj-section>
+    <!-- Footer -->
+    <mj-include path="../../components/footer.mjml" />
+  </mj-body>
+</mjml>

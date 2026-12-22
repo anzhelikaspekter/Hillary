@@ -1,0 +1,302 @@
+<mjml>
+  <mj-include path="../../components/head.mjml" />
+
+  <mj-body background-color="#FFFFFF" width="600px">
+    <!-- Header -->
+    <mj-include path="../../components/header.mjml" />
+    <!-- Hero -->
+    <mj-section
+      mj-class="block-box"
+      css-class="block-box"
+      background-color="#F8F7F4"
+    >
+      <mj-column width="100%">
+        <mj-image
+          src="../../../assets/banners/replenishment-hero-1.png"
+          alt="Сироватка Hillary Smart Hyaluronic та сонцезахисний крем Hillary VitaSun Daily Defense Cream SPF 50+ на травертині"
+          width="552px"
+          height="300px"
+          border-radius="12px"
+          css-class="img-300"
+          padding-top="0"
+          padding-bottom="24px"
+        />
+
+        <mj-text
+          align="center"
+          color="#4B574D"
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="30px"
+          font-weight="400"
+          line-height="38px"
+          css-class="h2"
+          padding-top="0"
+          padding-bottom="16px"
+        >
+          Ваші улюблені засоби ще чекають
+        </mj-text>
+
+        <mj-text
+          align="center"
+          color="#171717"
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="16px"
+          font-weight="400"
+          line-height="24px"
+          css-class="t-body"
+          padding-top="0"
+          padding-bottom="24px"
+        >
+          Можливо, ви ще не встигли поновити свій догляд. Нагадуємо про позиції
+          з попереднього замовлення, щоб легко повторити покупку, коли баночки
+          закінчаться.
+        </mj-text>
+      </mj-column>
+
+      <mj-column width="50%" padding="0 4px 4px 4px" css-class="card-col">
+        <mj-text padding="0">
+          <table
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="100%"
+            style="
+              background-color: #ffffff;
+              border: 1px solid #dedede;
+              border-radius: 12px;
+              border-collapse: separate;
+            "
+          >
+            <tr>
+              <td valign="top" style="padding: 24px">
+                <table
+                  role="presentation"
+                  cellpadding="0"
+                  cellspacing="0"
+                  border="0"
+                  width="100%"
+                >
+                  <tr>
+                    <td style="padding: 0 0 24px 0">
+                      <img
+                        src="../../../assets/products/replenishment-product-1.png"
+                        alt="Флакон сироватки Hillary Smart Hyaluronic на камені"
+                        width="224"
+                        height="200"
+                        style="
+                          display: block;
+                          width: 100%;
+                          height: 200px;
+                          object-fit: cover;
+                          border-radius: 8px;
+                        "
+                      />
+                    </td>
+                  </tr>
+                  <tr>
+                    <td
+                      valign="top"
+                      style="font-family: Helvetica, Arial, sans-serif"
+                    >
+                      <div
+                        style="
+                          font-size: 18px;
+                          font-weight: 400;
+                          line-height: 25px;
+                          color: #171717;
+                          padding-bottom: 16px;
+                        "
+                      >
+                        Hillary Smart Hyaluronic
+                      </div>
+                      <div
+                        style="
+                          font-size: 14px;
+                          font-weight: 400;
+                          line-height: 21px;
+                          color: #171717;
+                          padding-bottom: 16px;
+                          min-height: 109px;
+                        "
+                        class="full-text"
+                      >
+                        Зволожувальна сироватка для обличчя на кожен день.
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td valign="bottom" align="center" style="padding: 0">
+                      <mj-text mj-class="btn-text" css-class="btn-text">
+                        <a
+                          href="#/catalog/smart-hyaluronic?utm_content=replenishment_2_hyaluronic_cta"
+                          target="_blank"
+                          style="
+                            font-family: Helvetica, Arial, sans-serif;
+                            font-size: 16px;
+                            font-weight: 400;
+                            line-height: 20px;
+                            color: #324734;
+                            text-decoration: none;
+                            display: inline-block;
+                            padding-top: 8px;
+                          "
+                          >Замовити знову</a
+                        >
+                      </mj-text>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </mj-text>
+      </mj-column>
+
+      <mj-column width="50%" padding="0 4px 4px 4px">
+        <mj-text padding="0">
+          <table
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="100%"
+            style="
+              background-color: #ffffff;
+              border: 1px solid #dedede;
+              border-radius: 12px;
+              border-collapse: separate;
+            "
+          >
+            <tr>
+              <td valign="top" style="padding: 24px">
+                <table
+                  role="presentation"
+                  cellpadding="0"
+                  cellspacing="0"
+                  border="0"
+                  width="100%"
+                >
+                  <tr>
+                    <td style="padding: 0 0 24px 0">
+                      <img
+                        src="../../../assets/products/replenishment-product-2.png"
+                        alt="Тюбик сонцезахисного крему Hillary VitaSun Daily Defense Cream SPF 50+ на камені"
+                        width="224"
+                        height="200"
+                        style="
+                          display: block;
+                          width: 100%;
+                          height: 200px;
+                          object-fit: cover;
+                          border-radius: 8px;
+                        "
+                      />
+                    </td>
+                  </tr>
+                  <tr>
+                    <td
+                      valign="top"
+                      style="font-family: Helvetica, Arial, sans-serif"
+                    >
+                      <div
+                        style="
+                          font-size: 18px;
+                          font-weight: 400;
+                          line-height: 25px;
+                          color: #171717;
+                          padding-bottom: 16px;
+                        "
+                      >
+                        Hillary VitaSun Daily Defense Cream SPF 50+
+                      </div>
+                      <div
+                        style="
+                          font-size: 14px;
+                          font-weight: 400;
+                          line-height: 21px;
+                          color: #171717;
+                          padding-bottom: 16px;
+                        "
+                      >
+                        Сонцезахисний крем, який береже шкіру від UVA та UVB
+                        променів, фотопошкоджень і раннього старіння.
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td valign="bottom" align="center">
+                      <mj-text mj-class="btn-text" css-class="btn-text">
+                        <a
+                          href="#/catalog/vitasun-spf50?utm_content=replenishment_2_vitasun_cta"
+                          target="_blank"
+                          style="
+                            font-family: Helvetica, Arial, sans-serif;
+                            font-size: 16px;
+                            font-weight: 400;
+                            line-height: 20px;
+                            color: #324734;
+                            text-decoration: none;
+                            display: inline-block;
+                            padding-top: 8px;
+                          "
+                          >Замовити знову</a
+                        >
+                      </mj-text>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <!-- CTA -->
+    <mj-section
+      mj-class="block-box"
+      css-class="block-box"
+      background-color="#F1ECE6"
+    >
+      <mj-column width="100%">
+        <mj-text
+          align="center"
+          color="#4B574D"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="30px"
+          font-weight="400"
+          line-height="38px"
+          css-class="h2"
+          padding-top="0"
+          padding-bottom="16px"
+        >
+          Що ще є в HiLLARY
+        </mj-text>
+
+        <mj-text
+          align="center"
+          color="#171717"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="16px"
+          font-weight="400"
+          line-height="24px"
+          css-class="t-body"
+          padding-top="0"
+          padding-bottom="24px"
+        >
+          Зазирніть у каталог. Серед усього асортименту легко знайти щось нове
+          для вашої полички.
+        </mj-text>
+
+        <mj-button
+          href="#catalog?utm_content=replenishment_2_footer_cta"
+          css-class="btn-primary"
+        >
+          Відкрити каталог
+        </mj-button>
+      </mj-column>
+    </mj-section>
+    <!-- Footer -->
+    <mj-include path="../../components/footer.mjml" />
+  </mj-body>
+</mjml>

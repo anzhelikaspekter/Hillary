@@ -1,0 +1,520 @@
+<mjml>
+  <mj-include path="../../components/head.mjml" />
+
+  <mj-body background-color="#FFFFFF" width="600px">
+    <!-- Header -->
+    <mj-include path="../../components/header.mjml" />
+    <!-- Hero -->
+    <mj-section
+      mj-class="block-box"
+      css-class="block-box"
+      background-color="#F8F7F4"
+    >
+      <mj-column width="100%">
+        <mj-image
+          src="../../../assets/banners/win-back-hero-2.png"
+          alt="Подарункова коробка та засоби догляду HiLLARY на світлому камені"
+          width="552px"
+          height="300px"
+          border-radius="12px"
+          css-class="img-300"
+          padding-top="0"
+          padding-bottom="24px"
+        />
+
+        <mj-text
+          align="center"
+          color="#4B574D"
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="36px"
+          font-weight="400"
+          line-height="44px"
+          css-class="h1"
+          padding-top="0"
+          padding-bottom="16px"
+        >
+          Свіжі набори вже на сайті
+        </mj-text>
+
+        <mj-text
+          align="center"
+          color="#171717"
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="16px"
+          font-weight="400"
+          line-height="24px"
+          css-class="t-body"
+          padding-top="0"
+          padding-bottom="24px"
+        >
+          Анжеліко, якщо давно не заглядали в HiLLARY, є привід зайти. Ми зібрали кілька нових комплексів для шкіри та волосся, які легко вбудовуються у звичний догляд без зайвих кроків.
+        </mj-text>
+
+        <mj-button
+          href="#/catalog/new?utm_content=winback_2_hero_cta"
+          css-class="btn-primary"
+        >
+          Показати новинки
+        </mj-button>
+      </mj-column>
+    </mj-section>
+    <!-- Newest -->
+    <mj-section css-class="card-grid" background-color="#F1ECE6">
+      <mj-column width="100%">
+        <mj-text
+          align="center"
+          color="#4B574D"
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="30px"
+          font-weight="400"
+          line-height="38px"
+          css-class="h2"
+          padding-top="24px"
+          padding-bottom="16px"
+        >
+          Що з'явилося в каталозі
+        </mj-text>
+      </mj-column>
+
+      <mj-column width="50%" padding="0 4px 4px 8px" css-class="card-col">
+        <mj-text padding="0">
+          <table
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="100%"
+            style="
+              background-color: #ffffff;
+              border: 1px solid #dedede;
+              border-radius: 12px;
+              border-collapse: separate;
+            "
+          >
+            <tr>
+              <td valign="top" style="padding: 24px">
+                <table
+                  role="presentation"
+                  cellpadding="0"
+                  cellspacing="0"
+                  border="0"
+                  width="100%"
+                >
+                  <tr>
+                    <td style="padding: 0 0 24px 0">
+                      <img
+                        src="../../../assets/products/win-back-product-5.png"
+                        alt="Комплекс Hillary Perfect Hair Microbiome для волосся та шкіри голови"
+                        width="224"
+                        height="200"
+                        style="
+                          display: block;
+                          width: 100%;
+                          height: 200px;
+                          object-fit: cover;
+                          border-radius: 8px;
+                        "
+                      />
+                    </td>
+                  </tr>
+                  <tr>
+                    <td
+                      valign="top"
+                      style="font-family: Helvetica, Arial, sans-serif"
+                    >
+                      <div
+                        style="
+                          font-size: 18px;
+                          font-weight: 400;
+                          line-height: 25px;
+                          color: #171717;
+                          padding-bottom: 16px;
+                        "
+                      >
+                        Hillary Perfect Hair Microbiome
+                      </div>
+                      <div
+                        style="
+                          font-size: 14px;
+                          font-weight: 400;
+                          line-height: 21px;
+                          color: #171717;
+                          padding-bottom: 16px;
+                          min-height: 84px;
+                        "
+                        class="full-text"
+                      >
+                        Комплекс для шкіри голови та довжини з акцентом на баланс мікробіому.
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td valign="bottom" align="center" style="padding: 0">
+                      <mj-text mj-class="btn-text" css-class="btn-text">
+                        <a
+                          href="#/catalog/perfect-hair-microbiome?utm_content=winback_2_microbiome_cta"
+                          target="_blank"
+                          style="
+                            font-family: Helvetica, Arial, sans-serif;
+                            font-size: 16px;
+                            font-weight: 400;
+                            line-height: 20px;
+                            color: #324734;
+                            text-decoration: none;
+                            display: inline-block;
+                            padding-top: 8px;
+                          "
+                          >Переглянути →</a
+                        >
+                      </mj-text>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </mj-text>
+      </mj-column>
+
+      <mj-column width="50%" padding="0 8px 4px 4px">
+        <mj-text padding="0">
+          <table
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="100%"
+            style="
+              background-color: #ffffff;
+              border: 1px solid #dedede;
+              border-radius: 12px;
+              border-collapse: separate;
+            "
+          >
+            <tr>
+              <td valign="top" style="padding: 24px">
+                <table
+                  role="presentation"
+                  cellpadding="0"
+                  cellspacing="0"
+                  border="0"
+                  width="100%"
+                >
+                  <tr>
+                    <td style="padding: 0 0 24px 0">
+                      <img
+                        src="../../../assets/products/win-back-product-6.png"
+                        alt="Комплекс Hillary Perfect Niacinamide Balance з ніацинамідом"
+                        width="224"
+                        height="200"
+                        style="
+                          display: block;
+                          width: 100%;
+                          height: 200px;
+                          object-fit: cover;
+                          border-radius: 8px;
+                        "
+                      />
+                    </td>
+                  </tr>
+                  <tr>
+                    <td
+                      valign="top"
+                      style="font-family: Helvetica, Arial, sans-serif"
+                    >
+                      <div
+                        style="
+                          font-size: 18px;
+                          font-weight: 400;
+                          line-height: 25px;
+                          color: #171717;
+                          padding-bottom: 16px;
+                        "
+                      >
+                        Hillary Perfect Niacinamide Balance
+                      </div>
+                      <div
+                        style="
+                          font-size: 14px;
+                          font-weight: 400;
+                          line-height: 21px;
+                          color: #171717;
+                          padding-bottom: 16px;
+                        "
+                      >
+                        Формули з ніацинамідом для жирної й комбінованої шкіри, коли треба тримати себум під контролем.
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td valign="bottom" align="center">
+                      <mj-text mj-class="btn-text" css-class="btn-text">
+                        <a
+                          href="#/catalog/perfect-niacinamide-balance?utm_content=winback_2_niacinamide_cta"
+                          target="_blank"
+                          style="
+                            font-family: Helvetica, Arial, sans-serif;
+                            font-size: 16px;
+                            font-weight: 400;
+                            line-height: 20px;
+                            color: #324734;
+                            text-decoration: none;
+                            display: inline-block;
+                            padding-top: 8px;
+                          "
+                          >Переглянути →</a
+                        >
+                      </mj-text>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </mj-text>
+      </mj-column>
+
+      <mj-column width="50%" padding="4px 4px 0 8px" css-class="card-col">
+        <mj-text padding="0">
+          <table
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="100%"
+            style="
+              background-color: #ffffff;
+              border: 1px solid #dedede;
+              border-radius: 12px;
+              border-collapse: separate;
+            "
+          >
+            <tr>
+              <td valign="top" style="padding: 24px">
+                <table
+                  role="presentation"
+                  cellpadding="0"
+                  cellspacing="0"
+                  border="0"
+                  width="100%"
+                >
+                  <tr>
+                    <td style="padding: 0 0 24px 0">
+                      <img
+                        src="../../../assets/products/win-back-product-7.png"
+                        alt="Комплекс Hillary Perfect Centella Deep Hydration з центелою"
+                        width="224"
+                        height="200"
+                        style="
+                          display: block;
+                          width: 100%;
+                          height: 200px;
+                          object-fit: cover;
+                          border-radius: 8px;
+                        "
+                      />
+                    </td>
+                  </tr>
+                  <tr>
+                    <td
+                      valign="top"
+                      style="font-family: Helvetica, Arial, sans-serif"
+                    >
+                      <div
+                        style="
+                          font-size: 18px;
+                          font-weight: 400;
+                          line-height: 25px;
+                          color: #171717;
+                          padding-bottom: 16px;
+                        "
+                      >
+                        Hillary Perfect Centella Deep Hydration
+                      </div>
+                      <div
+                        style="
+                          font-size: 14px;
+                          font-weight: 400;
+                          line-height: 21px;
+                          color: #171717;
+                          padding-bottom: 16px;
+                        "
+                      >
+                        Комплекс із центелою для сухої та нормальної шкіри, яка швидко реагує на сухість і роздратування.
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td valign="bottom" align="center" style="padding: 0">
+                      <mj-text mj-class="btn-text" css-class="btn-text">
+                        <a
+                          href="#/catalog/perfect-centella-hydration?utm_content=winback_2_centella_cta"
+                          target="_blank"
+                          style="
+                            font-family: Helvetica, Arial, sans-serif;
+                            font-size: 16px;
+                            font-weight: 400;
+                            line-height: 20px;
+                            color: #324734;
+                            text-decoration: none;
+                            display: inline-block;
+                            padding-top: 8px;
+                          "
+                          >Переглянути →</a
+                        >
+                      </mj-text>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </mj-text>
+      </mj-column>
+
+      <mj-column width="50%" padding="4px 8px 0 4px">
+        <mj-text padding="0">
+          <table
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="100%"
+            style="
+              background-color: #ffffff;
+              border: 1px solid #dedede;
+              border-radius: 12px;
+              border-collapse: separate;
+            "
+          >
+            <tr>
+              <td valign="top" style="padding: 24px">
+                <table
+                  role="presentation"
+                  cellpadding="0"
+                  cellspacing="0"
+                  border="0"
+                  width="100%"
+                >
+                  <tr>
+                    <td style="padding: 0 0 24px 0">
+                      <img
+                        src="../../../assets/products/win-back-product-8.png"
+                        alt="Набір Perfect Salicylic Hair Reset для оновлення шкіри голови"
+                        width="224"
+                        height="200"
+                        style="
+                          display: block;
+                          width: 100%;
+                          height: 200px;
+                          object-fit: cover;
+                          border-radius: 8px;
+                        "
+                      />
+                    </td>
+                  </tr>
+                  <tr>
+                    <td
+                      valign="top"
+                      style="font-family: Helvetica, Arial, sans-serif"
+                    >
+                      <div
+                        style="
+                          font-size: 18px;
+                          font-weight: 400;
+                          line-height: 25px;
+                          color: #171717;
+                          padding-bottom: 16px;
+                        "
+                      >
+                        Perfect Salicylic Hair Reset
+                      </div>
+                      <div
+                        style="
+                          font-size: 14px;
+                          font-weight: 400;
+                          line-height: 21px;
+                          color: #171717;
+                          padding-bottom: 16px;
+                        "
+                        class="full-text"
+                      >
+                        Набір для м'якого оновлення шкіри голови та відновлення волосся.
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td valign="bottom" align="center">
+                      <mj-text mj-class="btn-text" css-class="btn-text">
+                        <a
+                          href="#/catalog/perfect-salicylic-hair-reset?utm_content=winback_2_salicylic_cta"
+                          target="_blank"
+                          style="
+                            font-family: Helvetica, Arial, sans-serif;
+                            font-size: 16px;
+                            font-weight: 400;
+                            line-height: 20px;
+                            color: #324734;
+                            text-decoration: none;
+                            display: inline-block;
+                            padding-top: 8px;
+                          "
+                          >Переглянути →</a
+                        >
+                      </mj-text>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <!-- CTA -->
+    <mj-section
+      mj-class="block-box"
+      css-class="block-box"
+      background-color="#F8F7F4"
+    >
+      <mj-column width="100%">
+        <mj-text
+          align="center"
+          color="#4B574D"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="30px"
+          font-weight="400"
+          line-height="38px"
+          css-class="h2"
+          padding-top="0"
+          padding-bottom="16px"
+        >
+          Це ще не все
+        </mj-text>
+
+        <mj-text
+          align="center"
+          color="#171717"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="16px"
+          font-weight="400"
+          line-height="24px"
+          css-class="t-body"
+          padding-top="0"
+          padding-bottom="24px"
+        >
+          У каталозі є й інші позиції, але простіше прогорнути самій і вибрати те, що зачепить погляд.
+        </mj-text>
+
+        <mj-button
+          href="#/catalog/new?utm_content=winback_2_footer_cta"
+          css-class="btn-primary"
+        >
+          Усі новинки HiLLARY
+        </mj-button>
+      </mj-column>
+    </mj-section>
+    <!-- Footer -->
+    <mj-include path="../../components/footer.mjml" />
+  </mj-body>
+</mjml>

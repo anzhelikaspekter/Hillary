@@ -1,0 +1,550 @@
+<mjml>
+  <mj-include path="../../components/head.mjml" />
+
+  <mj-body background-color="#FFFFFF" width="600px">
+    <!-- Header -->
+    <mj-include path="../../components/header.mjml" />
+    <!-- Hero -->
+    <mj-section
+      mj-class="block-box"
+      css-class="block-box hero-section"
+      background-color="#F8F7F4"
+    >
+      <mj-column width="100%">
+        <mj-image
+          src="../../../assets/banners/cross-sell-hero-2.png"
+          alt="Сироватка та крем HiLLARY на світлому камені"
+          width="552px"
+          height="300px"
+          border-radius="12px"
+          css-class="img-300"
+          padding-top="0"
+          padding-bottom="24px"
+        />
+
+        <mj-text
+          align="center"
+          color="#4B574D"
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="36px"
+          font-weight="400"
+          line-height="44px"
+          css-class="h1"
+          padding-top="0"
+          padding-bottom="16px"
+        >
+          Ще трохи турботи про себе
+        </mj-text>
+
+        <mj-text
+          align="center"
+          color="#171717"
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="16px"
+          font-weight="400"
+          line-height="24px"
+          css-class="t-body"
+          padding-top="0"
+          padding-bottom="24px"
+        >
+          Вітаємо, Анжеліка! Пам'ятаєте нашу добірку для догляду? Ми вирішили нагадати про неї ще раз.
+        </mj-text>
+      </mj-column>
+
+      <mj-column width="100%" padding="0">
+        <mj-text padding="0 0 16px 0">
+          <table
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="100%"
+            style="
+              background-color: #ffffff;
+              border: 1px solid #dedede;
+              border-radius: 12px;
+              border-collapse: separate;
+            "
+          >
+            <tr>
+              <td style="padding: 24px 24px 16px 24px">
+                <img
+                  src="../../../assets/products/cross-sell-product-1.png"
+                  alt="Флакон сироватки Hillary Smart Hyaluronic на травертині"
+                  width="504"
+                  height="300"
+                  css-class="img-300"
+                  style="
+                    display: block;
+                    width: 100%;
+                    max-width: 552px;
+                    height: auto;
+                    max-height: 300px;
+                    object-fit: cover;
+                    border-radius: 8px;
+                    border: 0;
+                  "
+                />
+              </td>
+            </tr>
+
+            <tr>
+              <td
+                class="product-card-body"
+                style="
+                  padding: 0 24px 24px 24px;
+                  font-family: Helvetica, Arial, sans-serif;
+                  color: #171717;
+                "
+              >
+                <div
+                  style="
+                    font-size: 24px;
+                    font-weight: 400;
+                    line-height: 31px;
+                    color: #171717;
+                    padding-bottom: 4px;
+                  "
+                  css-class="h3"
+                >
+                  Hillary Smart Hyaluronic
+                </div>
+                <div
+                  style="
+                    font-size: 12px;
+                    font-weight: 400;
+                    line-height: 17px;
+                    color: #666666;
+                    padding-bottom: 16px;
+                  "
+                  css-class="t-caption"
+                >
+                  Сироватка для обличчя
+                </div>
+
+                <div
+                  style="
+                    font-size: 18px;
+                    font-weight: 700;
+                    line-height: 25px;
+                    color: #171717;
+                    padding-bottom: 8px;
+                  "
+                  css-class="h4"
+                >
+                  Опис продукту
+                </div>
+                <div
+                  style="
+                    font-size: 16px;
+                    font-weight: 400;
+                    line-height: 24px;
+                    color: #171717;
+                    padding-bottom: 16px;
+                  "
+                  css-class="t-body"
+                >
+                  Гіалуронова сироватка на кожен день.
+                </div>
+
+                <div
+                  style="
+                    font-size: 18px;
+                    font-weight: 700;
+                    line-height: 25px;
+                    color: #171717;
+                    padding-bottom: 8px;
+                  "
+                  css-class="h4"
+                >
+                  Основні переваги
+                </div>
+                <div
+                  style="
+                    font-size: 16px;
+                    font-weight: 400;
+                    line-height: 24px;
+                    color: #171717;
+                    padding-bottom: 24px;
+                  "
+                  css-class="t-body"
+                >
+                  Зволожує шкіру, додає їй пружності й гладкості без відчуття липкості.
+                </div>
+
+                <table
+                  role="presentation"
+                  cellpadding="0"
+                  cellspacing="0"
+                  border="0"
+                  width="100%"
+                >
+                  <tr class="product-price-row">
+                    <td
+                      valign="middle"
+                      class="product-price-cell"
+                      style="
+                        font-family: Helvetica, Arial, sans-serif;
+                        color: #171717;
+                      "
+                    >
+                      <table
+                        role="presentation"
+                        cellpadding="0"
+                        cellspacing="0"
+                        border="0"
+                        class="product-price-inner"
+                        style="width: auto"
+                      >
+                        <tr>
+                          <td
+                            valign="middle"
+                            style="
+                              font-size: 16px;
+                              font-weight: 400;
+                              line-height: 24px;
+                              color: #171717;
+                              padding-right: 24px;
+                              white-space: nowrap;
+                            "
+                            css-class="t-body"
+                          >
+                            Ціна
+                          </td>
+                          <td
+                            valign="middle"
+                            class="product-price-value-cell"
+                            style="color: #171717; white-space: nowrap"
+                          >
+                            <span
+                              style="
+                                font-size: 24px;
+                                font-weight: 700;
+                                line-height: 32px;
+                                margin-right: 4px;
+                              "
+                              css-class="h3"
+                            >
+                              549
+                            </span>
+                            <span
+                              style="
+                                font-size: 16px;
+                                font-weight: 700;
+                                line-height: 24px;
+                              "
+                              css-class="t-body"
+                            >
+                              грн
+                            </span>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                    <td align="right" valign="middle" class="product-cta-cell">
+                      <a
+                        href="#/catalog/smart-hyaluronic?utm_content=cross_sell_2_hyaluronic_cta"
+                        style="
+                          display: inline-block;
+                          background-color: #324734;
+                          color: #f1ece6;
+                          font-family: Helvetica, Arial, sans-serif;
+                          font-size: 16px;
+                          font-weight: 400;
+                          line-height: 24px;
+                          text-decoration: none;
+                          padding: 12px 24px;
+                          border-radius: 999px;
+                          text-align: center;
+                          white-space: nowrap;
+                        "
+                      >
+                        Переглянути продукт
+                      </a>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </mj-text>
+
+        <mj-text padding="0">
+          <table
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="100%"
+            style="
+              background-color: #ffffff;
+              border: 1px solid #dedede;
+              border-radius: 12px;
+              border-collapse: separate;
+            "
+          >
+            <tr>
+              <td style="padding: 24px 24px 16px 24px">
+                <img
+                  src="../../../assets/products/cross-sell-product-2.png"
+                  alt="Крем Hillary Corneotherapy Intense Care 5 oil’s у білій баночці на камені"
+                  width="504"
+                  height="300"
+                  css-class="img-300"
+                  style="
+                    display: block;
+                    width: 100%;
+                    max-width: 552px;
+                    height: auto;
+                    max-height: 300px;
+                    object-fit: cover;
+                    border-radius: 8px;
+                    border: 0;
+                  "
+                />
+              </td>
+            </tr>
+
+            <tr>
+              <td
+                class="product-card-body"
+                style="
+                  padding: 0 24px 24px 24px;
+                  font-family: Helvetica, Arial, sans-serif;
+                  color: #171717;
+                "
+              >
+                <div
+                  style="
+                    font-size: 24px;
+                    font-weight: 400;
+                    line-height: 31px;
+                    color: #171717;
+                    padding-bottom: 4px;
+                  "
+                  css-class="h3"
+                >
+                  Hillary Corneotherapy Intense Care 5 oil’s
+                </div>
+                <div
+                  style="
+                    font-size: 12px;
+                    font-weight: 400;
+                    line-height: 17px;
+                    color: #666666;
+                    padding-bottom: 16px;
+                  "
+                  css-class="t-caption"
+                >
+                  Крем для обличчя
+                </div>
+
+                <div
+                  style="
+                    font-size: 18px;
+                    font-weight: 700;
+                    line-height: 25px;
+                    color: #171717;
+                    padding-bottom: 8px;
+                  "
+                  css-class="h4"
+                >
+                  Опис продукту
+                </div>
+                <div
+                  style="
+                    font-size: 16px;
+                    font-weight: 400;
+                    line-height: 24px;
+                    color: #171717;
+                    padding-bottom: 16px;
+                  "
+                  css-class="t-body"
+                >
+                  Крем із комплексом олій для живлення та пом'якшення.
+                </div>
+
+                <div
+                  style="
+                    font-size: 18px;
+                    font-weight: 700;
+                    line-height: 25px;
+                    color: #171717;
+                    padding-bottom: 8px;
+                  "
+                  css-class="h4"
+                >
+                  Основні переваги
+                </div>
+                <div
+                  style="
+                    font-size: 16px;
+                    font-weight: 400;
+                    line-height: 24px;
+                    color: #171717;
+                    padding-bottom: 24px;
+                  "
+                  css-class="t-body"
+                >
+                  Прибирає відчуття сухості, заспокоює та захищає шкіру від вітру й перепадів температури.
+                </div>
+
+                <table
+                  role="presentation"
+                  cellpadding="0"
+                  cellspacing="0"
+                  border="0"
+                  width="100%"
+                >
+                  <tr class="product-price-row">
+                    <td
+                      valign="middle"
+                      class="product-price-cell"
+                      style="
+                        font-family: Helvetica, Arial, sans-serif;
+                        color: #171717;
+                      "
+                    >
+                      <table
+                        role="presentation"
+                        cellpadding="0"
+                        cellspacing="0"
+                        border="0"
+                        class="product-price-inner"
+                        style="width: auto"
+                      >
+                        <tr>
+                          <td
+                            valign="middle"
+                            style="
+                              font-size: 16px;
+                              font-weight: 400;
+                              line-height: 24px;
+                              color: #171717;
+                              padding-right: 24px;
+                              white-space: nowrap;
+                            "
+                            css-class="t-body"
+                          >
+                            Ціна
+                          </td>
+                          <td
+                            valign="middle"
+                            class="product-price-value-cell"
+                            style="color: #171717; white-space: nowrap"
+                          >
+                            <span
+                              style="
+                                font-size: 24px;
+                                font-weight: 700;
+                                line-height: 32px;
+                                margin-right: 4px;
+                              "
+                              css-class="h3"
+                            >
+                              699
+                            </span>
+                            <span
+                              style="
+                                font-size: 16px;
+                                font-weight: 700;
+                                line-height: 24px;
+                              "
+                              css-class="t-body"
+                            >
+                              грн
+                            </span>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                    <td align="right" valign="middle" class="product-cta-cell">
+                      <a
+                        href="#/catalog/corneotherapy-5-oils?utm_content=cross_sell_2_cream_cta"
+                        style="
+                          display: inline-block;
+                          background-color: #324734;
+                          color: #f1ece6;
+                          font-family: Helvetica, Arial, sans-serif;
+                          font-size: 16px;
+                          font-weight: 400;
+                          line-height: 24px;
+                          text-decoration: none;
+                          padding: 12px 24px;
+                          border-radius: 999px;
+                          text-align: center;
+                          white-space: nowrap;
+                        "
+                      >
+                        Переглянути продукт
+                      </a>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <!-- Banner -->
+    <mj-section padding="0" background-color="#F8F7F4">
+      <mj-column width="100%" padding="0">
+        <mj-image
+          src="../../../assets/banners/cross-sell-cta-2.png"
+          alt="Текстура крему та крапля сироватки HiLLARY на кераміці"
+          width="600px"
+          height="300px"
+          border-radius="0px !important"
+          css-class="img-300"
+          padding="0"
+        />
+      </mj-column>
+    </mj-section>
+    <!-- CTA -->
+    <mj-section
+      mj-class="block-box"
+      css-class="block-box"
+      background-color="#F8F7F4"
+    >
+      <mj-column width="100%">
+        <mj-text
+          align="center"
+          color="#4B574D"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="30px"
+          font-weight="400"
+          line-height="38px"
+          css-class="h2"
+          padding-top="0"
+          padding-bottom="16px"
+        >
+          Обирайте те, що відгукується зараз
+        </mj-text>
+
+        <mj-text
+          align="center"
+          color="#171717"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="16px"
+          font-weight="400"
+          line-height="24px"
+          css-class="t-body"
+          padding-top="0"
+          padding-bottom="24px"
+        >
+          Ми зібрали засоби, які добре поєднуються з вашою попередньою покупкою. Загляньте в добірку, раптом знайдеться щось доречне для вашої полички.
+        </mj-text>
+
+        <mj-button
+          href="#/catalog/recommended?utm_content=cross_sell_2_footer_cta"
+          css-class="btn-primary"
+        >
+          Переглянути рекомендації
+        </mj-button>
+      </mj-column>
+    </mj-section>
+    <!-- Footer -->
+    <mj-include path="../../components/footer.mjml" />
+  </mj-body>
+</mjml>

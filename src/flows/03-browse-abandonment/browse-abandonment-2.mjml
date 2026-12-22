@@ -1,0 +1,801 @@
+<mjml>
+  <mj-include path="../../components/head.mjml" />
+
+  <mj-body background-color="#FFFFFF" width="600px">
+    <!-- Header -->
+    <mj-include path="../../components/header.mjml" />
+    <!-- Hero -->
+    <mj-section
+      mj-class="block-box"
+      css-class="block-box"
+      background-color="#F8F7F4"
+    >
+      <mj-column width="100%">
+        <mj-text
+          align="center"
+          color="#4B574D"
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="36px"
+          font-weight="400"
+          line-height="44px"
+          css-class="h1"
+          padding-top="0"
+          padding-bottom="16px"
+        >
+          Чим хороша ця сироватка
+        </mj-text>
+
+        <mj-text
+          align="center"
+          color="#171717"
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="16px"
+          font-weight="400"
+          line-height="24px"
+          css-class="t-body"
+          padding-top="0"
+          padding-bottom="24px"
+        >
+          Ви дивилися її на сайті. Коротко розказуємо, як вона працює, що
+          всередині та що про неї пишуть ті, хто вже користується.
+        </mj-text>
+      </mj-column>
+
+      <mj-column width="100%" padding="0">
+        <mj-text padding="0">
+          <table
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="100%"
+            style="
+              background-color: #ffffff;
+              border: 1px solid #dedede;
+              border-radius: 12px;
+              border-collapse: separate;
+            "
+          >
+            <tr>
+              <td style="padding: 24px 24px 16px 24px">
+                <img
+                  src="../../../assets/products/browse-abandonment-product-3.png"
+                  alt="Сироватка Hillary Pure Hyaluronic на травертині з краплями текстури"
+                  width="504"
+                  height="300"
+                  css-class="img-300"
+                  style="
+                    display: block;
+                    width: 100%;
+                    max-width: 552px;
+                    height: auto;
+                    max-height: 300px;
+                    object-fit: cover;
+                    border-radius: 8px;
+                    border: 0;
+                  "
+                />
+              </td>
+            </tr>
+
+            <tr>
+              <td
+                class="product-card-body"
+                style="
+                  padding: 0 24px 24px 24px;
+                  font-family: Helvetica, Arial, sans-serif;
+                  color: #171717;
+                "
+              >
+                <div
+                  style="
+                    font-size: 24px;
+                    font-weight: 400;
+                    line-height: 31px;
+                    color: #171717;
+                    padding-bottom: 4px;
+                  "
+                  css-class="h3"
+                >
+                  Hillary Pure Hyaluronic
+                </div>
+                <div
+                  style="
+                    font-size: 12px;
+                    font-weight: 400;
+                    line-height: 17px;
+                    color: #666666;
+                    padding-bottom: 16px;
+                  "
+                  css-class="t-caption"
+                >
+                  Зволожувальна сироватка для обличчя
+                </div>
+
+                <div
+                  style="
+                    font-size: 18px;
+                    font-weight: 700;
+                    line-height: 25px;
+                    color: #171717;
+                    padding-bottom: 8px;
+                  "
+                  css-class="h4"
+                >
+                  Опис продукту
+                </div>
+                <div
+                  style="
+                    font-size: 16px;
+                    font-weight: 400;
+                    line-height: 24px;
+                    color: #171717;
+                    padding-bottom: 16px;
+                  "
+                  css-class="t-body"
+                >
+                  Легка формула з гіалуроновою та поліглутаміновою кислотами. Насичує шкіру вологою, прибирає відчуття сухості й робить обличчя м'яким на дотик.
+                </div>
+
+                <table
+                  role="presentation"
+                  cellpadding="0"
+                  cellspacing="0"
+                  border="0"
+                  width="100%"
+                >
+                  <tr class="product-price-row">
+                    <td
+                      valign="middle"
+                      class="product-price-cell"
+                      style="
+                        font-family: Helvetica, Arial, sans-serif;
+                        color: #171717;
+                      "
+                    >
+                      <table
+                        role="presentation"
+                        cellpadding="0"
+                        cellspacing="0"
+                        border="0"
+                        class="product-price-inner"
+                        style="width: auto"
+                      >
+                        <tr>
+                          <td
+                            valign="middle"
+                            style="
+                              font-size: 16px;
+                              font-weight: 400;
+                              line-height: 24px;
+                              color: #171717;
+                              padding-right: 24px;
+                              white-space: nowrap;
+                            "
+                            css-class="t-body"
+                          >
+                            Ціна
+                          </td>
+                          <td
+                            valign="middle"
+                            class="product-price-value-cell"
+                            style="color: #171717; white-space: nowrap"
+                          >
+                            <span
+                              style="
+                                font-size: 24px;
+                                font-weight: 700;
+                                line-height: 32px;
+                                margin-right: 4px;
+                              "
+                              css-class="h3"
+                            >
+                              726
+                            </span>
+                            <span
+                              style="
+                                font-size: 16px;
+                                font-weight: 700;
+                                line-height: 24px;
+                              "
+                              css-class="t-body"
+                            >
+                              грн
+                            </span>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                    <td align="right" valign="middle" class="product-cta-cell">
+                      <a
+                        href="#/catalog/pure-hyaluronic?utm_content=browse_2_product_cta"
+                        style="
+                          display: inline-block;
+                          background-color: #324734;
+                          color: #f1ece6;
+                          font-family: Helvetica, Arial, sans-serif;
+                          font-size: 16px;
+                          font-weight: 400;
+                          line-height: 24px;
+                          text-decoration: none;
+                          padding: 12px 24px;
+                          border-radius: 999px;
+                          text-align: center;
+                          white-space: nowrap;
+                        "
+                      >
+                        Переглянути продукт
+                      </a>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <!-- Info -->
+    <mj-section
+      mj-class="block-box"
+      css-class="block-box"
+      background-color="#F1ECE6"
+    >
+      <mj-column width="100%">
+        <mj-text
+          align="center"
+          color="#4B574D"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="30px"
+          font-weight="400"
+          line-height="38px"
+          css-class="h1"
+          padding-top="0"
+          padding-bottom="24px"
+        >
+          Два головні компоненти у складі
+        </mj-text>
+
+        <mj-text padding="0">
+          <table
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="100%"
+            style="
+              background-color: #ffffff;
+              border: 1px solid #dedede;
+              border-radius: 12px;
+              border-collapse: separate;
+            "
+          >
+            <tr>
+              <td style="padding: 24px 24px 16px 24px">
+                <img
+                  src="../../../assets/products/browse-abandonment-product-4.png"
+                  alt="Флакон Hillary Pure Hyaluronic та текстура на камені"
+                  width="504"
+                  height="300"
+                  style="
+                    display: block;
+                    width: 100%;
+                    max-width: 504px;
+                    height: auto;
+                    max-height: 300px;
+                    object-fit: cover;
+                    border-radius: 8px;
+                    border: 0;
+                  "
+                />
+              </td>
+            </tr>
+
+            <tr>
+              <td
+                class="feature-card-body"
+                style="
+                  padding: 0 24px 24px 24px;
+                  font-family: Helvetica, Arial, sans-serif;
+                  color: #171717;
+                "
+              >
+                <div
+                  style="
+                    font-size: 18px;
+                    font-weight: 700;
+                    line-height: 25px;
+                    color: #161f33;
+                    padding-bottom: 8px;
+                  "
+                >
+                  Особливість &#8470;1. Гіалуронова кислота
+                </div>
+                <div
+                  style="
+                    font-size: 16px;
+                    font-weight: 400;
+                    line-height: 24px;
+                    color: #171717;
+                    padding-bottom: 16px;
+                  "
+                >
+                  Утримує вологу на поверхні шкіри, щоб вона не пересихала протягом дня.
+                </div>
+
+                <div
+                  style="
+                    font-size: 18px;
+                    font-weight: 700;
+                    line-height: 25px;
+                    color: #161f33;
+                    padding-bottom: 8px;
+                  "
+                >
+                  Особливість &#8470;2. Поліглутамінова кислота (PGA)
+                </div>
+                <div
+                  style="
+                    font-size: 16px;
+                    font-weight: 400;
+                    line-height: 24px;
+                    color: #171717;
+                    margin: 0;
+                  "
+                >
+                  Не дає гіалуроновій кислоті швидко випаровуватися та підсилює її дію.
+                </div>
+              </td>
+            </tr>
+          </table>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <!-- Reviews -->
+    <mj-section
+      mj-class="block-box"
+      css-class="block-box"
+      background-color="#F8F7F4"
+    >
+      <mj-column width="100%">
+        <mj-text
+          align="center"
+          color="#4B574D"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="30px"
+          font-weight="400"
+          line-height="38px"
+          css-class="h2"
+          padding-top="0"
+          padding-bottom="24px"
+        >
+          Що пишуть покупці
+        </mj-text>
+
+        <mj-text padding="0">
+          <table
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="100%"
+          >
+            <tr>
+              <td style="padding-bottom: 8px">
+                <table
+                  role="presentation"
+                  cellpadding="0"
+                  cellspacing="0"
+                  border="0"
+                  width="100%"
+                  style="
+                    background-color: #ffffff;
+                    border: 1px solid #dedede;
+                    border-radius: 8px;
+                    border-collapse: separate;
+                  "
+                >
+                  <tr>
+                    <td style="padding: 16px">
+                      <table
+                        role="presentation"
+                        cellpadding="0"
+                        cellspacing="0"
+                        border="0"
+                        width="100%"
+                        style="margin-bottom: 16px"
+                      >
+                        <tr>
+                          <td
+                            valign="middle"
+                            style="
+                              font-family: Helvetica, Arial, sans-serif;
+                              font-size: 18px;
+                              font-weight: 400;
+                              line-height: 25px;
+                              color: #161f33;
+                            "
+                          >
+                            Дар&rsquo;я Коровченко
+                          </td>
+                          <td
+                            align="right"
+                            valign="middle"
+                            aria-label="5 з 5"
+                            style="
+                              font-family: Helvetica, Arial, sans-serif;
+                              font-size: 15px;
+                              line-height: 16px;
+                              letter-spacing: 2px;
+                              color: #ea5734;
+                              white-space: nowrap;
+                            "
+                          >
+                            &#9733;&#9733;&#9733;&#9733;&#9733;
+                          </td>
+                        </tr>
+                      </table>
+
+                      <div
+                        style="
+                          font-family: Helvetica, Arial, sans-serif;
+                          font-size: 16px;
+                          font-style: italic;
+                          font-weight: 400;
+                          line-height: 24px;
+                          color: #171717;
+                          margin: 0;
+                        "
+                      >
+                        &laquo;Сироватка просто супер! Чудово зволожує, швидко
+                        поглинається, не скочується і не липне. Буду брати ще.
+                        Рекомендую!&raquo;
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                <table
+                  role="presentation"
+                  cellpadding="0"
+                  cellspacing="0"
+                  border="0"
+                  width="100%"
+                  style="
+                    background-color: #ffffff;
+                    border: 1px solid #dedede;
+                    border-radius: 8px;
+                    border-collapse: separate;
+                  "
+                >
+                  <tr>
+                    <td style="padding: 16px">
+                      <table
+                        role="presentation"
+                        cellpadding="0"
+                        cellspacing="0"
+                        border="0"
+                        width="100%"
+                        style="margin-bottom: 16px"
+                      >
+                        <tr>
+                          <td
+                            valign="middle"
+                            style="
+                              font-family: Helvetica, Arial, sans-serif;
+                              font-size: 18px;
+                              font-weight: 400;
+                              line-height: 25px;
+                              color: #161f33;
+                            "
+                          >
+                            Скорина Ірина
+                          </td>
+                          <td
+                            align="right"
+                            valign="middle"
+                            aria-label="5 з 5"
+                            style="
+                              font-family: Helvetica, Arial, sans-serif;
+                              font-size: 15px;
+                              line-height: 16px;
+                              letter-spacing: 2px;
+                              color: #ea5734;
+                              white-space: nowrap;
+                            "
+                          >
+                            &#9733;&#9733;&#9733;&#9733;&#9733;
+                          </td>
+                        </tr>
+                      </table>
+
+                      <div
+                        style="
+                          font-family: Helvetica, Arial, sans-serif;
+                          font-size: 16px;
+                          font-style: italic;
+                          font-weight: 400;
+                          line-height: 24px;
+                          color: #171717;
+                          margin: 0;
+                        "
+                      >
+                        &laquo;Прекрасно зволожує, шкіра доглянута і наповнена.
+                        Подобається дуже.&raquo;
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <!-- Recommendation  -->
+    <mj-section css-class="card-grid" background-color="#F1ECE6">
+      <mj-column width="100%">
+        <mj-text
+          align="center"
+          color="#4B574D"
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="30px"
+          font-weight="400"
+          line-height="38px"
+          css-class="h2"
+          padding-top="24px"
+          padding-bottom="24px"
+        >
+          З чим зручно поєднувати
+        </mj-text>
+      </mj-column>
+
+      <mj-column width="50%" padding="0 4px 4px 8px" css-class="card-col">
+        <mj-text padding="0">
+          <table
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="100%"
+            style="
+              background-color: #ffffff;
+              border: 1px solid #dedede;
+              border-radius: 12px;
+              border-collapse: separate;
+            "
+          >
+            <tr>
+              <td valign="top" style="padding: 24px">
+                <table
+                  role="presentation"
+                  cellpadding="0"
+                  cellspacing="0"
+                  border="0"
+                  width="100%"
+                >
+                  <tr>
+                    <td style="padding: 0 0 24px 0">
+                      <img
+                        src="../../../assets/products/browse-abandonment-product-1.png"
+                        alt="Флюїд Hillary Vitamin C Intensive Skin Revitalization Fluid на камені"
+                        width="224"
+                        height="200"
+                        style="
+                          display: block;
+                          width: 100%;
+                          height: 200px;
+                          object-fit: cover;
+                          border-radius: 8px;
+                        "
+                      />
+                    </td>
+                  </tr>
+                  <tr>
+                    <td
+                      valign="top"
+                      style="font-family: Helvetica, Arial, sans-serif"
+                    >
+                      <div
+                        style="
+                          font-size: 18px;
+                          font-weight: 400;
+                          line-height: 25px;
+                          color: #171717;
+                          padding-bottom: 16px;
+                        "
+                      >
+                        Hillary Vitamin C Intensive Skin Revitalization Fluid
+                      </div>
+                      <div
+                        style="
+                          font-size: 14px;
+                          font-weight: 400;
+                          line-height: 21px;
+                          color: #171717;
+                          padding-bottom: 16px;
+                        "
+                      >
+                        Олійний флюїд із жожоба, арганою, скваланом і вітаміном Е. Живить і пом'якшує шкіру.
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td valign="bottom" align="center" style="padding: 0">
+                      <mj-text mj-class="btn-text" css-class="btn-text">
+                        <a
+                          href="#/catalog/vitamin-c-fluid?utm_content=browse_2_vitaminc_cta"
+                          target="_blank"
+                          style="
+                            font-family: Helvetica, Arial, sans-serif;
+                            font-size: 16px;
+                            font-weight: 400;
+                            line-height: 20px;
+                            color: #324734;
+                            text-decoration: none;
+                            display: inline-block;
+                            padding-top: 8px;
+                          "
+                          >Переглянути →</a
+                        >
+                      </mj-text>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </mj-text>
+      </mj-column>
+
+      <mj-column width="50%" padding="0 8px 4px 4px">
+        <mj-text padding="0">
+          <table
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="100%"
+            style="
+              background-color: #ffffff;
+              border: 1px solid #dedede;
+              border-radius: 12px;
+              border-collapse: separate;
+            "
+          >
+            <tr>
+              <td valign="top" style="padding: 24px">
+                <table
+                  role="presentation"
+                  cellpadding="0"
+                  cellspacing="0"
+                  border="0"
+                  width="100%"
+                >
+                  <tr>
+                    <td style="padding: 0 0 24px 0">
+                      <img
+                        src="../../../assets/products/browse-abandonment-product-2.png"
+                        alt="Сонцезахисна сироватка SPF30 HILLARY на камені"
+                        width="224"
+                        height="200"
+                        style="
+                          display: block;
+                          width: 100%;
+                          height: 200px;
+                          object-fit: cover;
+                          border-radius: 8px;
+                        "
+                      />
+                    </td>
+                  </tr>
+                  <tr>
+                    <td
+                      valign="top"
+                      style="font-family: Helvetica, Arial, sans-serif"
+                    >
+                      <div
+                        style="
+                          font-size: 18px;
+                          font-weight: 400;
+                          line-height: 25px;
+                          color: #171717;
+                          padding-bottom: 16px;
+                        "
+                      >
+                        Сонцезахисна сироватка SPF30 HILLARY
+                      </div>
+                      <div
+                        style="
+                          font-size: 14px;
+                          font-weight: 400;
+                          line-height: 21px;
+                          color: #171717;
+                          padding-bottom: 16px;
+                          min-height: 63px;
+                        "
+                        class="full-text"
+                      >
+                        Захищає від UVA та UVB променів, не пересушує шкіру.
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td valign="bottom" align="center">
+                      <mj-text mj-class="btn-text" css-class="btn-text">
+                        <a
+                          href="#/catalog/spf30-serum?utm_content=browse_2_spf30_cta"
+                          target="_blank"
+                          style="
+                            font-family: Helvetica, Arial, sans-serif;
+                            font-size: 16px;
+                            font-weight: 400;
+                            line-height: 20px;
+                            color: #324734;
+                            text-decoration: none;
+                            display: inline-block;
+                            padding-top: 8px;
+                          "
+                          >Переглянути →</a
+                        >
+                      </mj-text>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <!-- CTA -->
+    <mj-section
+      mj-class="block-box"
+      css-class="block-box"
+      background-color="#F8F7F4"
+    >
+      <mj-column width="100%">
+        <mj-text
+          align="center"
+          color="#4B574D"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="30px"
+          font-weight="400"
+          line-height="38px"
+          css-class="h1"
+          padding-top="0"
+          padding-bottom="16px"
+        >
+          Обирайте те, що підходить саме вам
+        </mj-text>
+
+        <mj-text
+          align="center"
+          color="#171717"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="16px"
+          font-weight="400"
+          line-height="24px"
+          css-class="t-body"
+          padding-top="0"
+          padding-bottom="24px"
+        >
+          Якщо залишилися питання щодо складу або поєднання з іншими засобами, напишіть нам.
+        </mj-text>
+
+        <mj-button
+          href="#/catalog/pure-hyaluronic?utm_content=browse_2_footer_cta"
+          css-class="btn-primary"
+        >
+          Перейти до товару
+        </mj-button>
+      </mj-column>
+    </mj-section>
+    <!-- Footer -->
+    <mj-include path="../../components/footer.mjml" />
+  </mj-body>
+</mjml>

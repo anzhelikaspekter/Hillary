@@ -1,0 +1,392 @@
+<mjml>
+  <mj-include path="../../components/head.mjml" />
+
+  <mj-body background-color="#FFFFFF" width="600px">
+    <!-- Header -->
+    <mj-include path="../../components/header.mjml" />
+    <!-- Hero -->
+    <mj-section
+      mj-class="block-box"
+      css-class="block-box"
+      background-color="#F8F7F4"
+    >
+      <mj-column width="100%">
+        <mj-image
+          src="../../../assets/banners/welcome-hero-2.png"
+          alt="Засоби HiLLARY Cosmetics для догляду за обличчям, волоссям і тілом"
+          width="552px"
+          height="300px"
+          border-radius="12px"
+          css-class="img-300"
+          padding-bottom="24px"
+        />
+
+        <mj-text
+          align="center"
+          color="#4B574D"
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="36px"
+          font-weight="400"
+          line-height="44px"
+          css-class="h1"
+          padding-top="0"
+          padding-bottom="16px"
+        >
+          Знайдіть свій догляд
+        </mj-text>
+
+        <mj-text
+          align="center"
+          color="#171717"
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="16px"
+          font-weight="400"
+          line-height="24px"
+          css-class="t-body"
+          padding-top="0"
+          padding-bottom="24px"
+        >
+          У HiLLARY є засоби для обличчя, волосся і тіла, які легко поєднувати між собою. Виберіть категорію нижче, щоб переглянути продукти та підібрати базу під свій тип шкіри чи волосся.
+        </mj-text>
+
+        <mj-text padding="0 0 8px 0">
+          <table
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="100%"
+            class="card--cover"
+            style="
+              background-color: #ffffff;
+              border: 1px solid #dedede;
+              border-radius: 12px;
+              border-collapse: separate;
+            "
+          >
+            <tr class="list-card-row">
+              <td
+                valign="middle"
+                width="200px"
+                class="list-thumb-cell"
+                style="padding: 24px 0 24px 24px; width: 200px"
+              >
+                <img
+                  src="../../../assets/products/welcome-product-4.png"
+                  alt="Сироватка, крем і засіб для очищення обличчя HiLLARY"
+                  width="100%"
+                  height="100%"
+                  style="
+                    display: inline-block;
+                    width: 100%;
+                    height: 100%;
+                    min-width: 150px;
+                    min-height: 100%;
+                    object-fit: cover;
+                    object-position: center center;
+                    border-radius: 8px;
+                    border: 0;
+                  "
+                />
+              </td>
+              <td
+                valign="middle"
+                class="list-content-cell"
+                style="padding: 24px; font-family: Helvetica, Arial, sans-serif;"
+              >
+                <div
+                  style="
+                    font-size: 18px;
+                    font-weight: 400;
+                    line-height: 25px;
+                    color: #171717;
+                    padding-top: 0;
+                    padding-bottom: 16px;
+                  "
+                >
+                  Догляд за обличчям
+                </div>
+                <div
+                  style="
+                    font-size: 14px;
+                    font-weight: 400;
+                    line-height: 21px;
+                    color: #171717;
+                    padding-top: 0;
+                    padding-bottom: 24px;
+                  "
+                >
+                  Очищення, зволоження, живлення та активний догляд. Тут зібрані окремі засоби й готові комплекси HiLLARY, щоб ви могли скласти просту щоденну схему під стан своєї шкіри.
+                </div>
+                <div>
+                  <a
+                    href="#/catalog/face?utm_content=welcome_2_face_cta"
+                    style="
+                      display: inline-block;
+                      background-color: #324734;
+                      color: #f1ece6;
+                      font-family: Helvetica, Arial, sans-serif;
+                      font-size: 16px;
+                      font-weight: 400;
+                      line-height: 24px;
+                      text-decoration: none;
+                      padding: 12px 24px;
+                      border-radius: 999px;
+                      text-align: center;
+                    "
+                  >
+                    Переглянути засоби
+                  </a>
+                </div>
+              </td>
+            </tr>
+          </table>
+        </mj-text>
+
+        <mj-text padding="0 0 8px 0">
+          <table
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="100%"
+            class="card--cover"
+            style="
+              background-color: #ffffff;
+              border: 1px solid #dedede;
+              border-radius: 12px;
+              border-collapse: separate;
+            "
+          >
+            <tr class="list-card-row">
+              <td
+                valign="middle"
+                width="200px"
+                class="list-thumb-cell"
+                style="padding: 24px 0 24px 24px; width: 200px"
+              >
+                <img
+                  src="../../../assets/products/welcome-product-5.png"
+                  alt="Шампунь, кондиціонер і сироватка для волосся HiLLARY"
+                  width="100%"
+                  height="100%"
+                  style="
+                    display: inline-block;
+                    width: 100%;
+                    height: 100%;
+                    min-width: 150px;
+                    min-height: 100%;
+                    object-fit: cover;
+                    object-position: center center;
+                    border-radius: 8px;
+                    border: 0;
+                  "
+                />
+              </td>
+              <td
+                valign="middle"
+                class="list-content-cell"
+                style="padding: 24px; font-family: Helvetica, Arial, sans-serif;"
+              >
+                <div
+                  style="
+                    font-size: 18px;
+                    font-weight: 400;
+                    line-height: 25px;
+                    color: #171717;
+                    padding-top: 0;
+                    padding-bottom: 16px;
+                  "
+                >
+                  Догляд за волоссям
+                </div>
+                <div
+                  style="
+                    font-size: 14px;
+                    font-weight: 400;
+                    line-height: 21px;
+                    color: #171717;
+                    padding-top: 0;
+                    padding-bottom: 24px;
+                  "
+                >
+                  Шампуні, кондиціонери, маски, сироватки та комплекси. Усе, що потрібно для м'якого очищення, живлення довжини і турботи про шкіру голови.
+                </div>
+                <div>
+                  <a
+                    href="#/catalog/hair?utm_content=welcome_2_hair_cta"
+                    style="
+                      display: inline-block;
+                      background-color: #324734;
+                      color: #f1ece6;
+                      font-family: Helvetica, Arial, sans-serif;
+                      font-size: 16px;
+                      font-weight: 400;
+                      line-height: 24px;
+                      text-decoration: none;
+                      padding: 12px 24px;
+                      border-radius: 999px;
+                      text-align: center;
+                    "
+                  >
+                    Переглянути засоби
+                  </a>
+                </div>
+              </td>
+            </tr>
+          </table>
+        </mj-text>
+
+        <mj-text padding="0 0 8px 0">
+          <table
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="100%"
+            class="card--cover"
+            style="
+              background-color: #ffffff;
+              border: 1px solid #dedede;
+              border-radius: 12px;
+              border-collapse: separate;
+            "
+          >
+            <tr class="list-card-row">
+              <td
+                valign="middle"
+                width="200px"
+                class="list-thumb-cell"
+                style="padding: 24px 0 24px 24px; width: 200px"
+              >
+                <img
+                  src="../../../assets/products/welcome-product-6.png"
+                  alt="Скраб, олія та засіб для догляду за тілом HiLLARY"
+                  width="100%"
+                  height="100%"
+                  style="
+                    display: inline-block;
+                    width: 100%;
+                    height: 100%;
+                    min-width: 150px;
+                    min-height: 100%;
+                    object-fit: cover;
+                    object-position: center center;
+                    border-radius: 8px;
+                    border: 0;
+                  "
+                />
+              </td>
+              <td
+                valign="middle"
+                class="list-content-cell"
+                style="padding: 24px; font-family: Helvetica, Arial, sans-serif;"
+              >
+                <div
+                  style="
+                    font-size: 18px;
+                    font-weight: 400;
+                    line-height: 25px;
+                    color: #171717;
+                    padding-top: 0;
+                    padding-bottom: 16px;
+                  "
+                >
+                  Догляд за тілом
+                </div>
+                <div
+                  style="
+                    font-size: 14px;
+                    font-weight: 400;
+                    line-height: 21px;
+                    color: #171717;
+                    padding-top: 0;
+                    padding-bottom: 24px;
+                  "
+                >
+                  Скраби, олії, креми, обгортання та інші засоби для щоденного догляду. Допоможуть підтримати гладкість і комфорт шкіри без складних процедур.
+                </div>
+                <div>
+                  <a
+                    href="#/catalog/body?utm_content=welcome_2_body_cta"
+                    style="
+                      display: inline-block;
+                      background-color: #324734;
+                      color: #f1ece6;
+                      font-family: Helvetica, Arial, sans-serif;
+                      font-size: 16px;
+                      font-weight: 400;
+                      line-height: 24px;
+                      text-decoration: none;
+                      padding: 12px 24px;
+                      border-radius: 999px;
+                      text-align: center;
+                    "
+                  >
+                    Переглянути засоби
+                  </a>
+                </div>
+              </td>
+            </tr>
+          </table>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <!-- CTA -->
+    <mj-section
+      mj-class="block-box"
+      css-class="block-box"
+      background-color="#F1ECE6"
+    >
+      <mj-column width="100%">
+        <mj-image
+          src="../../../assets/banners/welcome-hero-5.png"
+          alt="Експертний комплекс HiLLARY Cosmetics у подарунковій коробці"
+          width="552px"
+          height="300px"
+          border-radius="12px"
+          css-class="img-300"
+          padding-bottom="24px"
+        />
+
+        <mj-text
+          align="center"
+          color="#4B574D"
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="30px"
+          font-weight="400"
+          line-height="38px"
+          css-class="h2"
+          padding-top="0"
+          padding-bottom="16px"
+        >
+          Більше, ніж окремі засоби
+        </mj-text>
+
+        <mj-text
+          align="center"
+          color="#171717"
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="16px"
+          font-weight="400"
+          line-height="24px"
+          css-class="t-body"
+          padding-top="0"
+          padding-bottom="24px"
+        >
+          Якщо не хочеться збирати схему по одній баночці, зазирніть у розділ з експертними комплексами. Це готові набори для послідовного догляду за обличчям, волоссям і тілом, де продукти вже поєднані між собою.
+        </mj-text>
+
+        <mj-button
+          href="#/catalog/complexes?utm_content=welcome_2_complex_cta"
+          css-class="btn-primary"
+          padding-top="0"
+        >
+          Обрати комплекс
+        </mj-button>
+      </mj-column>
+    </mj-section>
+    <!-- Footer -->
+    <mj-include path="../../components/footer.mjml" />
+  </mj-body>
+</mjml>

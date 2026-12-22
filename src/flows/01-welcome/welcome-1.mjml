@@ -1,0 +1,447 @@
+<mjml>
+  <mj-include path="../../components/head.mjml" />
+
+  <mj-body background-color="#FFFFFF" width="600px">
+    <!-- Header -->
+    <mj-include path="../../components/header.mjml" />
+    <!-- Hero -->
+    <mj-section
+      mj-class="block-box"
+      css-class="block-box"
+      background-color="#F8F7F4"
+    >
+      <mj-column width="100%">
+        <mj-image
+          src="../../../assets/banners/welcome-hero-1.png"
+          alt="Догляд за шкірою з косметикою HiLLARY Cosmetics"
+          width="552px"
+          height="300px"
+          border-radius="12px"
+          css-class="img-300"
+          padding-bottom="24px"
+        />
+
+        <mj-text
+          align="center"
+          color="#4B574D"
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="36px"
+          font-weight="400"
+          line-height="44px"
+          css-class="h1"
+          padding-top="0"
+          padding-bottom="16px"
+        >
+          Раді вітати вас у HiLLARY!
+        </mj-text>
+
+        <mj-text
+          align="center"
+          color="#171717"
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="16px"
+          font-weight="400"
+          line-height="24px"
+          css-class="t-body"
+          padding-top="0"
+          padding-bottom="24px"
+        >
+          Дякуємо, що приєдналися. Ми робимо косметику для обличчя, тіла й волосся з акцентом на зрозумілі склади та дієві формули. Зазирніть у каталог, щоб подивитися, з чого зручно почати.
+        </mj-text>
+
+        <mj-button
+          href="#/catalog?utm_content=welcome_1_hero_cta"
+          css-class="btn-primary"
+        >
+          Відкрити каталог
+        </mj-button>
+      </mj-column>
+    </mj-section>
+    <!-- About -->
+    <mj-section
+      mj-class="block-box"
+      css-class="block-box"
+      background-color="#F1ECE6"
+    >
+      <mj-column width="100%">
+        <mj-text
+          align="center"
+          color="#4B574D"
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="30px"
+          font-weight="400"
+          line-height="38px"
+          css-class="h2"
+          padding-top="0"
+          padding-bottom="24px"
+        >
+          Догляд, який легко підлаштувати під себе
+        </mj-text>
+
+        <mj-image
+          src="../../../assets/banners/welcome-hero-6.png"
+          alt="Набір засобів HiLLARY для щоденного догляду за обличчям, тілом і волоссям"
+          width="552px"
+          height="300px"
+          border-radius="12px"
+          css-class="img-300"
+          padding-top="0"
+          padding-bottom="24px"
+        />
+
+        <mj-text
+          align="left"
+          color="#171717"
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="16px"
+          font-weight="400"
+          line-height="24px"
+          css-class="t-body"
+          padding-top="0"
+          padding-bottom="16px"
+        >
+          HiLLARY Cosmetics, український бренд доглядової косметики. Ми поєднуємо рослинні компоненти з робочими активами, щоб щоденний догляд не перетворювався на складну схему з десяти баночок.
+        </mj-text>
+
+        <mj-text
+          align="left"
+          color="#171717"
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="16px"
+          font-weight="400"
+          line-height="24px"
+          css-class="t-body"
+          padding-top="0"
+          padding-bottom="0"
+        >
+          Шкіра та волосся змінюються залежно від сезону, сну й навантаження. Тому ми постійно оновлюємо формули та збираємо засоби, які добре працюють і окремо, і в парі.
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <!-- Summary -->
+    <mj-section css-class="card-grid" background-color="#F8F7F4">
+      <mj-column width="100%">
+        <mj-text
+          mj-class="block-box"
+          align="center"
+          color="#4B574D"
+          font-family="Helvetica, Arial, sans-serif"
+          font-size="30px"
+          font-weight="400"
+          line-height="38px"
+          css-class="h2 block-box"
+          padding-bottom="24px"
+        >
+          Що робить HiLLARY особливим?
+        </mj-text>
+      </mj-column>
+
+      <mj-column width="50%" padding="8px" css-class="card-col">
+        <mj-text padding="0">
+          <table
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="100%"
+            style="
+              background-color: #ffffff;
+              border: 1px solid #dedede;
+              border-radius: 12px;
+              border-collapse: separate;
+              overflow: hidden;
+            "
+          >
+            <tr>
+              <td style="padding: 0; font-size: 0; line-height: 0">
+                <img
+                  src="../../../assets/products/welcome-product-7.png"
+                  alt="Натуральні рослинні компоненти та екстракти HiLLARY"
+                  width="260"
+                  height="200"
+                  style="
+                    display: block;
+                    width: 100%;
+                    height: 200px;
+                    object-fit: cover;
+                    border-radius: 12px 12px 0 0;
+                  "
+                />
+              </td>
+            </tr>
+            <tr>
+              <td
+                valign="top"
+                style="padding: 24px; font-family: Helvetica, Arial, sans-serif"
+              >
+                <div
+                  style="
+                    font-size: 18px;
+                    font-weight: 400;
+                    line-height: 25px;
+                    color: #171717;
+                    padding-bottom: 8px;
+                  "
+                >
+                  Натуральні компоненти
+                </div>
+                <div
+                  style="
+                    font-size: 14px;
+                    font-weight: 400;
+                    line-height: 21px;
+                    color: #171717;
+                  "
+                >
+                  Беремо рослинні екстракти й олії з перевіреною якістю, щоб засоби м’яко підтримували шкіру.
+                </div>
+              </td>
+            </tr>
+          </table>
+        </mj-text>
+      </mj-column>
+
+      <mj-column width="50%" padding="8px" css-class="card-col">
+        <mj-text padding="0">
+          <table
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="100%"
+            style="
+              background-color: #ffffff;
+              border: 1px solid #dedede;
+              border-radius: 12px;
+              border-collapse: separate;
+              overflow: hidden;
+            "
+          >
+            <tr>
+              <td style="padding: 0; font-size: 0; line-height: 0">
+                <img
+                  src="../../../assets/products/welcome-product-8.png"
+                  alt="Текстури сироватки та крему HiLLARY"
+                  width="260"
+                  height="200"
+                  style="
+                    display: block;
+                    width: 100%;
+                    height: 200px;
+                    object-fit: cover;
+                    border-radius: 11px 11px 0 0;
+                  "
+                />
+              </td>
+            </tr>
+            <tr>
+              <td
+                valign="top"
+                style="padding: 24px; font-family: Helvetica, Arial, sans-serif"
+              >
+                <div
+                  style="
+                    font-size: 18px;
+                    font-weight: 400;
+                    line-height: 25px;
+                    color: #171717;
+                    padding-bottom: 8px;
+                  "
+                >
+                  Робочі формули
+                </div>
+                <div
+                  style="
+                    font-size: 14px;
+                    font-weight: 400;
+                    line-height: 21px;
+                    color: #171717;
+                  "
+                >
+                  Поєднуємо природні інгредієнти з сучасними активами й перевіряємо текстури на комфорт у щоденному догляді.
+                </div>
+              </td>
+            </tr>
+          </table>
+        </mj-text>
+      </mj-column>
+
+      <mj-column width="50%" padding="8px" css-class="card-col">
+        <mj-text padding="0">
+          <table
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="100%"
+            style="
+              background-color: #ffffff;
+              border: 1px solid #dedede;
+              border-radius: 12px;
+              border-collapse: separate;
+              overflow: hidden;
+            "
+          >
+            <tr>
+              <td style="padding: 0; font-size: 0; line-height: 0">
+                <img
+                  src="../../../assets/products/welcome-product-9.png"
+                  alt="Крем HiLLARY у скляній баночці"
+                  width="260"
+                  height="200"
+                  style="
+                    display: block;
+                    width: 100%;
+                    height: 200px;
+                    object-fit: cover;
+                    border-radius: 11px 11px 0 0;
+                  "
+                />
+              </td>
+            </tr>
+            <tr>
+              <td
+                valign="top"
+                style="padding: 24px; font-family: Helvetica, Arial, sans-serif"
+              >
+                <div
+                  style="
+                    font-size: 18px;
+                    font-weight: 400;
+                    line-height: 25px;
+                    color: #171717;
+                    padding-bottom: 8px;
+                  "
+                >
+                  Якість і контроль
+                </div>
+                <div
+                  style="
+                    font-size: 14px;
+                    font-weight: 400;
+                    line-height: 21px;
+                    color: #171717;
+                  "
+                >
+                  Дотримуємося стандартів виробництва, щоб засіб давав стабільний результат від першої до останньої краплі.
+                </div>
+              </td>
+            </tr>
+          </table>
+        </mj-text>
+      </mj-column>
+
+      <mj-column width="50%" padding="8px" css-class="card-col">
+        <mj-text padding="0">
+          <table
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="100%"
+            style="
+              background-color: #ffffff;
+              border: 1px solid #dedede;
+              border-radius: 12px;
+              border-collapse: separate;
+              overflow: hidden;
+            "
+          >
+            <tr>
+              <td style="padding: 0; font-size: 0; line-height: 0">
+                <img
+                  src="../../../assets/products/welcome-product-10.png"
+                  alt="Українська доглядова косметика HiLLARY Cosmetics"
+                  width="260"
+                  height="200"
+                  style="
+                    display: block;
+                    width: 100%;
+                    height: 200px;
+                    object-fit: cover;
+                    border-radius: 11px 11px 0 0;
+                  "
+                />
+              </td>
+            </tr>
+            <tr>
+              <td
+                valign="top"
+                style="padding: 24px; font-family: Helvetica, Arial, sans-serif"
+              >
+                <div
+                  style="
+                    font-size: 18px;
+                    font-weight: 400;
+                    line-height: 25px;
+                    color: #171717;
+                    padding-bottom: 8px;
+                  "
+                >
+                  Українське виробництво
+                </div>
+                <div
+                  style="
+                    font-size: 14px;
+                    font-weight: 400;
+                    line-height: 21px;
+                    color: #171717;
+                    min-height: 84px;
+                  "
+                  class="full-text"
+                >
+                  Робимо косметику в Україні та підтримуємо звичку дбати про себе.
+                </div>
+              </td>
+            </tr>
+          </table>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+    <!-- CTA -->
+    <mj-section
+      mj-class="block-box"
+      css-class="block-box"
+      background-color="#F1ECE6"
+    >
+      <mj-column width="100%">
+        <mj-text
+          align="center"
+          color="#4B574D"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="30px"
+          font-weight="400"
+          line-height="38px"
+          css-class="h2"
+          padding-top="0"
+          padding-bottom="24px"
+        >
+          З чого почати знайомство з HiLLARY?
+        </mj-text>
+
+        <mj-text
+          align="center"
+          color="#171717"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="16px"
+          font-weight="400"
+          line-height="24px"
+          css-class="t-body"
+          padding-top="0"
+          padding-bottom="24px"
+        >
+          У кожного свої задачі: комусь потрібне базове зволоження, комусь, відновлення після сонця чи засобів для укладки. Перегляньте каталог і виберіть те, що підходить шкірі зараз.
+        </mj-text>
+
+        <mj-button
+          href="#/catalog?utm_content=welcome_1_footer_cta"
+          css-class="btn-primary"
+        >
+          Відкрити каталог
+        </mj-button>
+      </mj-column>
+    </mj-section>
+    <!-- Footer -->
+    <mj-include path="../../components/footer.mjml" />
+  </mj-body>
+</mjml>
