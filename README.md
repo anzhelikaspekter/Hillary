@@ -50,7 +50,7 @@ Figma links are split into **interactive prototypes per flow** (rather than a si
 
 ## Local Setup & Build
 
-[Rap](https://github.com/anzhelikaspekter/Hillary)
+[Rap](https://github.com/anzhelikaspekter/Hillary) | [Full Case](https://t.me/c/3196956298/158/159)
 
 Install dependencies:
 
