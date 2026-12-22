@@ -40,7 +40,6 @@ Figma links are split into **interactive prototypes per flow** (rather than a si
 ├── assets/               # Product photography, banners, and brand assets
 ├── src/
 │   ├── components/       # Shared MJML partials (head, header, footer, buttons)
-│   ├── campaigns/        # Promotional campaign templates
 │   └── flows/            # Triggered flows (01-welcome .. 08-win-back)
 ├── dist/                 # Compiled HTML output (committed for direct preview)
 ├── build.cjs             # CommonJS build script (creates nested dirs & compiles)
