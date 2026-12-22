@@ -50,7 +50,7 @@
 
 ## Локальний запуск і збірка
 
-[Репозиторій](https://github.com/anzhelikaspekter/Hillary)
+[Репозиторій](https://github.com/anzhelikaspekter/Hillary) | [Повний кейс](https://t.me/c/3196956298/158/159)
 
 Встановлення залежностей:
 
