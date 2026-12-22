@@ -50,6 +50,8 @@
 
 ## Локальний запуск і збірка
 
+[Репозиторій](https://github.com/anzhelikaspekter/Hillary)
+
 Встановлення залежностей:
 
 ```bash
