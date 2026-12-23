@@ -7,7 +7,7 @@
     <!-- Hero -->
     <mj-section
       mj-class="block-box"
-      css-class="block-box"
+      css-class="block-box light-section"
       background-color="#F8F7F4"
     >
       <mj-column width="100%">
@@ -18,11 +18,24 @@
           font-size="36px"
           font-weight="400"
           line-height="44px"
-          css-class="h1"
+          css-class="h1 c-green"
           padding-top="0"
           padding-bottom="16px"
         >
-          Ще трохи про ваш вибір
+          <h1
+            style="
+              margin: 0;
+              padding: 0;
+              font-family: Helvetica, Arial, sans-serif;
+              font-size: 36px;
+              font-weight: 400;
+              line-height: 44px;
+              color: #4b574d;
+            "
+            class="h1 c-green"
+          >
+            Ще трохи про ваш вибір
+          </h1>
         </mj-text>
 
         <mj-text
@@ -32,7 +45,7 @@
           font-size="16px"
           font-weight="400"
           line-height="24px"
-          css-class="t-body"
+          css-class="t-body c-ink"
           padding-top="0"
           padding-bottom="24px"
         >
@@ -54,6 +67,7 @@
               border-radius: 12px;
               border-collapse: separate;
             "
+            class="card-section card-border"
           >
             <tr>
               <td style="padding: 24px 24px 16px 24px">
@@ -94,7 +108,7 @@
                     color: #171717;
                     padding-bottom: 4px;
                   "
-                  css-class="h3"
+                  class="h3 c-ink"
                 >
                   Hillary Pure Hyaluronic
                 </div>
@@ -106,7 +120,7 @@
                     color: #666666;
                     padding-bottom: 16px;
                   "
-                  css-class="t-caption"
+                  class="t-caption c-secondary"
                 >
                   Гіалуронова зволожувальна сироватка
                 </div>
@@ -119,7 +133,7 @@
                     color: #171717;
                     padding-bottom: 8px;
                   "
-                  css-class="h4"
+                  class="h4 c-ink"
                 >
                   Опис продукту
                 </div>
@@ -131,7 +145,7 @@
                     color: #171717;
                     padding-bottom: 16px;
                   "
-                  css-class="t-body"
+                  class="t-body c-ink"
                 >
                   Розробка технологів Hillary Cosmetics для інтенсивного зволоження. Поєднання гіалуронової та поліглутамінової кислот утримує вологу, пом'якшує шкіру та освіжає вигляд.
                 </div>
@@ -171,7 +185,7 @@
                               padding-right: 24px;
                               white-space: nowrap;
                             "
-                            css-class="t-body"
+                            class="t-body c-ink"
                           >
                             Ціна
                           </td>
@@ -187,7 +201,7 @@
                                 line-height: 32px;
                                 margin-right: 4px;
                               "
-                              css-class="h3"
+                              class="h3 c-ink"
                             >
                               726
                             </span>
@@ -197,7 +211,7 @@
                                 font-weight: 700;
                                 line-height: 24px;
                               "
-                              css-class="t-body"
+                              class="t-body c-ink"
                             >
                               грн
                             </span>
@@ -237,7 +251,7 @@
     <!-- Steps -->
     <mj-section
       mj-class="block-box"
-      css-class="block-box"
+      css-class="block-box middle-section"
       background-color="#F1ECE6"
     >
       <mj-column width="100%" padding="0">
@@ -254,6 +268,7 @@
               border-radius: 12px;
               border-collapse: separate;
             "
+            class="card-section card-border"
           >
             <tr>
               <td
@@ -273,7 +288,7 @@
                     padding-top: 0;
                     padding-bottom: 24px;
                   "
-                  css-class="h3"
+                  class="h3 c-green"
                 >
                   Як наносити
                 </div>
@@ -299,7 +314,7 @@
                         color: #ea5734;
                         white-space: nowrap;
                       "
-                      css-class="h4"
+                      class="h4 c-amber"
                     >
                       01
                     </td>
@@ -314,7 +329,7 @@
                         padding-top: 0;
                         padding-bottom: 16px;
                       "
-                      css-class="t-body"
+                      class="t-body c-ink"
                     >
                       Умийте обличчя й злегка промокніть м'яким рушником, щоб шкіра лишалася трохи вологою.
                     </td>
@@ -332,7 +347,7 @@
                         color: #ea5734;
                         white-space: nowrap;
                       "
-                      css-class="h4"
+                      class="h4 c-amber"
                     >
                       02
                     </td>
@@ -347,7 +362,7 @@
                         padding-top: 0;
                         padding-bottom: 16px;
                       "
-                      css-class="t-body"
+                      class="t-body c-ink"
                     >
                       Візьміть трохи сироватки та розподіліть по обличчю, шиї й декольте.
                     </td>
@@ -365,7 +380,7 @@
                         color: #ea5734;
                         white-space: nowrap;
                       "
-                      css-class="h4"
+                      class="h4 c-amber"
                     >
                       03
                     </td>
@@ -380,6 +395,7 @@
                         padding-top: 0;
                         padding-bottom: 16px;
                       "
+                      class="t-body c-ink"
                     >
                       Легкими масажними рухами доведіть до повного вбирання.
                     </td>
@@ -397,7 +413,7 @@
                         color: #ea5734;
                         white-space: nowrap;
                       "
-                      css-class="h4"
+                      class="h4 c-amber"
                     >
                       04
                     </td>
@@ -412,6 +428,7 @@
                         padding-top: 0;
                         padding-bottom: 0;
                       "
+                      class="t-body c-ink"
                     >
                       Зверху нанесіть денний або нічний крем.
                     </td>
@@ -431,6 +448,7 @@
                     border-collapse: separate;
                     margin-bottom: 24px;
                   "
+                  class="card-section card-border"
                 >
                   <tr>
                     <td
@@ -445,6 +463,7 @@
                         color: #171717;
                         text-align: center;
                       "
+                      class="t-body c-ink"
                     >
                       Користуйтеся щодня, вранці та ввечері.
                     </td>
@@ -456,11 +475,11 @@
                     font-size: 24px;
                     font-weight: 400;
                     line-height: 31px;
-                    color: #171717;
+                    color: #4b574d;
                     padding-top: 0;
                     padding-bottom: 24px;
                   "
-                  css-class="h3"
+                  class="h3 c-green"
                 >
                   Поради з використання
                 </div>
@@ -474,7 +493,7 @@
                     padding-top: 0;
                     padding-bottom: 16px;
                   "
-                  css-class="t-body"
+                  class="t-body c-ink"
                 >
                   <strong style="color: #ea5734; font-weight: 700"
                     >Для додаткового живлення:</strong> змішайте дві краплі Pure Hyaluronic із двома краплями олії жожоба. Нанесіть на чисту вологу шкіру легкими поплескуваннями.
@@ -489,7 +508,7 @@
                     padding-top: 0;
                     padding-bottom: 16px;
                   "
-                  css-class="t-body"
+                  class="t-body c-ink"
                 >
                   <strong style="color: #ea5734; font-weight: 700"
                     >На вечір:</strong> поєднуйте сироватку з олійним флюїдом Hillary або олією жожоба. Формули доповнюють одна одну.
@@ -504,7 +523,7 @@
                     padding-top: 0;
                     padding-bottom: 0;
                   "
-                  css-class="t-body"
+                  class="t-body c-ink"
                 >
                   <strong style="color: #ea5734; font-weight: 700"
                     >У мороз:</strong> якщо надворі нижче 0 °C, дайте сироватці вбратися 30 хвилин перед виходом.
@@ -518,7 +537,7 @@
     <!-- Quote -->
     <mj-section
       mj-class="block-box"
-      css-class="block-box"
+      css-class="block-box footer-section"
       background-color="#4B574D"
     >
       <mj-column width="100%">
@@ -529,7 +548,7 @@
           font-size="30px"
           font-weight="400"
           line-height="38px"
-          css-class="h2"
+          css-class="h2 c-white"
           padding-top="0"
           padding-bottom="16px"
         >
@@ -543,7 +562,7 @@
           font-size="16px"
           font-weight="400"
           line-height="24px"
-          css-class="t-body"
+          css-class="t-body c-white"
           padding-top="0"
         >
           Нам важливо, щоб баночка не просто стояла на полиці, а реально працювала на вашу шкіру й волосся.
@@ -553,7 +572,7 @@
     <!-- Reviews -->
     <mj-section
       mj-class="block-box"
-      css-class="block-box"
+      css-class="block-box middle-section"
       background-color="#F1ECE6"
     >
       <mj-column width="100%">
@@ -564,7 +583,7 @@
           font-size="30px"
           font-weight="400"
           line-height="38px"
-          css-class="h2"
+          css-class="h2 c-green"
           padding-top="0"
           padding-bottom="24px"
         >
@@ -593,6 +612,7 @@
                     border-radius: 8px;
                     border-collapse: separate;
                   "
+                  class="card-section card-border"
                 >
                   <tr>
                     <td style="padding: 16px">
@@ -614,6 +634,7 @@
                               line-height: 25px;
                               color: #171717;
                             "
+                            class="h4 c-ink"
                           >
                             Дар&rsquo;я Коровченко
                           </td>
@@ -629,6 +650,7 @@
                               color: #ea5734;
                               white-space: nowrap;
                             "
+                            class="c-amber"
                           >
                             &#9733;&#9733;&#9733;&#9733;&#9733;
                           </td>
@@ -645,6 +667,7 @@
                           color: #171717;
                           margin: 0;
                         "
+                        class="t-body c-ink"
                       >
                         &laquo;Сироватка просто супер! Чудово зволожує, швидко
                         поглинається, не скочується і не липне. Буду брати ще.
@@ -670,6 +693,7 @@
                     border-radius: 8px;
                     border-collapse: separate;
                   "
+                  class="card-section card-border"
                 >
                   <tr>
                     <td style="padding: 16px">
@@ -691,6 +715,7 @@
                               line-height: 25px;
                               color: #171717;
                             "
+                            class="h4 c-ink"
                           >
                             Скорина Ірина
                           </td>
@@ -706,6 +731,7 @@
                               color: #ea5734;
                               white-space: nowrap;
                             "
+                            class="c-amber"
                           >
                             &#9733;&#9733;&#9733;&#9733;&#9733;
                           </td>
@@ -722,6 +748,7 @@
                           color: #171717;
                           margin: 0;
                         "
+                        class="t-body c-ink"
                       >
                         &laquo;Прекрасно зволожує, шкіра доглянута і наповнена.
                         Подобається дуже.&raquo;
@@ -738,7 +765,7 @@
     <!-- CTA -->
     <mj-section
       mj-class="block-box"
-      css-class="block-box"
+      css-class="block-box light-section"
       background-color="#F8F7F4"
     >
       <mj-column width="100%">
@@ -749,7 +776,7 @@
           font-size="30px"
           font-weight="400"
           line-height="38px"
-          css-class="h2"
+          css-class="h2 c-green"
           padding-top="0"
           padding-bottom="8px"
         >
@@ -763,7 +790,7 @@
           font-size="16px"
           font-weight="400"
           line-height="24px"
-          css-class="t-body"
+          css-class="t-body c-ink"
           padding-top="0"
           padding-bottom="24px"
         >
@@ -783,6 +810,7 @@
               border-radius: 12px;
               border-collapse: separate;
             "
+            class="card-section card-border"
           >
             <tr>
               <td
@@ -808,6 +836,7 @@
                     color: #171717;
                     margin: 0 0 4px 0;
                   "
+                  class="h4 c-ink"
                 >
                   Зручна оплата
                 </div>
@@ -820,6 +849,7 @@
                     color: #666666;
                     margin: 0;
                   "
+                  class="t-body-sm c-secondary"
                 >
                   Карткою онлайн або післяплатою.
                 </div>
@@ -841,6 +871,7 @@
               border-radius: 12px;
               border-collapse: separate;
             "
+            class="card-section card-border"
           >
             <tr>
               <td
@@ -866,6 +897,7 @@
                     color: #171717;
                     margin: 0 0 4px 0;
                   "
+                  class="h4 c-ink"
                 >
                   Доставка по Україні
                 </div>
@@ -878,6 +910,7 @@
                     color: #666666;
                     margin: 0;
                   "
+                  class="t-body-sm c-secondary"
                 >
                   Новою Поштою та Укрпоштою.
                 </div>

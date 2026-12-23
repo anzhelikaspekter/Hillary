@@ -74,18 +74,122 @@
 
   </style>
   <style type="text/css">
-    @media only screen and (max-width:479px) {
-      table.mj-full-width-mobile {
-        width: 100% !important;
+    .header-section,
+    .header-section>table,
+    .header-section>table>tbody>tr>td {
+      background-color: #f8f7f4 !important;
+    }
+
+    .light-section,
+    .light-section>table,
+    .light-section>table>tbody>tr>td {
+      background-color: #f8f7f4 !important;
+    }
+
+    .middle-section,
+    .middle-section>table,
+    .middle-section>table>tbody>tr>td {
+      background-color: #f1ece6 !important;
+    }
+
+    .footer-section,
+    .footer-section>table,
+    .footer-section>table>tbody>tr>td {
+      background-color: #4b574d !important;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .logo-dark-wrap {
+        display: block !important;
+        mso-hide: none !important;
       }
 
-      td.mj-full-width-mobile {
-        width: auto !important;
+      .header-section,
+      .header-section>table,
+      .header-section>table>tbody>tr>td,
+      .light-section,
+      .light-section>table,
+      .light-section>table>tbody>tr>td {
+        background: #f8f7f4 !important;
+        background-color: #f8f7f4 !important;
+      }
+
+      .middle-section,
+      .middle-section>table,
+      .middle-section>table>tbody>tr>td {
+        background: #f1ece6 !important;
+        background-color: #f1ece6 !important;
+      }
+
+      .card-section,
+      .card-section>table,
+      .card-section>table>tbody>tr>td {
+        background: #ffffff !important;
+        background-color: #ffffff !important;
+      }
+
+      .footer-section,
+      .footer-section>table,
+      .footer-section>table>tbody>tr>td {
+        background: #4b574d !important;
+        background-color: #4b574d !important;
+      }
+
+      .c-white,
+      .c-white h1,
+      .c-white h2,
+      .c-white h3,
+      .c-white p,
+      .c-white div,
+      .c-white a {
+        color: #f8f7f4 !important;
+      }
+
+      .c-ink,
+      .c-ink h1,
+      .c-ink h2,
+      .c-ink h3,
+      .c-ink p,
+      .c-ink div,
+      .c-ink a {
+        color: #171717 !important;
+      }
+
+      .c-secondary,
+      .c-secondary h1,
+      .c-secondary h2,
+      .c-secondary h3,
+      .c-secondary p,
+      .c-secondary div,
+      .c-secondary a {
+        color: #666666 !important;
+      }
+
+      .c-green,
+      .c-green h1,
+      .c-green h2,
+      .c-green h3,
+      .c-green p,
+      .c-green div,
+      .c-green a {
+        color: #4b574d !important;
+      }
+
+      .c-amber,
+      .c-amber h1,
+      .c-amber h2,
+      .c-amber h3,
+      .c-amber p,
+      .c-amber div,
+      .c-amber a {
+        color: #ea5734 !important;
+      }
+
+      .card-border {
+        border-color: #dedede !important;
       }
     }
 
-  </style>
-  <style type="text/css">
     @media only screen and (max-width: 480px) {
 
       .h1,
@@ -123,15 +227,13 @@
     .btn-text a {
       display: inline-block;
       padding: 12px 24px;
-      border-radius:
-        20px;
+      border-radius: 20px;
       color: #324734;
       text-decoration: none;
     }
 
     .btn-text a:hover {
-      color:
-        #4b574d !important;
+      color: #4b574d !important;
     }
 
     .btn-clean {
@@ -149,8 +251,7 @@
       .btn-text>div,
       .btn-text a {
         width: 100% !important;
-        max-width:
-          100% !important;
+        max-width: 100% !important;
         box-sizing: border-box !important;
         text-decoration: none;
         color: #4b574d;
@@ -195,9 +296,25 @@
       box-sizing: border-box !important;
     }
 
+    .card-col {
+      display: block !important;
+      width: 50% !important;
+    }
+
     .card-grid {
       width: 100% !important;
       padding: 0 16px 32px 16px !important;
+      box-sizing: border-box !important;
+    }
+
+    .card-grid .card-col,
+    .card-grid td.card-col,
+    .card-grid div.card-col,
+    .card-grid .mj-column-per-20 {
+      display: inline-block !important;
+      vertical-align: top !important;
+      width: 50% !important;
+      max-width: 50% !important;
       box-sizing: border-box !important;
     }
 
@@ -222,14 +339,21 @@
       .card-grid {
         width: 100% !important;
         padding: 0 8px 24px 8px !important;
-        box-sizing:
-          border-box !important;
+        box-sizing: border-box !important;
+      }
+
+      .card-grid .mj-column-per-20,
+      .card-grid td.card-col,
+      .card-grid div.card-col,
+      .card-col {
+        display: block !important;
+        width: 100% !important;
+        max-width: 100% !important;
       }
 
       .full-text {
         height: 100% !important;
-        min-height:
-          auto !important;
+        min-height: auto !important;
       }
     }
 
@@ -311,15 +435,13 @@
     }
 
     .card--contain .list-thumb-cell {
-      padding:
-        24px 0 24px 24px !important;
+      padding: 24px 0 24px 24px !important;
     }
 
     .card--contain .list-thumb-cell img {
       display: inline-block !important;
       min-width: 120px !important;
-      max-height:
-        220px !important;
+      max-width: 220px !important;
       width: auto !important;
       height: auto !important;
       object-fit: contain !important;
@@ -332,8 +454,7 @@
       .list-thumb-cell,
       .list-content-cell {
         display: block !important;
-        width:
-          100% !important;
+        width: 100% !important;
         box-sizing: border-box !important;
       }
 
@@ -373,8 +494,7 @@
       }
 
       .card--contain .list-thumb-cell img {
-        display:
-          block !important;
+        display: block !important;
         margin: 0 auto !important;
         width: auto !important;
         max-width: 100% !important;
@@ -386,8 +506,7 @@
 
     @media only screen and (max-width: 480px) {
       .product-card-section {
-        padding:
-          0 16px 24px 16px !important;
+        padding: 0 16px 24px 16px !important;
       }
 
       .product-price-row,
@@ -418,26 +537,27 @@
       }
 
       .product-cta-cell a {
-        display:
-          block !important;
+        display: block !important;
         width: 100% !important;
         box-sizing: border-box !important;
       }
     }
 
   </style>
+  <meta name="color-scheme" content="light dark">
+  <meta name="supported-color-schemes" content="light dark">
 </head>
 
 <body style="word-spacing:normal;background-color:#FFFFFF;">
   <div aria-roledescription="email" style="background-color:#FFFFFF;" role="article" lang="und" dir="auto">
     <!-- Header -->
-    <!--[if mso | IE]><table align="center" border="0" cellpadding="0" cellspacing="0" class="m-px-16-outlook" role="presentation" style="width:600px;" width="600" bgcolor="#F8F7F4" ><tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
-    <div class="m-px-16" style="background:#F8F7F4;background-color:#F8F7F4;margin:0px auto;max-width:600px;">
+    <!--[if mso | IE]><table align="center" border="0" cellpadding="0" cellspacing="0" class="header-section-outlook" role="presentation" style="width:600px;" width="600" bgcolor="#F8F7F4" ><tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+    <div class="header-section" style="background:#F8F7F4;background-color:#F8F7F4;margin:0px auto;max-width:600px;">
       <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="background:#F8F7F4;background-color:#F8F7F4;width:100%;">
         <tbody>
           <tr>
-            <td style="direction:ltr;font-size:0px;padding:24px 16px;text-align:center;">
-              <!--[if mso | IE]><table role="presentation" border="0" cellpadding="0" cellspacing="0"><tr><td class="" style="vertical-align:top;width:568px;" ><![endif]-->
+            <td style="direction:ltr;font-size:0px;padding:24px 8px;text-align:center;">
+              <!--[if mso | IE]><table role="presentation" border="0" cellpadding="0" cellspacing="0"><tr><td class="" style="vertical-align:top;width:584px;" ><![endif]-->
               <div class="mj-column-per-100 mj-outlook-group-fix" style="font-size:0px;text-align:left;direction:ltr;display:inline-block;vertical-align:top;width:100%;">
                 <table border="0" cellpadding="0" cellspacing="0" role="presentation" width="100%">
                   <tbody>
@@ -446,18 +566,12 @@
                         <table border="0" cellpadding="0" cellspacing="0" role="presentation" style width="100%">
                           <tbody>
                             <tr>
-                              <td align="center" style="font-size:0px;padding:0;word-break:break-word;">
-                                <table border="0" cellpadding="0" cellspacing="0" role="presentation" style="border-collapse:collapse;border-spacing:0px;">
-                                  <tbody>
-                                    <tr>
-                                      <td style="width:120px;">
-                                        <a href="#" target="_blank">
-                                          <img alt="HiLLARY Cosmetics" src="../../../assets/icons/logo-hillary.png" style="border:0;display:block;outline:none;text-decoration:none;height:auto;width:100%;font-size:13px;" width="120" height="auto">
-                                        </a>
-                                      </td>
-                                    </tr>
-                                  </tbody>
-                                </table>
+                              <td align="center" style="padding: 0; text-align: center;">
+                                <div class="logo-dark-wrap" style="display: block;">
+                                  <a href="https://hillary.ua/?utm_content=header_logo" style="display: inline-block; text-decoration: none;">
+                                    <img src="../../../assets/icons/logo-hillary.png" alt="HiLLARY Cosmetics" width="188" style="display: block; width: 188px; height: auto; border: 0; margin: 0 auto;">
+                                  </a>
+                                </div>
                               </td>
                             </tr>
                           </tbody>
@@ -475,8 +589,8 @@
     </div>
     <!--[if mso | IE]></td></tr></table><![endif]-->
     <!-- Hero -->
-    <!--[if mso | IE]><table align="center" border="0" cellpadding="0" cellspacing="0" class="block-box-outlook" role="presentation" style="width:600px;" width="600" bgcolor="#F8F7F4" ><tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
-    <div class="block-box" style="background:#F8F7F4;background-color:#F8F7F4;margin:0px auto;max-width:600px;">
+    <!--[if mso | IE]><table align="center" border="0" cellpadding="0" cellspacing="0" class="block-box-outlook light-section-outlook" role="presentation" style="width:600px;" width="600" bgcolor="#F8F7F4" ><tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+    <div class="block-box light-section" style="background:#F8F7F4;background-color:#F8F7F4;margin:0px auto;max-width:600px;">
       <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="background:#F8F7F4;background-color:#F8F7F4;width:100%;">
         <tbody>
           <tr>
@@ -490,12 +604,14 @@
                         <table border="0" cellpadding="0" cellspacing="0" role="presentation" style width="100%">
                           <tbody>
                             <tr>
-                              <td align="center" class="h1" style="font-family: Arial, Helvetica, sans-serif; line-height: 44px; font-weight: 400; font-size: 0px; padding: 0; padding-top: 0; padding-bottom: 16px; word-break: break-word;">
-                                <div style="font-family:Helvetica, Arial, sans-serif;font-size:36px;font-weight:400;line-height:44px;text-align:center;color:#4B574D;">Ще трохи про ваш вибір</div>
+                              <td align="center" class="h1 c-green" style="font-family: Arial, Helvetica, sans-serif; line-height: 44px; font-weight: 400; font-size: 0px; padding: 0; padding-top: 0; padding-bottom: 16px; word-break: break-word; color: #4b574d;">
+                                <div style="font-family:Helvetica, Arial, sans-serif;font-size:36px;font-weight:400;line-height:44px;text-align:center;color:#4B574D;">
+                                  <h1 style="margin: 0; padding: 0; font-family: Helvetica, Arial, sans-serif; font-size: 36px; font-weight: 400; line-height: 44px; color: #4b574d;" class="h1 c-green"> Ще трохи про ваш вибір </h1>
+                                </div>
                               </td>
                             </tr>
                             <tr>
-                              <td align="center" class="t-body" style="font-family: Arial, Helvetica, sans-serif; line-height: 24px; font-weight: 400; font-size: 0px; padding: 0; padding-top: 0; padding-bottom: 24px; word-break: break-word;">
+                              <td align="center" class="t-body c-ink" style="font-family: Arial, Helvetica, sans-serif; line-height: 24px; font-weight: 400; font-size: 0px; padding: 0; padding-top: 0; padding-bottom: 24px; word-break: break-word; color: #171717;">
                                 <div style="font-family:Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;line-height:24px;text-align:center;color:#171717;">Ви поклали засоби HiLLARY у кошик, але ще не оформили покупку. Підказуємо деталі, щоб простіше було вирішити.</div>
                               </td>
                             </tr>
@@ -517,12 +633,7 @@
                             <tr>
                               <td align="left" style="font-size:0px;padding:0;word-break:break-word;">
                                 <div style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:400;line-height:24px;text-align:left;color:#171717;">
-                                  <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="
-              background-color: #ffffff;
-              border: 1px solid #dedede;
-              border-radius: 12px;
-              border-collapse: separate;
-            ">
+                                  <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="background-color: #ffffff; border-radius: 12px; border-collapse: separate; border: 1px solid #dedede;" class="card-section card-border" bgcolor="#ffffff">
                                     <tr>
                                       <td style="padding: 24px 24px 16px 24px">
                                         <img src="../../../assets/products/browse-abandonment-product-3.png" alt="Сироватка Hillary Pure Hyaluronic на травертині з краплями текстури" width="504" height="300" css-class="img-300" style="
@@ -543,34 +654,10 @@
                   font-family: Helvetica, Arial, sans-serif;
                   color: #171717;
                 ">
-                                        <div style="
-                    font-size: 24px;
-                    font-weight: 400;
-                    line-height: 31px;
-                    color: #171717;
-                    padding-bottom: 4px;
-                  " css-class="h3"> Hillary Pure Hyaluronic </div>
-                                        <div style="
-                    font-size: 12px;
-                    font-weight: 400;
-                    line-height: 17px;
-                    color: #666666;
-                    padding-bottom: 16px;
-                  " css-class="t-caption"> Гіалуронова зволожувальна сироватка </div>
-                                        <div style="
-                    font-size: 18px;
-                    font-weight: 700;
-                    line-height: 25px;
-                    color: #171717;
-                    padding-bottom: 8px;
-                  " css-class="h4"> Опис продукту </div>
-                                        <div style="
-                    font-size: 16px;
-                    font-weight: 400;
-                    line-height: 24px;
-                    color: #171717;
-                    padding-bottom: 16px;
-                  " css-class="t-body"> Розробка технологів Hillary Cosmetics для інтенсивного зволоження. Поєднання гіалуронової та поліглутамінової кислот утримує вологу, пом'якшує шкіру та освіжає вигляд. </div>
+                                        <div style="font-family: Arial, Helvetica, sans-serif; font-size: 24px; font-weight: 400; line-height: 31px; padding-bottom: 4px; color: #171717;" class="h3 c-ink"> Hillary Pure Hyaluronic </div>
+                                        <div style="font-family: Arial, Helvetica, sans-serif; font-size: 12px; font-weight: 400; line-height: 17px; padding-bottom: 16px; color: #666666;" class="t-caption c-secondary"> Гіалуронова зволожувальна сироватка </div>
+                                        <div style="font-family: Arial, Helvetica, sans-serif; font-size: 18px; font-weight: 700; line-height: 25px; padding-bottom: 8px; color: #171717;" class="h4 c-ink"> Опис продукту </div>
+                                        <div style="font-family: Arial, Helvetica, sans-serif; font-size: 16px; font-weight: 400; line-height: 24px; padding-bottom: 16px; color: #171717;" class="t-body c-ink"> Розробка технологів Hillary Cosmetics для інтенсивного зволоження. Поєднання гіалуронової та поліглутамінової кислот утримує вологу, пом'якшує шкіру та освіжає вигляд. </div>
                                         <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
                                           <tr class="product-price-row">
                                             <td valign="middle" class="product-price-cell" style="
@@ -579,26 +666,10 @@
                       ">
                                               <table role="presentation" cellpadding="0" cellspacing="0" border="0" class="product-price-inner" style="width: auto">
                                                 <tr>
-                                                  <td valign="middle" style="
-                              font-size: 16px;
-                              font-weight: 400;
-                              line-height: 24px;
-                              color: #171717;
-                              padding-right: 24px;
-                              white-space: nowrap;
-                            " css-class="t-body"> Ціна </td>
+                                                  <td valign="middle" style="font-family: Arial, Helvetica, sans-serif; font-size: 16px; font-weight: 400; line-height: 24px; padding-right: 24px; white-space: nowrap; color: #171717;" class="t-body c-ink"> Ціна </td>
                                                   <td valign="middle" class="product-price-value-cell" style="color: #171717; white-space: nowrap">
-                                                    <span style="
-                                font-size: 24px;
-                                font-weight: 700;
-                                line-height: 32px;
-                                margin-right: 4px;
-                              " css-class="h3"> 726 </span>
-                                                    <span style="
-                                font-size: 16px;
-                                font-weight: 700;
-                                line-height: 24px;
-                              " css-class="t-body"> грн </span>
+                                                    <span style="font-family: Arial, Helvetica, sans-serif; font-size: 24px; font-weight: 700; line-height: 32px; margin-right: 4px; color: #171717;" class="h3 c-ink"> 726 </span>
+                                                    <span style="font-family: Arial, Helvetica, sans-serif; font-size: 16px; font-weight: 700; line-height: 24px; color: #171717;" class="t-body c-ink"> грн </span>
                                                   </td>
                                                 </tr>
                                               </table>
@@ -642,8 +713,8 @@
     </div>
     <!--[if mso | IE]></td></tr></table><![endif]-->
     <!-- Steps -->
-    <!--[if mso | IE]><table align="center" border="0" cellpadding="0" cellspacing="0" class="block-box-outlook" role="presentation" style="width:600px;" width="600" bgcolor="#F1ECE6" ><tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
-    <div class="block-box" style="background:#F1ECE6;background-color:#F1ECE6;margin:0px auto;max-width:600px;">
+    <!--[if mso | IE]><table align="center" border="0" cellpadding="0" cellspacing="0" class="block-box-outlook middle-section-outlook" role="presentation" style="width:600px;" width="600" bgcolor="#F1ECE6" ><tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+    <div class="block-box middle-section" style="background:#F1ECE6;background-color:#F1ECE6;margin:0px auto;max-width:600px;">
       <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="background:#F1ECE6;background-color:#F1ECE6;width:100%;">
         <tbody>
           <tr>
@@ -659,164 +730,45 @@
                             <tr>
                               <td align="left" style="font-size:0px;padding:0;word-break:break-word;">
                                 <div style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:400;line-height:24px;text-align:left;color:#171717;">
-                                  <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="
-              background-color: #f8f7f4;
-              border: 1px solid #dedede;
-              border-radius: 12px;
-              border-collapse: separate;
-            ">
+                                  <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="background-color: #f8f7f4; border-radius: 12px; border-collapse: separate; border: 1px solid #dedede;" class="card-section card-border" bgcolor="#f8f7f4">
                                     <tr>
                                       <td class="info-card-body" style="
                   padding: 24px;
                   font-family: Helvetica, Arial, sans-serif;
                   color: #171717;
                 ">
-                                        <div style="
-                    font-size: 24px;
-                    font-weight: 400;
-                    line-height: 31px;
-                    color: #4b574d;
-                    padding-top: 0;
-                    padding-bottom: 24px;
-                  " css-class="h3"> Як наносити </div>
+                                        <div style="font-family: Arial, Helvetica, sans-serif; font-size: 24px; font-weight: 400; line-height: 31px; padding-top: 0; padding-bottom: 24px; color: #4b574d;" class="h3 c-green"> Як наносити </div>
                                         <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="margin-bottom: 24px">
                                           <tr>
-                                            <td valign="top" width="40" style="
-                        width: 40px;
-                        font-family: Helvetica, Arial, sans-serif;
-                        font-size: 18px;
-                        font-weight: 400;
-                        line-height: 25px;
-                        color: #ea5734;
-                        white-space: nowrap;
-                      " css-class="h4"> 01 </td>
-                                            <td valign="top" style="
-                        font-family: Helvetica, Arial, sans-serif;
-                        font-size: 16px;
-                        font-weight: 400;
-                        line-height: 22px;
-                        color: #171717;
-                        padding-top: 0;
-                        padding-bottom: 16px;
-                      " css-class="t-body"> Умийте обличчя й злегка промокніть м'яким рушником, щоб шкіра лишалася трохи вологою. </td>
+                                            <td valign="top" width="40" style="width: 40px; font-family: Helvetica, Arial, sans-serif; font-size: 18px; font-weight: 400; line-height: 25px; white-space: nowrap; color: #ea5734;" class="h4 c-amber"> 01 </td>
+                                            <td valign="top" style="font-family: Helvetica, Arial, sans-serif; font-size: 16px; font-weight: 400; line-height: 22px; padding-top: 0; padding-bottom: 16px; color: #171717;" class="t-body c-ink"> Умийте обличчя й злегка промокніть м'яким рушником, щоб шкіра лишалася трохи вологою. </td>
                                           </tr>
                                           <tr>
-                                            <td valign="top" width="40" style="
-                        width: 40px;
-                        font-family: Helvetica, Arial, sans-serif;
-                        font-size: 18px;
-                        font-weight: 400;
-                        line-height: 25px;
-                        color: #ea5734;
-                        white-space: nowrap;
-                      " css-class="h4"> 02 </td>
-                                            <td valign="top" style="
-                        font-family: Helvetica, Arial, sans-serif;
-                        font-size: 16px;
-                        font-weight: 400;
-                        line-height: 22px;
-                        color: #171717;
-                        padding-top: 0;
-                        padding-bottom: 16px;
-                      " css-class="t-body"> Візьміть трохи сироватки та розподіліть по обличчю, шиї й декольте. </td>
+                                            <td valign="top" width="40" style="width: 40px; font-family: Helvetica, Arial, sans-serif; font-size: 18px; font-weight: 400; line-height: 25px; white-space: nowrap; color: #ea5734;" class="h4 c-amber"> 02 </td>
+                                            <td valign="top" style="font-family: Helvetica, Arial, sans-serif; font-size: 16px; font-weight: 400; line-height: 22px; padding-top: 0; padding-bottom: 16px; color: #171717;" class="t-body c-ink"> Візьміть трохи сироватки та розподіліть по обличчю, шиї й декольте. </td>
                                           </tr>
                                           <tr>
-                                            <td valign="top" width="40" style="
-                        width: 40px;
-                        font-family: Helvetica, Arial, sans-serif;
-                        font-size: 18px;
-                        font-weight: 400;
-                        line-height: 25px;
-                        color: #ea5734;
-                        white-space: nowrap;
-                      " css-class="h4"> 03 </td>
-                                            <td valign="top" style="
-                        font-family: Helvetica, Arial, sans-serif;
-                        font-size: 16px;
-                        font-weight: 400;
-                        line-height: 22px;
-                        color: #171717;
-                        padding-top: 0;
-                        padding-bottom: 16px;
-                      "> Легкими масажними рухами доведіть до повного вбирання. </td>
+                                            <td valign="top" width="40" style="width: 40px; font-family: Helvetica, Arial, sans-serif; font-size: 18px; font-weight: 400; line-height: 25px; white-space: nowrap; color: #ea5734;" class="h4 c-amber"> 03 </td>
+                                            <td valign="top" style="font-family: Helvetica, Arial, sans-serif; font-size: 16px; font-weight: 400; line-height: 22px; padding-top: 0; padding-bottom: 16px; color: #171717;" class="t-body c-ink"> Легкими масажними рухами доведіть до повного вбирання. </td>
                                           </tr>
                                           <tr>
-                                            <td valign="top" width="40" style="
-                        width: 40px;
-                        font-family: Helvetica, Arial, sans-serif;
-                        font-size: 18px;
-                        font-weight: 400;
-                        line-height: 25px;
-                        color: #ea5734;
-                        white-space: nowrap;
-                      " css-class="h4"> 04 </td>
-                                            <td valign="top" style="
-                        font-family: Helvetica, Arial, sans-serif;
-                        font-size: 16px;
-                        font-weight: 400;
-                        line-height: 22px;
-                        color: #171717;
-                        padding-top: 0;
-                        padding-bottom: 0;
-                      "> Зверху нанесіть денний або нічний крем. </td>
+                                            <td valign="top" width="40" style="width: 40px; font-family: Helvetica, Arial, sans-serif; font-size: 18px; font-weight: 400; line-height: 25px; white-space: nowrap; color: #ea5734;" class="h4 c-amber"> 04 </td>
+                                            <td valign="top" style="font-family: Helvetica, Arial, sans-serif; font-size: 16px; font-weight: 400; line-height: 22px; padding-top: 0; padding-bottom: 0; color: #171717;" class="t-body c-ink"> Зверху нанесіть денний або нічний крем. </td>
                                           </tr>
                                         </table>
-                                        <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="
-                    background-color: #f1ece6;
-                    border: 1px solid #dedede;
-                    border-radius: 8px;
-                    border-collapse: separate;
-                    margin-bottom: 24px;
-                  ">
+                                        <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="background-color: #f1ece6; border-radius: 8px; border-collapse: separate; margin-bottom: 24px; border: 1px solid #dedede;" class="card-section card-border" bgcolor="#f1ece6">
                                           <tr>
-                                            <td align="center" style="
-                        padding: 16px;
-                        font-family: Helvetica, Arial, sans-serif;
-                        font-size: 16px;
-                        font-style: italic;
-                        font-weight: 400;
-                        line-height: 22px;
-                        color: #171717;
-                        text-align: center;
-                      "> Користуйтеся щодня, вранці та ввечері. </td>
+                                            <td align="center" style="padding: 16px; font-family: Helvetica, Arial, sans-serif; font-size: 16px; font-style: italic; font-weight: 400; line-height: 22px; text-align: center; color: #171717;" class="t-body c-ink"> Користуйтеся щодня, вранці та ввечері. </td>
                                           </tr>
                                         </table>
-                                        <div style="
-                    font-size: 24px;
-                    font-weight: 400;
-                    line-height: 31px;
-                    color: #171717;
-                    padding-top: 0;
-                    padding-bottom: 24px;
-                  " css-class="h3"> Поради з використання </div>
-                                        <div style="
-                    font-size: 16px;
-                    font-weight: 400;
-                    line-height: 24px;
-                    color: #171717;
-                    padding-top: 0;
-                    padding-bottom: 16px;
-                  " css-class="t-body">
+                                        <div style="font-family: Arial, Helvetica, sans-serif; font-size: 24px; font-weight: 400; line-height: 31px; padding-top: 0; padding-bottom: 24px; color: #4b574d;" class="h3 c-green"> Поради з використання </div>
+                                        <div style="font-family: Arial, Helvetica, sans-serif; font-size: 16px; font-weight: 400; line-height: 24px; padding-top: 0; padding-bottom: 16px; color: #171717;" class="t-body c-ink">
                                           <strong style="color: #ea5734; font-weight: 700">Для додаткового живлення:</strong> змішайте дві краплі Pure Hyaluronic із двома краплями олії жожоба. Нанесіть на чисту вологу шкіру легкими поплескуваннями.
                                         </div>
-                                        <div style="
-                    font-size: 16px;
-                    font-weight: 400;
-                    line-height: 24px;
-                    color: #171717;
-                    padding-top: 0;
-                    padding-bottom: 16px;
-                  " css-class="t-body">
+                                        <div style="font-family: Arial, Helvetica, sans-serif; font-size: 16px; font-weight: 400; line-height: 24px; padding-top: 0; padding-bottom: 16px; color: #171717;" class="t-body c-ink">
                                           <strong style="color: #ea5734; font-weight: 700">На вечір:</strong> поєднуйте сироватку з олійним флюїдом Hillary або олією жожоба. Формули доповнюють одна одну.
                                         </div>
-                                        <div style="
-                    font-size: 16px;
-                    font-weight: 400;
-                    line-height: 24px;
-                    color: #171717;
-                    padding-top: 0;
-                    padding-bottom: 0;
-                  " css-class="t-body">
+                                        <div style="font-family: Arial, Helvetica, sans-serif; font-size: 16px; font-weight: 400; line-height: 24px; padding-top: 0; padding-bottom: 0; color: #171717;" class="t-body c-ink">
                                           <strong style="color: #ea5734; font-weight: 700">У мороз:</strong> якщо надворі нижче 0 °C, дайте сироватці вбратися 30 хвилин перед виходом.
                                         </div>
                                       </td>
@@ -840,8 +792,8 @@
     </div>
     <!--[if mso | IE]></td></tr></table><![endif]-->
     <!-- Quote -->
-    <!--[if mso | IE]><table align="center" border="0" cellpadding="0" cellspacing="0" class="block-box-outlook" role="presentation" style="width:600px;" width="600" bgcolor="#4B574D" ><tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
-    <div class="block-box" style="background:#4B574D;background-color:#4B574D;margin:0px auto;max-width:600px;">
+    <!--[if mso | IE]><table align="center" border="0" cellpadding="0" cellspacing="0" class="block-box-outlook footer-section-outlook" role="presentation" style="width:600px;" width="600" bgcolor="#4B574D" ><tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+    <div class="block-box footer-section" style="background:#4B574D;background-color:#4B574D;margin:0px auto;max-width:600px;">
       <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="background:#4B574D;background-color:#4B574D;width:100%;">
         <tbody>
           <tr>
@@ -855,13 +807,12 @@
                         <table border="0" cellpadding="0" cellspacing="0" role="presentation" style width="100%">
                           <tbody>
                             <tr>
-                              <td align="center" class="h2" style="font-family: Arial, Helvetica,
-    sans-serif; line-height: 38px; font-weight: 400; font-size: 0px; padding: 0; padding-top: 0; padding-bottom: 16px; word-break: break-word;">
+                              <td align="center" class="h2 c-white" style="font-family: Arial, Helvetica, sans-serif; line-height: 38px; font-weight: 400; font-size: 0px; padding: 0; padding-top: 0; padding-bottom: 16px; word-break: break-word; color: #f8f7f4;">
                                 <div style="font-family:Helvetica, Arial, sans-serif;font-size:30px;font-weight:400;line-height:38px;text-align:center;color:#F8F7F4;">Догляд, який залишається надовго</div>
                               </td>
                             </tr>
                             <tr>
-                              <td align="center" class="t-body" style="font-family: Arial, Helvetica, sans-serif; line-height: 24px; font-weight: 400; font-size: 0px; padding: 0; padding-top: 0; word-break: break-word;">
+                              <td align="center" class="t-body c-white" style="font-family: Arial, Helvetica, sans-serif; line-height: 24px; font-weight: 400; font-size: 0px; padding: 0; padding-top: 0; word-break: break-word; color: #f8f7f4;">
                                 <div style="font-family:Helvetica, Arial, sans-serif;font-size:16px;font-weight:400;line-height:24px;text-align:center;color:#F8F7F4;">Нам важливо, щоб баночка не просто стояла на полиці, а реально працювала на вашу шкіру й волосся.</div>
                               </td>
                             </tr>
@@ -880,8 +831,8 @@
     </div>
     <!--[if mso | IE]></td></tr></table><![endif]-->
     <!-- Reviews -->
-    <!--[if mso | IE]><table align="center" border="0" cellpadding="0" cellspacing="0" class="block-box-outlook" role="presentation" style="width:600px;" width="600" bgcolor="#F1ECE6" ><tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
-    <div class="block-box" style="background:#F1ECE6;background-color:#F1ECE6;margin:0px auto;max-width:600px;">
+    <!--[if mso | IE]><table align="center" border="0" cellpadding="0" cellspacing="0" class="block-box-outlook middle-section-outlook" role="presentation" style="width:600px;" width="600" bgcolor="#F1ECE6" ><tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+    <div class="block-box middle-section" style="background:#F1ECE6;background-color:#F1ECE6;margin:0px auto;max-width:600px;">
       <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="background:#F1ECE6;background-color:#F1ECE6;width:100%;">
         <tbody>
           <tr>
@@ -895,8 +846,7 @@
                         <table border="0" cellpadding="0" cellspacing="0" role="presentation" style width="100%">
                           <tbody>
                             <tr>
-                              <td align="center" class="h2" style="font-family: Arial, Helvetica,
-    sans-serif; line-height: 38px; font-weight: 400; font-size: 0px; padding: 0; padding-top: 0; padding-bottom: 24px; word-break: break-word;">
+                              <td align="center" class="h2 c-green" style="font-family: Arial, Helvetica, sans-serif; line-height: 38px; font-weight: 400; font-size: 0px; padding: 0; padding-top: 0; padding-bottom: 24px; word-break: break-word; color: #4b574d;">
                                 <div style="font-family:Arial, Helvetica, sans-serif;font-size:30px;font-weight:400;line-height:38px;text-align:center;color:#4B574D;">Що кажуть покупці</div>
                               </td>
                             </tr>
@@ -906,42 +856,16 @@
                                   <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%">
                                     <tr>
                                       <td style="padding-bottom: 8px">
-                                        <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="
-                    background-color: #ffffff;
-                    border: 1px solid #dedede;
-                    border-radius: 8px;
-                    border-collapse: separate;
-                  ">
+                                        <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="background-color: #ffffff; border-radius: 8px; border-collapse: separate; border: 1px solid #dedede;" class="card-section card-border" bgcolor="#ffffff">
                                           <tr>
                                             <td style="padding: 16px">
                                               <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="margin-bottom: 16px">
                                                 <tr>
-                                                  <td valign="middle" style="
-                              font-family: Helvetica, Arial, sans-serif;
-                              font-size: 18px;
-                              font-weight: 400;
-                              line-height: 25px;
-                              color: #171717;
-                            "> Дар&rsquo;я Коровченко </td>
-                                                  <td align="right" valign="middle" aria-label="5 з 5" style="
-                              font-family: Helvetica, Arial, sans-serif;
-                              font-size: 15px;
-                              line-height: 16px;
-                              letter-spacing: 2px;
-                              color: #ea5734;
-                              white-space: nowrap;
-                            "> &#9733;&#9733;&#9733;&#9733;&#9733; </td>
+                                                  <td valign="middle" style="font-family: Helvetica, Arial, sans-serif; font-size: 18px; font-weight: 400; line-height: 25px; color: #171717;" class="h4 c-ink"> Дар&rsquo;я Коровченко </td>
+                                                  <td align="right" valign="middle" aria-label="5 з 5" style="font-family: Helvetica, Arial, sans-serif; font-size: 15px; line-height: 16px; letter-spacing: 2px; white-space: nowrap; color: #ea5734;" class="c-amber"> &#9733;&#9733;&#9733;&#9733;&#9733; </td>
                                                 </tr>
                                               </table>
-                                              <div style="
-                          font-family: Helvetica, Arial, sans-serif;
-                          font-size: 16px;
-                          font-style: italic;
-                          font-weight: 400;
-                          line-height: 24px;
-                          color: #171717;
-                          margin: 0;
-                        "> &laquo;Сироватка просто супер! Чудово зволожує, швидко поглинається, не скочується і не липне. Буду брати ще. Рекомендую!&raquo; </div>
+                                              <div style="font-family: Helvetica, Arial, sans-serif; font-size: 16px; font-style: italic; font-weight: 400; line-height: 24px; margin: 0; color: #171717;" class="t-body c-ink"> &laquo;Сироватка просто супер! Чудово зволожує, швидко поглинається, не скочується і не липне. Буду брати ще. Рекомендую!&raquo; </div>
                                             </td>
                                           </tr>
                                         </table>
@@ -949,42 +873,16 @@
                                     </tr>
                                     <tr>
                                       <td>
-                                        <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="
-                    background-color: #ffffff;
-                    border: 1px solid #dedede;
-                    border-radius: 8px;
-                    border-collapse: separate;
-                  ">
+                                        <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="background-color: #ffffff; border-radius: 8px; border-collapse: separate; border: 1px solid #dedede;" class="card-section card-border" bgcolor="#ffffff">
                                           <tr>
                                             <td style="padding: 16px">
                                               <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="margin-bottom: 16px">
                                                 <tr>
-                                                  <td valign="middle" style="
-                              font-family: Helvetica, Arial, sans-serif;
-                              font-size: 18px;
-                              font-weight: 400;
-                              line-height: 25px;
-                              color: #171717;
-                            "> Скорина Ірина </td>
-                                                  <td align="right" valign="middle" aria-label="5 з 5" style="
-                              font-family: Helvetica, Arial, sans-serif;
-                              font-size: 15px;
-                              line-height: 16px;
-                              letter-spacing: 2px;
-                              color: #ea5734;
-                              white-space: nowrap;
-                            "> &#9733;&#9733;&#9733;&#9733;&#9733; </td>
+                                                  <td valign="middle" style="font-family: Helvetica, Arial, sans-serif; font-size: 18px; font-weight: 400; line-height: 25px; color: #171717;" class="h4 c-ink"> Скорина Ірина </td>
+                                                  <td align="right" valign="middle" aria-label="5 з 5" style="font-family: Helvetica, Arial, sans-serif; font-size: 15px; line-height: 16px; letter-spacing: 2px; white-space: nowrap; color: #ea5734;" class="c-amber"> &#9733;&#9733;&#9733;&#9733;&#9733; </td>
                                                 </tr>
                                               </table>
-                                              <div style="
-                          font-family: Helvetica, Arial, sans-serif;
-                          font-size: 16px;
-                          font-style: italic;
-                          font-weight: 400;
-                          line-height: 24px;
-                          color: #171717;
-                          margin: 0;
-                        "> &laquo;Прекрасно зволожує, шкіра доглянута і наповнена. Подобається дуже.&raquo; </div>
+                                              <div style="font-family: Helvetica, Arial, sans-serif; font-size: 16px; font-style: italic; font-weight: 400; line-height: 24px; margin: 0; color: #171717;" class="t-body c-ink"> &laquo;Прекрасно зволожує, шкіра доглянута і наповнена. Подобається дуже.&raquo; </div>
                                             </td>
                                           </tr>
                                         </table>
@@ -1009,8 +907,8 @@
     </div>
     <!--[if mso | IE]></td></tr></table><![endif]-->
     <!-- CTA -->
-    <!--[if mso | IE]><table align="center" border="0" cellpadding="0" cellspacing="0" class="block-box-outlook" role="presentation" style="width:600px;" width="600" bgcolor="#F8F7F4" ><tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
-    <div class="block-box" style="background:#F8F7F4;background-color:#F8F7F4;margin:0px auto;max-width:600px;">
+    <!--[if mso | IE]><table align="center" border="0" cellpadding="0" cellspacing="0" class="block-box-outlook light-section-outlook" role="presentation" style="width:600px;" width="600" bgcolor="#F8F7F4" ><tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+    <div class="block-box light-section" style="background:#F8F7F4;background-color:#F8F7F4;margin:0px auto;max-width:600px;">
       <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="background:#F8F7F4;background-color:#F8F7F4;width:100%;">
         <tbody>
           <tr>
@@ -1024,46 +922,26 @@
                         <table border="0" cellpadding="0" cellspacing="0" role="presentation" style width="100%">
                           <tbody>
                             <tr>
-                              <td align="center" class="h2" style="font-family: Arial, Helvetica,
-    sans-serif; line-height: 38px; font-weight: 400; font-size: 0px; padding: 0; padding-top: 0; padding-bottom: 8px; word-break: break-word;">
+                              <td align="center" class="h2 c-green" style="font-family: Arial, Helvetica, sans-serif; line-height: 38px; font-weight: 400; font-size: 0px; padding: 0; padding-top: 0; padding-bottom: 8px; word-break: break-word; color: #4b574d;">
                                 <div style="font-family:Arial, Helvetica, sans-serif;font-size:30px;font-weight:400;line-height:38px;text-align:center;color:#4B574D;">Замовлення в кілька кліків</div>
                               </td>
                             </tr>
                             <tr>
-                              <td align="center" class="t-body" style="font-family: Arial, Helvetica, sans-serif; line-height: 24px; font-weight: 400; font-size: 0px; padding: 0; padding-top: 0; padding-bottom: 24px; word-break: break-word;">
+                              <td align="center" class="t-body c-ink" style="font-family: Arial, Helvetica, sans-serif; line-height: 24px; font-weight: 400; font-size: 0px; padding: 0; padding-top: 0; padding-bottom: 24px; word-break: break-word; color: #171717;">
                                 <div style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:400;line-height:24px;text-align:center;color:#171717;">Оберіть оплату й доставку та чекайте на посилку HiLLARY.</div>
                               </td>
                             </tr>
                             <tr>
                               <td align="left" class="step-card-wrap" style="font-size:0px;padding:0 0 8px 0;word-break:break-word;">
                                 <div style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:400;line-height:24px;text-align:left;color:#171717;">
-                                  <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="
-              background-color: #ffffff;
-              border: 1px solid #dedede;
-              border-radius: 12px;
-              border-collapse: separate;
-            ">
+                                  <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="background-color: #ffffff; border-radius: 12px; border-collapse: separate; border: 1px solid #dedede;" class="card-section card-border" bgcolor="#ffffff">
                                     <tr>
                                       <td width="56" valign="middle" style="padding: 16px 0 16px 16px; width: 56px">
                                         <img src="../../../assets/icons/pay.png" alt="Іконка гаманця" width="40" height="40" style="display: block; width: 40px; height: 40px; border: 0">
                                       </td>
                                       <td valign="middle" style="padding: 16px 16px 16px 16px">
-                                        <div style="
-                    font-family: Helvetica, Arial, sans-serif;
-                    font-size: 18px;
-                    font-weight: 400;
-                    line-height: 25px;
-                    color: #171717;
-                    margin: 0 0 4px 0;
-                  "> Зручна оплата </div>
-                                        <div style="
-                    font-family: Helvetica, Arial, sans-serif;
-                    font-size: 14px;
-                    font-weight: 400;
-                    line-height: 21px;
-                    color: #666666;
-                    margin: 0;
-                  "> Карткою онлайн або післяплатою. </div>
+                                        <div style="font-family: Helvetica, Arial, sans-serif; font-size: 18px; font-weight: 400; line-height: 25px; margin: 0 0 4px 0; color: #171717;" class="h4 c-ink"> Зручна оплата </div>
+                                        <div style="font-family: Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 400; line-height: 21px; margin: 0; color: #666666;" class="t-body-sm c-secondary"> Карткою онлайн або післяплатою. </div>
                                       </td>
                                     </tr>
                                   </table>
@@ -1073,33 +951,14 @@
                             <tr>
                               <td align="left" class="step-card-wrap" style="font-size:0px;padding:0 0 24px 0;word-break:break-word;">
                                 <div style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:400;line-height:24px;text-align:left;color:#171717;">
-                                  <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="
-              background-color: #ffffff;
-              border: 1px solid #dedede;
-              border-radius: 12px;
-              border-collapse: separate;
-            ">
+                                  <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%" style="background-color: #ffffff; border-radius: 12px; border-collapse: separate; border: 1px solid #dedede;" class="card-section card-border" bgcolor="#ffffff">
                                     <tr>
                                       <td width="56" valign="middle" style="padding: 16px 0 16px 16px; width: 56px">
                                         <img src="../../../assets/icons/delivery.png" alt="Іконка доставки" width="40" height="40" style="display: block; width: 40px; height: 40px; border: 0">
                                       </td>
                                       <td valign="middle" style="padding: 16px 16px 16px 16px">
-                                        <div style="
-                    font-family: Helvetica, Arial, sans-serif;
-                    font-size: 18px;
-                    font-weight: 400;
-                    line-height: 25px;
-                    color: #171717;
-                    margin: 0 0 4px 0;
-                  "> Доставка по Україні </div>
-                                        <div style="
-                    font-family: Helvetica, Arial, sans-serif;
-                    font-size: 14px;
-                    font-weight: 400;
-                    line-height: 21px;
-                    color: #666666;
-                    margin: 0;
-                  "> Новою Поштою та Укрпоштою. </div>
+                                        <div style="font-family: Helvetica, Arial, sans-serif; font-size: 18px; font-weight: 400; line-height: 25px; margin: 0 0 4px 0; color: #171717;" class="h4 c-ink"> Доставка по Україні </div>
+                                        <div style="font-family: Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 400; line-height: 21px; margin: 0; color: #666666;" class="t-body-sm c-secondary"> Новою Поштою та Укрпоштою. </div>
                                       </td>
                                     </tr>
                                   </table>
@@ -1134,8 +993,8 @@
     </div>
     <!--[if mso | IE]></td></tr></table><![endif]-->
     <!-- Footer -->
-    <!--[if mso | IE]><table align="center" border="0" cellpadding="0" cellspacing="0" class="" role="presentation" style="width:600px;" width="600" bgcolor="#4B574D" ><tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
-    <div style="background:#4B574D;background-color:#4B574D;margin:0px auto;max-width:600px;">
+    <!--[if mso | IE]><table align="center" border="0" cellpadding="0" cellspacing="0" class="footer-section-outlook" role="presentation" style="width:600px;" width="600" bgcolor="#4B574D" ><tr><td style="line-height:0px;font-size:0px;mso-line-height-rule:exactly;"><![endif]-->
+    <div class="footer-section" style="background:#4B574D;background-color:#4B574D;margin:0px auto;max-width:600px;">
       <table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" style="background:#4B574D;background-color:#4B574D;width:100%;">
         <tbody>
           <tr>
@@ -1148,19 +1007,16 @@
                       <td style="vertical-align:top;padding:0;">
                         <table border="0" cellpadding="0" cellspacing="0" role="presentation" style width="100%">
                           <tbody>
-                            <!-- Заголовок / слоган футера (Body 16/24) -->
                             <tr>
                               <td align="center" style="font-size:0px;padding:0 0 8px 0;word-break:break-word;">
                                 <div style="font-family:Arial, Helvetica, sans-serif;font-size:16px;font-weight:400;line-height:24px;text-align:center;color:#F1ECE6;">HiLLARY Cosmetics. Догляд для обличчя, тіла й волосся.</div>
                               </td>
                             </tr>
-                            <!-- Подпись команды (Body Small 14/21) -->
                             <tr>
                               <td align="center" style="font-size:0px;padding:0 0 16px 0;word-break:break-word;">
                                 <div style="font-family:Arial, Helvetica, sans-serif;font-size:14px;font-weight:400;line-height:21px;text-align:center;color:#F1ECE6;">З турботою про вашу красу,<br> Команда HiLLARY</div>
                               </td>
                             </tr>
-                            <!-- Иконки соцсетей (24x24, gap 12px) -->
                             <tr>
                               <td align="center" style="font-size:0px;padding:0 0 16px 0;word-break:break-word;">
                                 <!--[if mso | IE]><table align="center" border="0" cellpadding="0" cellspacing="0" role="presentation" ><tr><td><![endif]-->
@@ -1172,7 +1028,7 @@
                                           <tbody>
                                             <tr>
                                               <td style="padding:4px;font-size:0;height:24px;vertical-align:middle;width:24px;">
-                                                <a href="https://www.facebook.com/hillary.ua/" target="_blank">
+                                                <a href="https://www.facebook.com/" target="_blank">
                                                   <img alt="Facebook" src="../../../assets/icons/facebook.png" style="border-radius:3px;display:block;" width="24">
                                                 </a>
                                               </td>
@@ -1192,7 +1048,7 @@
                                           <tbody>
                                             <tr>
                                               <td style="padding:4px;font-size:0;height:24px;vertical-align:middle;width:24px;">
-                                                <a href="https://www.youtube.com/@HillaryCosmetics" target="_blank">
+                                                <a href="https://www.youtube.com/" target="_blank">
                                                   <img alt="YouTube" src="../../../assets/icons/youtube.png" style="border-radius:3px;display:block;" width="24">
                                                 </a>
                                               </td>
@@ -1212,7 +1068,7 @@
                                           <tbody>
                                             <tr>
                                               <td style="padding:4px;font-size:0;height:24px;vertical-align:middle;width:24px;">
-                                                <a href="https://www.instagram.com/hillary_cosmetics/" target="_blank">
+                                                <a href="https://www.instagram.com/" target="_blank">
                                                   <img alt="Instagram" src="../../../assets/icons/instagram.png" style="border-radius:3px;display:block;" width="24">
                                                 </a>
                                               </td>
@@ -1232,7 +1088,7 @@
                                           <tbody>
                                             <tr>
                                               <td style="padding:4px;font-size:0;height:24px;vertical-align:middle;width:24px;">
-                                                <a href="https://t.me/hillary_cosmetics" target="_blank">
+                                                <a href="https://t.me/" target="_blank">
                                                   <img alt="Telegram" src="../../../assets/icons/telegram.png" style="border-radius:3px;display:block;" width="24">
                                                 </a>
                                               </td>
@@ -1252,7 +1108,7 @@
                                           <tbody>
                                             <tr>
                                               <td style="padding:4px;font-size:0;height:24px;vertical-align:middle;width:24px;">
-                                                <a href="https://www.tiktok.com/@hillary_cosmetics" target="_blank">
+                                                <a href="https://www.tiktok.com/" target="_blank">
                                                   <img alt="TikTok" src="../../../assets/icons/tiktok.png" style="border-radius:3px;display:block;" width="24">
                                                 </a>
                                               </td>
@@ -1266,16 +1122,14 @@
                                 <!--[if mso | IE]></td></tr></table><![endif]-->
                               </td>
                             </tr>
-                            <!-- Дисклеймер (Eyebrow 11/15) -->
                             <tr>
                               <td align="center" style="font-size:0px;padding:0 0 8px 0;word-break:break-word;">
                                 <div style="font-family:Arial, Helvetica, sans-serif;font-size:11px;font-weight:400;line-height:15px;text-align:center;color:#F1ECE6;">Ви отримали цей лист, оскільки підписалися на розсилку HiLLARY.</div>
                               </td>
                             </tr>
-                            <!-- Ссылки отписки и политики (Footer 10/14) -->
                             <tr>
                               <td align="center" style="font-size:0px;padding:0;word-break:break-word;">
-                                <div style="font-family:Arial, Helvetica, sans-serif;font-size:10px;font-weight:400;line-height:14px;text-align:center;color:#F1ECE6;"><a href="{$unsubscribe_url}" style="color: #f1ece6; text-decoration: underline"> Відписатися від розсилки </a> &nbsp;&nbsp; <a href="https://hillary.ua/privacy-policy" style="color: #f1ece6; text-decoration: underline"> Політика конфіденційності </a></div>
+                                <div style="font-family:Arial, Helvetica, sans-serif;font-size:10px;font-weight:400;line-height:14px;text-align:center;color:#F1ECE6;"><a href="https://esputnik.com/unsubscribe" style="color: #f1ece6; text-decoration: underline"> Відписатися від розсилки </a> &nbsp;&nbsp; <a href="#/privacy-policy" style="color: #f1ece6; text-decoration: underline"> Політика конфіденційності </a></div>
                               </td>
                             </tr>
                           </tbody>

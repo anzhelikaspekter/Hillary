@@ -7,7 +7,7 @@
     <!-- Hero -->
     <mj-section
       mj-class="block-box"
-      css-class="block-box"
+      css-class="block-box light-section"
       background-color="#F8F7F4"
     >
       <mj-column width="100%">
@@ -28,11 +28,24 @@
           font-size="36px"
           font-weight="400"
           line-height="44px"
-          css-class="h1"
+          css-class="h1 c-green"
           padding-top="0"
           padding-bottom="16px"
         >
-          Раді вітати вас у HiLLARY!
+          <h1
+            style="
+              margin: 0;
+              padding: 0;
+              font-family: Helvetica, Arial, sans-serif;
+              font-size: 36px;
+              font-weight: 400;
+              line-height: 44px;
+              color: #4b574d;
+            "
+            class="h1 c-green"
+          >
+            Раді вітати вас у HiLLARY!
+          </h1>
         </mj-text>
 
         <mj-text
@@ -42,11 +55,13 @@
           font-size="16px"
           font-weight="400"
           line-height="24px"
-          css-class="t-body"
+          css-class="t-body c-ink"
           padding-top="0"
           padding-bottom="24px"
         >
-          Дякуємо, що приєдналися. Ми робимо косметику для обличчя, тіла й волосся з акцентом на зрозумілі склади та дієві формули. Зазирніть у каталог, щоб подивитися, з чого зручно почати.
+          Дякуємо, що приєдналися. Ми робимо косметику для обличчя, тіла й
+          волосся з акцентом на зрозумілі склади та дієві формули. Зазирніть у
+          каталог, щоб подивитися, з чого зручно почати.
         </mj-text>
 
         <mj-button
@@ -60,7 +75,7 @@
     <!-- About -->
     <mj-section
       mj-class="block-box"
-      css-class="block-box"
+      css-class="block-box middle-section"
       background-color="#F1ECE6"
     >
       <mj-column width="100%">
@@ -71,7 +86,7 @@
           font-size="30px"
           font-weight="400"
           line-height="38px"
-          css-class="h2"
+          css-class="h2 c-green"
           padding-top="0"
           padding-bottom="24px"
         >
@@ -96,11 +111,13 @@
           font-size="16px"
           font-weight="400"
           line-height="24px"
-          css-class="t-body"
+          css-class="t-body c-ink"
           padding-top="0"
           padding-bottom="16px"
         >
-          HiLLARY Cosmetics, український бренд доглядової косметики. Ми поєднуємо рослинні компоненти з робочими активами, щоб щоденний догляд не перетворювався на складну схему з десяти баночок.
+          HiLLARY Cosmetics, український бренд доглядової косметики. Ми
+          поєднуємо рослинні компоненти з робочими активами, щоб щоденний догляд
+          не перетворювався на складну схему з десяти баночок.
         </mj-text>
 
         <mj-text
@@ -110,16 +127,18 @@
           font-size="16px"
           font-weight="400"
           line-height="24px"
-          css-class="t-body"
+          css-class="t-body c-ink"
           padding-top="0"
           padding-bottom="0"
         >
-          Шкіра та волосся змінюються залежно від сезону, сну й навантаження. Тому ми постійно оновлюємо формули та збираємо засоби, які добре працюють і окремо, і в парі.
+          Шкіра та волосся змінюються залежно від сезону, сну й навантаження.
+          Тому ми постійно оновлюємо формули та збираємо засоби, які добре
+          працюють і окремо, і в парі.
         </mj-text>
       </mj-column>
     </mj-section>
     <!-- Summary -->
-    <mj-section css-class="card-grid" background-color="#F8F7F4">
+    <mj-section css-class="card-grid light-section" background-color="#F8F7F4">
       <mj-column width="100%">
         <mj-text
           mj-class="block-box"
@@ -129,14 +148,14 @@
           font-size="30px"
           font-weight="400"
           line-height="38px"
-          css-class="h2 block-box"
+          css-class="h2 block-box c-green"
           padding-bottom="24px"
         >
           Що робить HiLLARY особливим?
         </mj-text>
       </mj-column>
 
-      <mj-column width="50%" padding="8px" css-class="card-col">
+      <mj-column padding="8px" css-class="card-col">
         <mj-text padding="0">
           <table
             role="presentation"
@@ -151,6 +170,7 @@
               border-collapse: separate;
               overflow: hidden;
             "
+            class="card-section card-border"
           >
             <tr>
               <td style="padding: 0; font-size: 0; line-height: 0">
@@ -180,8 +200,10 @@
                     font-weight: 400;
                     line-height: 25px;
                     color: #171717;
+                    padding-top: 0;
                     padding-bottom: 8px;
                   "
+                  class="h3 c-ink"
                 >
                   Натуральні компоненти
                 </div>
@@ -191,9 +213,12 @@
                     font-weight: 400;
                     line-height: 21px;
                     color: #171717;
+                    min-height: 84px;
                   "
+                  class="t-body full-text c-ink"
                 >
-                  Беремо рослинні екстракти й олії з перевіреною якістю, щоб засоби м’яко підтримували шкіру.
+                  Беремо рослинні екстракти й олії з перевіреною якістю, щоб
+                  засоби м’яко підтримували шкіру.
                 </div>
               </td>
             </tr>
@@ -201,7 +226,7 @@
         </mj-text>
       </mj-column>
 
-      <mj-column width="50%" padding="8px" css-class="card-col">
+      <mj-column padding="8px" css-class="card-col">
         <mj-text padding="0">
           <table
             role="presentation"
@@ -216,6 +241,7 @@
               border-collapse: separate;
               overflow: hidden;
             "
+            class="card-section card-border"
           >
             <tr>
               <td style="padding: 0; font-size: 0; line-height: 0">
@@ -245,8 +271,10 @@
                     font-weight: 400;
                     line-height: 25px;
                     color: #171717;
+                    padding-top: 0;
                     padding-bottom: 8px;
                   "
+                  class="h4 c-ink"
                 >
                   Робочі формули
                 </div>
@@ -257,8 +285,10 @@
                     line-height: 21px;
                     color: #171717;
                   "
+                  class="t-body c-ink"
                 >
-                  Поєднуємо природні інгредієнти з сучасними активами й перевіряємо текстури на комфорт у щоденному догляді.
+                  Поєднуємо природні інгредієнти з сучасними активами й
+                  перевіряємо текстури на комфорт у щоденному догляді.
                 </div>
               </td>
             </tr>
@@ -266,7 +296,7 @@
         </mj-text>
       </mj-column>
 
-      <mj-column width="50%" padding="8px" css-class="card-col">
+      <mj-column padding="8px" css-class="card-col">
         <mj-text padding="0">
           <table
             role="presentation"
@@ -281,6 +311,7 @@
               border-collapse: separate;
               overflow: hidden;
             "
+            class="card-section card-border"
           >
             <tr>
               <td style="padding: 0; font-size: 0; line-height: 0">
@@ -310,8 +341,10 @@
                     font-weight: 400;
                     line-height: 25px;
                     color: #171717;
+                    padding-top: 0;
                     padding-bottom: 8px;
                   "
+                  class="h4 c-ink"
                 >
                   Якість і контроль
                 </div>
@@ -322,8 +355,10 @@
                     line-height: 21px;
                     color: #171717;
                   "
+                  class="t-body c-ink"
                 >
-                  Дотримуємося стандартів виробництва, щоб засіб давав стабільний результат від першої до останньої краплі.
+                  Дотримуємося стандартів виробництва, щоб засіб давав
+                  стабільний результат від першої до останньої краплі.
                 </div>
               </td>
             </tr>
@@ -331,7 +366,7 @@
         </mj-text>
       </mj-column>
 
-      <mj-column width="50%" padding="8px" css-class="card-col">
+      <mj-column padding="8px" css-class="card-col">
         <mj-text padding="0">
           <table
             role="presentation"
@@ -346,6 +381,7 @@
               border-collapse: separate;
               overflow: hidden;
             "
+            class="card-section card-border"
           >
             <tr>
               <td style="padding: 0; font-size: 0; line-height: 0">
@@ -375,8 +411,10 @@
                     font-weight: 400;
                     line-height: 25px;
                     color: #171717;
+                    padding-top: 0;
                     padding-bottom: 8px;
                   "
+                  class="h4 c-ink"
                 >
                   Українське виробництво
                 </div>
@@ -388,9 +426,10 @@
                     color: #171717;
                     min-height: 84px;
                   "
-                  class="full-text"
+                  class="t-body full-text c-ink"
                 >
-                  Робимо косметику в Україні та підтримуємо звичку дбати про себе.
+                  Робимо косметику в Україні та підтримуємо звичку дбати про
+                  себе.
                 </div>
               </td>
             </tr>
@@ -401,7 +440,7 @@
     <!-- CTA -->
     <mj-section
       mj-class="block-box"
-      css-class="block-box"
+      css-class="block-box middle-section"
       background-color="#F1ECE6"
     >
       <mj-column width="100%">
@@ -412,7 +451,7 @@
           font-size="30px"
           font-weight="400"
           line-height="38px"
-          css-class="h2"
+          css-class="h2 c-green"
           padding-top="0"
           padding-bottom="24px"
         >
@@ -426,11 +465,13 @@
           font-size="16px"
           font-weight="400"
           line-height="24px"
-          css-class="t-body"
+          css-class="t-body c-ink"
           padding-top="0"
           padding-bottom="24px"
         >
-          У кожного свої задачі: комусь потрібне базове зволоження, комусь, відновлення після сонця чи засобів для укладки. Перегляньте каталог і виберіть те, що підходить шкірі зараз.
+          У кожного свої задачі: комусь потрібне базове зволоження, комусь,
+          відновлення після сонця чи засобів для укладки. Перегляньте каталог і
+          виберіть те, що підходить шкірі зараз.
         </mj-text>
 
         <mj-button

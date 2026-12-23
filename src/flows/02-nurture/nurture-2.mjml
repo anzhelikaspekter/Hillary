@@ -5,7 +5,7 @@
     <!-- Header -->
     <mj-include path="../../components/header.mjml" />
     <!-- Hero -->
-    <mj-section css-class="card-grid" background-color="#F8F7F4">
+    <mj-section css-class="card-grid light-section" background-color="#F8F7F4">
       <mj-column width="100%">
         <mj-image
           src="../../../assets/banners/nurture-hero-2.png"
@@ -27,11 +27,24 @@
           font-size="36px"
           font-weight="400"
           line-height="44px"
-          css-class="h1"
+          css-class="h1 c-green"
           padding-top="0"
           padding-bottom="16px"
         >
-          Який догляд зараз ближчий вашій шкірі?
+          <h1
+            style="
+              margin: 0;
+              padding: 0;
+              font-family: Helvetica, Arial, sans-serif;
+              font-size: 36px;
+              font-weight: 400;
+              line-height: 44px;
+              color: #4b574d;
+            "
+            class="h1 c-green"
+          >
+            Який догляд зараз ближчий вашій шкірі?
+          </h1>
         </mj-text>
 
         <mj-text
@@ -41,15 +54,16 @@
           font-size="16px"
           font-weight="400"
           line-height="24px"
-          css-class="t-body"
+          css-class="t-body c-ink"
           padding-top="0"
           padding-bottom="24px"
         >
-          У кожного стану шкіри свої задачі. Подивіться на розділи нижче, щоб зібрати зрозумілу базу без зайвих баночок.
+          У кожного стану шкіри свої задачі. Подивіться на розділи нижче, щоб
+          зібрати зрозумілу базу без зайвих баночок.
         </mj-text>
       </mj-column>
 
-      <mj-column width="50%" padding="0 4px 4px 8px" css-class="card-col">
+      <mj-column padding="0 4px 4px 8px" css-class="card-col">
         <mj-text padding="0">
           <table
             role="presentation"
@@ -63,6 +77,7 @@
               border-radius: 12px;
               border-collapse: separate;
             "
+            class="card-section card-border"
           >
             <tr>
               <td valign="top" style="padding: 24px">
@@ -87,6 +102,7 @@
                           object-fit: cover;
                           border-radius: 8px;
                         "
+                        class="img-card"
                       />
                     </td>
                   </tr>
@@ -103,6 +119,7 @@
                           color: #171717;
                           padding-bottom: 16px;
                         "
+                        class="h3 c-ink"
                       >
                         Очищення
                       </div>
@@ -113,7 +130,9 @@
                           line-height: 21px;
                           color: #171717;
                           padding-bottom: 16px;
+                          min-height: 42px;
                         "
+                        class="t-body c-ink full-text"
                       >
                         Засоби для щоденного вмивання.
                       </div>
@@ -135,6 +154,7 @@
                             display: inline-block;
                             padding-top: 8px;
                           "
+                          class="t-body c-ink"
                           >Переглянути →</a
                         >
                       </mj-text>
@@ -147,7 +167,7 @@
         </mj-text>
       </mj-column>
 
-      <mj-column width="50%" padding="0 8px 4px 4px">
+      <mj-column padding="0 8px 4px 4px">
         <mj-text padding="0">
           <table
             role="presentation"
@@ -161,6 +181,7 @@
               border-radius: 12px;
               border-collapse: separate;
             "
+            class="card-section card-border"
           >
             <tr>
               <td valign="top" style="padding: 24px">
@@ -185,6 +206,7 @@
                           object-fit: cover;
                           border-radius: 8px;
                         "
+                        class="img-card"
                       />
                     </td>
                   </tr>
@@ -201,6 +223,7 @@
                           color: #171717;
                           padding-bottom: 16px;
                         "
+                        class="h3 c-ink"
                       >
                         Зволоження
                       </div>
@@ -212,6 +235,7 @@
                           color: #171717;
                           padding-bottom: 16px;
                         "
+                        class="t-body c-ink"
                       >
                         Формули для підтримки комфорту й вологи.
                       </div>
@@ -233,6 +257,7 @@
                             display: inline-block;
                             padding-top: 8px;
                           "
+                          class="t-body c-ink"
                           >Переглянути →</a
                         >
                       </mj-text>
@@ -245,7 +270,7 @@
         </mj-text>
       </mj-column>
 
-      <mj-column width="50%" padding="4px 4px 0 8px" css-class="card-col">
+      <mj-column padding="4px 4px 0 8px" css-class="card-col">
         <mj-text padding="0">
           <table
             role="presentation"
@@ -259,6 +284,7 @@
               border-radius: 12px;
               border-collapse: separate;
             "
+            class="card-section card-border"
           >
             <tr>
               <td valign="top" style="padding: 24px">
@@ -283,6 +309,7 @@
                           object-fit: cover;
                           border-radius: 8px;
                         "
+                        class="img-card"
                       />
                     </td>
                   </tr>
@@ -299,6 +326,7 @@
                           color: #171717;
                           padding-bottom: 16px;
                         "
+                        class="h3 c-ink"
                       >
                         Додатковий догляд
                       </div>
@@ -310,6 +338,7 @@
                           color: #171717;
                           padding-bottom: 16px;
                         "
+                        class="t-body c-ink"
                       >
                         Прицільні засоби під конкретні запити.
                       </div>
@@ -331,6 +360,7 @@
                             display: inline-block;
                             padding-top: 8px;
                           "
+                          class="t-body c-ink"
                           >Переглянути →</a
                         >
                       </mj-text>
@@ -343,7 +373,7 @@
         </mj-text>
       </mj-column>
 
-      <mj-column width="50%" padding="4px 8px 0 4px">
+      <mj-column padding="4px 8px 0 4px">
         <mj-text padding="0">
           <table
             role="presentation"
@@ -357,6 +387,7 @@
               border-radius: 12px;
               border-collapse: separate;
             "
+            class="card-section card-border"
           >
             <tr>
               <td valign="top" style="padding: 24px">
@@ -381,6 +412,7 @@
                           object-fit: cover;
                           border-radius: 8px;
                         "
+                        class="img-card"
                       />
                     </td>
                   </tr>
@@ -397,6 +429,7 @@
                           color: #171717;
                           padding-bottom: 16px;
                         "
+                        class="h3 c-ink"
                       >
                         Комплексний догляд
                       </div>
@@ -409,7 +442,7 @@
                           padding-bottom: 16px;
                           min-height: 42px;
                         "
-                        class="full-text"
+                        class="full-text t-body c-ink"
                       >
                         Готові схеми на кожен день.
                       </div>
@@ -431,6 +464,7 @@
                             display: inline-block;
                             padding-top: 8px;
                           "
+                          class="t-body c-ink"
                           >Переглянути →</a
                         >
                       </mj-text>
@@ -444,7 +478,7 @@
       </mj-column>
     </mj-section>
     <!-- Recommendation -->
-    <mj-section css-class="card-grid" background-color="#F1ECE6">
+    <mj-section css-class="card-grid middle-section" background-color="#F1ECE6">
       <mj-column width="100%">
         <mj-text
           mj-class="block-box"
@@ -454,7 +488,7 @@
           font-size="30px"
           font-weight="400"
           line-height="38px"
-          css-class="h2 block-box"
+          css-class="h2 block-box c-green"
           padding-bottom="8px"
         >
           Рекомендуємо для вашого догляду
@@ -467,7 +501,7 @@
           font-size="16px"
           font-weight="400"
           line-height="25px"
-          css-class="t-body"
+          css-class="t-body c-ink"
           padding-top="0"
           padding-bottom="24px"
         >
@@ -490,7 +524,7 @@
         />
       </mj-column>
 
-      <mj-column width="50%" padding="8px" css-class="card-col">
+      <mj-column padding="8px" css-class="card-col">
         <mj-text padding="0">
           <table
             role="presentation"
@@ -505,6 +539,7 @@
               border-collapse: separate;
               overflow: hidden;
             "
+            class="card-section card-border"
           >
             <tr>
               <td style="padding: 0; font-size: 0; line-height: 0">
@@ -536,6 +571,7 @@
                     color: #171717;
                     padding-bottom: 8px;
                   "
+                  class="h3 c-ink"
                 >
                   Centella Soothing Gel
                 </div>
@@ -546,8 +582,10 @@
                     line-height: 21px;
                     color: #171717;
                   "
+                  class="t-body c-ink"
                 >
-                  М'яко очищує та допомагає зберігати відчуття комфорту. Підійде на щодень, у тому числі для чутливої шкіри.
+                  М'яко очищує та допомагає зберігати відчуття комфорту. Підійде
+                  на щодень, у тому числі для чутливої шкіри.
                 </div>
               </td>
             </tr>
@@ -555,7 +593,7 @@
         </mj-text>
       </mj-column>
 
-      <mj-column width="50%" padding="8px" css-class="card-col">
+      <mj-column padding="8px" css-class="card-col">
         <mj-text padding="0">
           <table
             role="presentation"
@@ -570,6 +608,7 @@
               border-collapse: separate;
               overflow: hidden;
             "
+            class="card-section card-border"
           >
             <tr>
               <td style="padding: 0; font-size: 0; line-height: 0">
@@ -601,6 +640,7 @@
                     color: #171717;
                     padding-bottom: 8px;
                   "
+                  class="h3 c-ink"
                 >
                   Milky Glow Toner
                 </div>
@@ -612,9 +652,10 @@
                     color: #171717;
                     min-height: 84px;
                   "
-                  class="full-text"
+                  class="full-text t-body c-ink"
                 >
-                  Зволожує, вирівнює тон і додає свіжості. Завершує очищення та готує шкіру до наступного кроку.
+                  Зволожує, вирівнює тон і додає свіжості. Завершує очищення та
+                  готує шкіру до наступного кроку.
                 </div>
               </td>
             </tr>
@@ -634,7 +675,7 @@
     <!-- CTA -->
     <mj-section
       mj-class="block-box"
-      css-class="block-box"
+      css-class="block-box light-section"
       background-color="#F8F7F4"
     >
       <mj-column width="100%">
@@ -645,7 +686,7 @@
           font-size="30px"
           font-weight="400"
           line-height="38px"
-          css-class="h2"
+          css-class="h2 c-green"
           padding-top="0"
           padding-bottom="16px"
         >
@@ -659,11 +700,12 @@
           font-size="16px"
           font-weight="400"
           line-height="24px"
-          css-class="t-body"
+          css-class="t-body c-ink"
           padding-top="0"
           padding-bottom="24px"
         >
-          Зазирніть в асортимент HiLLARY та виберіть продукти під поточний стан шкіри.
+          Зазирніть в асортимент HiLLARY та виберіть продукти під поточний стан
+          шкіри.
         </mj-text>
 
         <mj-button

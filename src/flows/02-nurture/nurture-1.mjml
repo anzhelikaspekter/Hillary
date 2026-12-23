@@ -7,7 +7,7 @@
     <!-- Hero -->
     <mj-section
       mj-class="block-box"
-      css-class="block-box"
+      css-class="block-box middle-section"
       background-color="#F8F7F4"
     >
       <mj-column width="100%">
@@ -29,12 +29,26 @@
           font-size="36px"
           font-weight="400"
           line-height="44px"
-          css-class="h1"
+          css-class="h1 c-green"
           font-style="italic"
           padding-top="0"
           padding-bottom="16px"
         >
-          Сироватка чи крем?
+          <h1
+            style="
+              margin: 0;
+              padding: 0;
+              font-family: Helvetica, Arial, sans-serif;
+              font-size: 36px;
+              font-weight: 400;
+              font-style: italic;
+              line-height: 44px;
+              color: #4b574d;
+            "
+            class="h1 c-green"
+          >
+            Сироватка чи крем?
+          </h1>
         </mj-text>
 
         <mj-text
@@ -44,7 +58,7 @@
           font-size="16px"
           font-weight="400"
           line-height="24px"
-          css-class="t-body"
+          css-class="t-body c-ink"
           padding-top="0"
         >
           Не обирайте щось одне замість іншого. У кожного засобу своя роль, тому разом вони працюють точніше: сироватка закриває прицільний запит, а крем утримує комфорт.
@@ -52,28 +66,24 @@
       </mj-column>
     </mj-section>
     <!-- Products -->
-    <mj-section
-      mj-class="block-box"
-      css-class="block-box"
-      background-color="#F1ECE6"
-    >
+    <mj-section css-class="card-grid light-section" background-color="#F8F7F4">
       <mj-column width="100%">
         <mj-text
+          mj-class="block-box"
           align="center"
           color="#4B574D"
           font-family="Helvetica, Arial, sans-serif"
           font-size="30px"
           font-weight="400"
           line-height="38px"
-          css-class="h2"
-          padding-top="0"
+          css-class="h2 block-box c-green"
           padding-bottom="24px"
         >
           Два засоби, різні задачі
         </mj-text>
       </mj-column>
 
-      <mj-column width="50%" padding="4px" css-class="card-col">
+      <mj-column padding="8px" css-class="card-col">
         <mj-text padding="0">
           <table
             role="presentation"
@@ -88,6 +98,7 @@
               border-collapse: separate;
               overflow: hidden;
             "
+            class="card-section card-border"
           >
             <tr>
               <td style="padding: 0; font-size: 0; line-height: 0">
@@ -103,7 +114,7 @@
                     object-fit: cover;
                     border-radius: 12px 12px 0 0;
                   "
-                  css-class="img-card"
+                  class="img-card"
                 />
               </td>
             </tr>
@@ -120,6 +131,7 @@
                     color: #171717;
                     padding-bottom: 8px;
                   "
+                  class="h4 c-ink"
                 >
                   Сироватка
                 </div>
@@ -130,6 +142,7 @@
                     line-height: 21px;
                     color: #171717;
                   "
+                  class="t-body c-ink"
                 >
                   Концентрована формула під конкретний стан шкіри: зволоження, рівний тон, заспокоєння або антивіковий догляд.
                 </div>
@@ -139,7 +152,7 @@
         </mj-text>
       </mj-column>
 
-      <mj-column width="50%" padding="4px" css-class="card-col">
+      <mj-column padding="8px" css-class="card-col">
         <mj-text padding="0">
           <table
             role="presentation"
@@ -154,6 +167,7 @@
               border-collapse: separate;
               overflow: hidden;
             "
+            class="card-section card-border"
           >
             <tr>
               <td style="padding: 0; font-size: 0; line-height: 0">
@@ -169,7 +183,7 @@
                     object-fit: cover;
                     border-radius: 12px 12px 0 0;
                   "
-                  css-class="img-card"
+                  class="img-card"
                 />
               </td>
             </tr>
@@ -186,6 +200,7 @@
                     color: #171717;
                     padding-bottom: 8px;
                   "
+                  class="h4 c-ink"
                 >
                   Крем
                 </div>
@@ -195,9 +210,9 @@
                     font-weight: 400;
                     line-height: 21px;
                     color: #171717;
-                    height: 126px;
+                    min-height: 105px;
                   "
-                  class="full-text"
+                  class="full-text t-body c-ink"
                 >
                   Підтримує зволоженість, зменшує втрату вологи та допомагає захисному бар'єру шкіри.
                 </div>
@@ -210,7 +225,7 @@
     <!-- Quote -->
     <mj-section
       mj-class="block-box"
-      css-class="block-box"
+      css-class="block-box footer-section"
       background-color="#4B574D"
     >
       <mj-column width="100%">
@@ -221,7 +236,7 @@
           font-size="18px"
           font-weight="400"
           line-height="25px"
-          css-class="h4"
+          css-class="h4 c-white"
         >
           Сироватка та крем не конкурують між собою, а доповнюють один одного.
         </mj-text>
@@ -230,7 +245,7 @@
     <!-- Steps -->
     <mj-section
       mj-class="block-box"
-      css-class="block-box"
+      css-class="block-box middle-section"
       background-color="#F8F7F4"
     >
       <mj-column width="100%">
@@ -241,7 +256,7 @@
           font-size="30px"
           font-weight="400"
           line-height="38px"
-          css-class="h2"
+          css-class="h2 c-green"
           padding-top="0"
           padding-bottom="8px"
         >
@@ -255,7 +270,7 @@
           font-size="16px"
           font-weight="400"
           line-height="24px"
-          css-class="t-body"
+          css-class="t-body c-ink"
           padding-top="0"
           padding-bottom="24px"
         >
@@ -284,6 +299,7 @@
                     border-radius: 12px;
                     border-collapse: separate;
                   "
+                  class="card-section card-border"
                 >
                   <tr>
                     <td
@@ -318,7 +334,7 @@
                               color: #f1ece6;
                               text-align: center;
                             "
-                            css-class="h3"
+                            class="h4 c-white"
                           >
                             01
                           </td>
@@ -340,7 +356,7 @@
                           color: #171717;
                           margin: 0 0 4px 0;
                         "
-                        css-class="h3"
+                        class="h4 c-ink"
                       >
                         Очищення
                       </div>
@@ -352,7 +368,7 @@
                           color: #171717;
                           margin: 0;
                         "
-                        css-class="t-body"
+                        class="t-body c-ink"
                       >
                         Змийте забруднення, щоб підготувати шкіру до наступних кроків.
                       </div>
@@ -376,6 +392,7 @@
                     border-radius: 12px;
                     border-collapse: separate;
                   "
+                  class="card-section card-border"
                 >
                   <tr>
                     <td
@@ -410,7 +427,7 @@
                               color: #f1ece6;
                               text-align: center;
                             "
-                            css-class="h3"
+                            class="h4 c-white"
                           >
                             02
                           </td>
@@ -432,7 +449,7 @@
                           color: #171717;
                           margin: 0 0 4px 0;
                         "
-                        css-class="h3"
+                        class="h4 c-ink"
                       >
                         Тонізація
                       </div>
@@ -444,7 +461,7 @@
                           color: #171717;
                           margin: 0;
                         "
-                        css-class="t-body"
+                        class="t-body c-ink"
                       >
                         Нанесіть тонер під стан шкіри.
                       </div>
@@ -468,6 +485,7 @@
                     border-radius: 12px;
                     border-collapse: separate;
                   "
+                  class="card-section card-border"
                 >
                   <tr>
                     <td
@@ -502,7 +520,7 @@
                               color: #f1ece6;
                               text-align: center;
                             "
-                            css-class="h3"
+                            class="h4 c-white"
                           >
                             03
                           </td>
@@ -524,7 +542,7 @@
                           color: #171717;
                           margin: 0 0 4px 0;
                         "
-                        css-class="h3"
+                        class="h4 c-ink"
                       >
                         Сироватка
                       </div>
@@ -536,7 +554,7 @@
                           color: #171717;
                           margin: 0;
                         "
-                        css-class="t-body"
+                        class="t-body c-ink"
                       >
                         Розподіліть кілька крапель легкими рухами.
                       </div>
@@ -560,6 +578,7 @@
                     border-radius: 12px;
                     border-collapse: separate;
                   "
+                  class="card-section card-border"
                 >
                   <tr>
                     <td
@@ -594,7 +613,7 @@
                               color: #f1ece6;
                               text-align: center;
                             "
-                            css-class="h3"
+                            class="h4 c-white"
                           >
                             04
                           </td>
@@ -616,7 +635,7 @@
                           color: #171717;
                           margin: 0 0 4px 0;
                         "
-                        css-class="h3"
+                        class="h4 c-ink"
                       >
                         Крем
                       </div>
@@ -628,7 +647,7 @@
                           color: #171717;
                           margin: 0;
                         "
-                        css-class="t-body"
+                        class="t-body c-ink"
                       >
                         Зафіксуйте догляд, щоб шкіра залишалася м'якою та зволоженою.
                       </div>
@@ -647,7 +666,7 @@
           font-size="16px"
           font-weight="400"
           line-height="24px"
-          css-class="t-body"
+          css-class="t-body c-ink"
           font-style="italic"
           padding-top="24px"
           padding-bottom="0"
@@ -657,7 +676,7 @@
       </mj-column>
     </mj-section>
     <!-- Info -->
-    <mj-section padding="0" background-color="#F8F7F4">
+    <mj-section padding="0" background-color="#F8F7F4" css-class="light-section">
       <mj-column width="100%" padding="0">
         <mj-image
           src="../../../assets/banners/nurture-banner-3.png"
@@ -678,7 +697,7 @@
           font-weight="400"
           line-height="38px"
           color="#4B574D"
-          css-class="h3"
+          css-class="h2 c-green"
           padding-top="0"
           padding-bottom="16px"
         >
@@ -691,7 +710,7 @@
           font-weight="400"
           line-height="24px"
           color="#171717"
-          css-class="t-body"
+          css-class="t-body c-ink"
           padding-top="0"
           padding-bottom="16px"
         >
@@ -711,6 +730,7 @@
               border-radius: 8px;
               border-collapse: separate;
             "
+            class="card-section card-border"
           >
             <tr>
               <td
@@ -721,6 +741,7 @@
                   line-height: 24px;
                   color: #171717;
                 "
+                class="t-body c-ink"
               >
                 <strong style="font-weight: 700">Для зволоження:</strong> формули з гіалуроновою кислотою.
               </td>
@@ -741,6 +762,7 @@
               border-radius: 8px;
               border-collapse: separate;
             "
+            class="card-section card-border"
           >
             <tr>
               <td
@@ -751,6 +773,7 @@
                   line-height: 24px;
                   color: #171717;
                 "
+                class="t-body c-ink"
               >
                 <strong style="font-weight: 700">Для заспокоєння:</strong> засоби з центелою.
               </td>
@@ -771,6 +794,7 @@
               border-radius: 8px;
               border-collapse: separate;
             "
+            class="card-section card-border"
           >
             <tr>
               <td
@@ -781,6 +805,7 @@
                   line-height: 24px;
                   color: #171717;
                 "
+                class="t-body c-ink"
               >
                 <strong style="font-weight: 700">Для вирівнювання тону:</strong> варіанти з вітаміном С.
               </td>
@@ -794,7 +819,7 @@
           font-weight="400"
           line-height="17px"
           color="#666666"
-          css-class="t-body-sm"
+          css-class="t-body-sm c-secondary"
           padding-top="16px"
           padding-bottom="0"
         >
@@ -805,7 +830,7 @@
     <!-- CTA -->
     <mj-section
       mj-class="block-box"
-      css-class="block-box"
+      css-class="block-box middle-section"
       background-color="#F1ECE6"
     >
       <mj-column width="100%">
@@ -816,7 +841,7 @@
           font-size="30px"
           font-weight="400"
           line-height="38px"
-          css-class="h2"
+          css-class="h2 c-green"
           padding-top="0"
           padding-bottom="16px"
         >
@@ -830,7 +855,7 @@
           font-size="16px"
           font-weight="400"
           line-height="24px"
-          css-class="t-body"
+          css-class="t-body c-ink"
           padding-top="0"
           padding-bottom="24px"
         >

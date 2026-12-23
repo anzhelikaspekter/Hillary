@@ -7,7 +7,7 @@
     <!-- Hero -->
     <mj-section
       mj-class="block-box"
-      css-class="block-box"
+      css-class="block-box light-section"
       background-color="#F8F7F4"
     >
       <mj-column width="100%">
@@ -29,11 +29,24 @@
           font-size="36px"
           font-weight="400"
           line-height="44px"
-          css-class="h1"
+          css-class="h1 c-green"
           padding-top="0"
           padding-bottom="16px"
         >
-          Маємо для вас дещо особливе
+          <h1
+            style="
+              margin: 0;
+              padding: 0;
+              font-family: Helvetica, Arial, sans-serif;
+              font-size: 36px;
+              font-weight: 400;
+              line-height: 44px;
+              color: #4b574d;
+            "
+            class="h1 c-green"
+          >
+            Маємо для вас дещо особливе
+          </h1>
         </mj-text>
 
         <mj-text
@@ -43,7 +56,7 @@
           font-size="16px"
           font-weight="400"
           line-height="24px"
-          css-class="t-body"
+          css-class="t-body c-ink"
           padding-top="0"
           padding-bottom="16px"
         >
@@ -58,7 +71,7 @@
           font-size="30px"
           font-weight="400"
           line-height="38px"
-          css-class="h2"
+          css-class="h2 c-green"
           padding-top="0"
           padding-bottom="16px"
         >
@@ -91,6 +104,7 @@
                   line-height: 31px;
                   color: #171717;
                 "
+                class="h3 c-ink card-section card-border"
               >
                 Ваш промокод: <strong style="font-weight: 700">CARE10</strong>
               </td>
@@ -112,8 +126,8 @@
           font-size="12px"
           font-weight="400"
           line-height="17px"
-          css-class="t-caption"
-          padding-top="16px"
+          css-class="t-caption c-secondary"
+          padding-top="24px"
           padding-bottom="0"
         >
           Діє 7 днів від моменту отримання листа. Один промокод на перше
@@ -122,7 +136,7 @@
       </mj-column>
     </mj-section>
     <!-- Recommendation  -->
-    <mj-section css-class="card-grid" background-color="#F1ECE6">
+    <mj-section css-class="card-grid middle-section" background-color="#F1ECE6">
       <mj-column width="100%">
         <mj-text
           align="center"
@@ -131,7 +145,7 @@
           font-size="30px"
           font-weight="400"
           line-height="38px"
-          css-class="h2"
+          css-class="h2 c-green"
           padding-top="24px"
           padding-bottom="8px"
         >
@@ -145,7 +159,7 @@
           font-size="16px"
           font-weight="400"
           line-height="25px"
-          css-class="t-body"
+          css-class="t-body c-ink"
           padding-top="0"
           padding-bottom="16px"
         >
@@ -153,7 +167,7 @@
         </mj-text>
       </mj-column>
 
-      <mj-column width="50%" padding="0 4px 4px 8px" css-class="card-col">
+      <mj-column padding="0 4px 4px 8px" css-class="card-col">
         <mj-text padding="0">
           <table
             role="presentation"
@@ -167,6 +181,7 @@
               border-radius: 12px;
               border-collapse: separate;
             "
+            class="card-section card-border"
           >
             <tr>
               <td valign="top" style="padding: 24px">
@@ -207,6 +222,7 @@
                           color: #171717;
                           padding-bottom: 16px;
                         "
+                        class="h4 c-ink"
                       >
                         Hillary Smart Hyaluronic
                       </div>
@@ -218,6 +234,7 @@
                           color: #171717;
                           padding-bottom: 16px;
                         "
+                        class="t-body c-ink"
                       >
                         Зволоження та свіжий вигляд без відчуття стягнутості.
                       </div>
@@ -251,7 +268,7 @@
         </mj-text>
       </mj-column>
 
-      <mj-column width="50%" padding="0 8px 4px 4px">
+      <mj-column padding="0 8px 4px 4px" css-class="card-col">
         <mj-text padding="0">
           <table
             role="presentation"
@@ -265,6 +282,7 @@
               border-radius: 12px;
               border-collapse: separate;
             "
+            class="card-section card-border"
           >
             <tr>
               <td valign="top" style="padding: 24px">
@@ -305,6 +323,7 @@
                           color: #171717;
                           padding-bottom: 16px;
                         "
+                        class="h4 c-ink"
                       >
                         Hillary Multi Niacinamid
                       </div>
@@ -316,6 +335,7 @@
                           color: #171717;
                           padding-bottom: 16px;
                         "
+                        class="t-body c-ink"
                       >
                         Баланс шкіри та менше жирного блиску протягом дня.
                       </div>
@@ -352,7 +372,7 @@
     <!-- CTA -->
     <mj-section
       mj-class="block-box"
-      css-class="block-box"
+      css-class="block-box light-section"
       background-color="#F8F7F4"
     >
       <mj-column width="100%">
@@ -363,7 +383,7 @@
           font-size="30px"
           font-weight="400"
           line-height="38px"
-          css-class="h2"
+          css-class="h2 c-green"
           padding-top="0"
           padding-bottom="16px"
         >
@@ -377,7 +397,7 @@
           font-size="16px"
           font-weight="400"
           line-height="24px"
-          css-class="t-body"
+          css-class="t-body c-ink"
           padding-top="0"
           padding-bottom="24px"
         >

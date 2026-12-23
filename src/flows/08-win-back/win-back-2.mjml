@@ -7,7 +7,7 @@
     <!-- Hero -->
     <mj-section
       mj-class="block-box"
-      css-class="block-box"
+      css-class="block-box light-section"
       background-color="#F8F7F4"
     >
       <mj-column width="100%">
@@ -29,11 +29,24 @@
           font-size="36px"
           font-weight="400"
           line-height="44px"
-          css-class="h1"
+          css-class="h1 c-green"
           padding-top="0"
           padding-bottom="16px"
         >
-          Свіжі набори вже на сайті
+          <h1
+              style="
+                margin: 0;
+                padding: 0;
+                font-family: Helvetica, Arial, sans-serif;
+                font-size: 36px;
+                font-weight: 400;
+                line-height: 44px;
+                color: #4b574d;
+              "
+              class="h1 c-green"
+            >
+              Свіжі набори вже на сайті
+            </h1>
         </mj-text>
 
         <mj-text
@@ -43,11 +56,13 @@
           font-size="16px"
           font-weight="400"
           line-height="24px"
-          css-class="t-body"
+          css-class="t-body c-ink"
           padding-top="0"
           padding-bottom="24px"
         >
-          Анжеліко, якщо давно не заглядали в HiLLARY, є привід зайти. Ми зібрали кілька нових комплексів для шкіри та волосся, які легко вбудовуються у звичний догляд без зайвих кроків.
+          Анжеліко, якщо давно не заглядали в HiLLARY, є привід зайти. Ми
+          зібрали кілька нових комплексів для шкіри та волосся, які легко
+          вбудовуються у звичний догляд без зайвих кроків.
         </mj-text>
 
         <mj-button
@@ -59,7 +74,7 @@
       </mj-column>
     </mj-section>
     <!-- Newest -->
-    <mj-section css-class="card-grid" background-color="#F1ECE6">
+    <mj-section css-class="card-grid middle-section" background-color="#F1ECE6">
       <mj-column width="100%">
         <mj-text
           align="center"
@@ -68,15 +83,15 @@
           font-size="30px"
           font-weight="400"
           line-height="38px"
-          css-class="h2"
+          css-class="h2 c-green"
           padding-top="24px"
-          padding-bottom="16px"
+          padding-bottom="24px"
         >
           Що з'явилося в каталозі
         </mj-text>
       </mj-column>
 
-      <mj-column width="50%" padding="0 4px 4px 8px" css-class="card-col">
+      <mj-column padding="0 4px 4px 8px" css-class="card-col">
         <mj-text padding="0">
           <table
             role="presentation"
@@ -90,6 +105,7 @@
               border-radius: 12px;
               border-collapse: separate;
             "
+            class="card-section card-border"
           >
             <tr>
               <td valign="top" style="padding: 24px">
@@ -114,6 +130,7 @@
                           object-fit: cover;
                           border-radius: 8px;
                         "
+                        class="img-card"
                       />
                     </td>
                   </tr>
@@ -130,6 +147,7 @@
                           color: #171717;
                           padding-bottom: 16px;
                         "
+                        class="h3 c-ink"
                       >
                         Hillary Perfect Hair Microbiome
                       </div>
@@ -142,9 +160,10 @@
                           padding-bottom: 16px;
                           min-height: 84px;
                         "
-                        class="full-text"
+                        class="t-body c-ink full-text"
                       >
-                        Комплекс для шкіри голови та довжини з акцентом на баланс мікробіому.
+                        Комплекс для шкіри голови та довжини з акцентом на
+                        баланс мікробіому.
                       </div>
                     </td>
                   </tr>
@@ -164,6 +183,7 @@
                             display: inline-block;
                             padding-top: 8px;
                           "
+                          class="t-body c-ink"
                           >Переглянути →</a
                         >
                       </mj-text>
@@ -176,7 +196,7 @@
         </mj-text>
       </mj-column>
 
-      <mj-column width="50%" padding="0 8px 4px 4px">
+      <mj-column padding="0 8px 4px 4px" css-class="card-col">
         <mj-text padding="0">
           <table
             role="presentation"
@@ -190,6 +210,7 @@
               border-radius: 12px;
               border-collapse: separate;
             "
+            class="card-section card-border"
           >
             <tr>
               <td valign="top" style="padding: 24px">
@@ -214,6 +235,7 @@
                           object-fit: cover;
                           border-radius: 8px;
                         "
+                        class="img-card"
                       />
                     </td>
                   </tr>
@@ -230,6 +252,7 @@
                           color: #171717;
                           padding-bottom: 16px;
                         "
+                        class="h3 c-ink"
                       >
                         Hillary Perfect Niacinamide Balance
                       </div>
@@ -241,8 +264,10 @@
                           color: #171717;
                           padding-bottom: 16px;
                         "
+                        class="t-body c-ink"
                       >
-                        Формули з ніацинамідом для жирної й комбінованої шкіри, коли треба тримати себум під контролем.
+                        Формули з ніацинамідом для жирної й комбінованої шкіри,
+                        коли треба тримати себум під контролем.
                       </div>
                     </td>
                   </tr>
@@ -262,6 +287,7 @@
                             display: inline-block;
                             padding-top: 8px;
                           "
+                          class="t-body c-ink"
                           >Переглянути →</a
                         >
                       </mj-text>
@@ -274,7 +300,7 @@
         </mj-text>
       </mj-column>
 
-      <mj-column width="50%" padding="4px 4px 0 8px" css-class="card-col">
+      <mj-column padding="0 4px 4px 8px" css-class="card-col">
         <mj-text padding="0">
           <table
             role="presentation"
@@ -288,6 +314,7 @@
               border-radius: 12px;
               border-collapse: separate;
             "
+            class="card-section card-border"
           >
             <tr>
               <td valign="top" style="padding: 24px">
@@ -312,6 +339,7 @@
                           object-fit: cover;
                           border-radius: 8px;
                         "
+                        class="img-card"
                       />
                     </td>
                   </tr>
@@ -328,6 +356,7 @@
                           color: #171717;
                           padding-bottom: 16px;
                         "
+                        class="h3 c-ink"
                       >
                         Hillary Perfect Centella Deep Hydration
                       </div>
@@ -339,8 +368,10 @@
                           color: #171717;
                           padding-bottom: 16px;
                         "
+                        class="t-body c-ink"
                       >
-                        Комплекс із центелою для сухої та нормальної шкіри, яка швидко реагує на сухість і роздратування.
+                        Комплекс із центелою для сухої та нормальної шкіри, яка
+                        швидко реагує на сухість і роздратування.
                       </div>
                     </td>
                   </tr>
@@ -360,6 +391,7 @@
                             display: inline-block;
                             padding-top: 8px;
                           "
+                          class="t-body c-ink"
                           >Переглянути →</a
                         >
                       </mj-text>
@@ -372,7 +404,7 @@
         </mj-text>
       </mj-column>
 
-      <mj-column width="50%" padding="4px 8px 0 4px">
+      <mj-column padding="0 8px 4px 4px" css-class="card-col">
         <mj-text padding="0">
           <table
             role="presentation"
@@ -386,6 +418,7 @@
               border-radius: 12px;
               border-collapse: separate;
             "
+            class="card-section card-border"
           >
             <tr>
               <td valign="top" style="padding: 24px">
@@ -410,6 +443,7 @@
                           object-fit: cover;
                           border-radius: 8px;
                         "
+                        class="img-card"
                       />
                     </td>
                   </tr>
@@ -426,6 +460,7 @@
                           color: #171717;
                           padding-bottom: 16px;
                         "
+                        class="h3 c-ink"
                       >
                         Perfect Salicylic Hair Reset
                       </div>
@@ -436,10 +471,12 @@
                           line-height: 21px;
                           color: #171717;
                           padding-bottom: 16px;
+                          min-height: 109px;
                         "
-                        class="full-text"
+                        class="t-body c-ink full-text"
                       >
-                        Набір для м'якого оновлення шкіри голови та відновлення волосся.
+                        Набір для м'якого оновлення шкіри голови та відновлення
+                        волосся.
                       </div>
                     </td>
                   </tr>
@@ -459,6 +496,7 @@
                             display: inline-block;
                             padding-top: 8px;
                           "
+                          class="t-body c-ink"
                           >Переглянути →</a
                         >
                       </mj-text>
@@ -474,7 +512,7 @@
     <!-- CTA -->
     <mj-section
       mj-class="block-box"
-      css-class="block-box"
+      css-class="block-box light-section"
       background-color="#F8F7F4"
     >
       <mj-column width="100%">
@@ -485,7 +523,7 @@
           font-size="30px"
           font-weight="400"
           line-height="38px"
-          css-class="h2"
+          css-class="h2 c-green"
           padding-top="0"
           padding-bottom="16px"
         >
@@ -499,11 +537,12 @@
           font-size="16px"
           font-weight="400"
           line-height="24px"
-          css-class="t-body"
+          css-class="t-body c-ink"
           padding-top="0"
           padding-bottom="24px"
         >
-          У каталозі є й інші позиції, але простіше прогорнути самій і вибрати те, що зачепить погляд.
+          У каталозі є й інші позиції, але простіше прогорнути самій і вибрати
+          те, що зачепить погляд.
         </mj-text>
 
         <mj-button

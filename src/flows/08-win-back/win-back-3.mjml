@@ -7,7 +7,7 @@
     <!-- Hero -->
     <mj-section
       mj-class="block-box"
-      css-class="block-box"
+      css-class="block-box light-section"
       background-color="#F8F7F4"
     >
       <mj-column width="100%">
@@ -29,11 +29,24 @@
           font-size="36px"
           font-weight="400"
           line-height="44px"
-          css-class="h1"
+          css-class="h1 c-green"
           padding-top="0"
           padding-bottom="16px"
         >
-          Невеликий бонус на повернення
+          <h1
+            style="
+              margin: 0;
+              padding: 0;
+              font-family: Helvetica, Arial, sans-serif;
+              font-size: 36px;
+              font-weight: 400;
+              line-height: 44px;
+              color: #4b574d;
+            "
+            class="h1 c-green"
+          >
+            Невеликий бонус на повернення
+          </h1>
         </mj-text>
 
         <mj-text
@@ -43,11 +56,14 @@
           font-size="16px"
           font-weight="400"
           line-height="24px"
-          css-class="t-body"
+          css-class="t-body c-ink"
           padding-top="0"
-          padding-bottom="8px"
+          padding-bottom="16px"
         >
-          Анжеліко, ми вже двічі нагадували про себе, а ви поки не зазирали. Цього разу залишили привід повернутися без зайвих вступів: знижку та подарунок на наступне замовлення, щоб простіше було поновити улюблені баночки або спробувати щось нове.
+          Анжеліко, ми вже двічі нагадували про себе, а ви поки не зазирали.
+          Цього разу залишили привід повернутися без зайвих вступів: знижку та
+          подарунок на наступне замовлення, щоб простіше було поновити улюблені
+          баночки або спробувати щось нове.
         </mj-text>
 
         <mj-text
@@ -57,15 +73,16 @@
           font-size="24px"
           font-weight="400"
           line-height="31px"
-          css-class="h2"
+          css-class="h3 c-ink"
           padding-top="0"
           padding-bottom="24px"
         >
-          <span style="color: #ea5734">Знижка 15% на наступне замовлення</span><br />
-          <span style="color: #171717">+ подарунок від HILLARY</span><br />
+          <span style="color: #ea5734" class="c-amber">Знижка 15% на наступне замовлення</span
+          ><br />
+          <span style="color: #171717" class="c-ink">+ подарунок від HILLARY</span><br />
           <span
             style="font-size: 14px; line-height: 21px; color: #666666"
-            css-class="t-body-sm"
+            class="t-body-sm c-secondary"
             >До замовлення від 1 500 грн</span
           >
         </mj-text>
@@ -83,6 +100,7 @@
               border-radius: 8px;
               border-collapse: separate;
             "
+            class="card-section card-border"
           >
             <tr>
               <td
@@ -96,6 +114,7 @@
                   line-height: 31px;
                   color: #171717;
                 "
+                class="h3 c-ink"
               >
                 Ваш промокод: <strong style="font-weight: 700">BACK15</strong>
               </td>
@@ -117,16 +136,19 @@
           font-size="12px"
           font-weight="400"
           line-height="17px"
-          css-class="t-caption"
-          padding-top="16px"
+          css-class="t-caption c-secondary"
+          padding-top="24px"
           padding-bottom="0"
         >
-          Промокод спрацює один раз на наступне замовлення протягом 7 календарних днів від моменту отримання листа. Не поєднується з іншими промокодами, накопичувальною знижкою, сертифікатами та акційними позиціями.
+          Промокод спрацює один раз на наступне замовлення протягом 7
+          календарних днів від моменту отримання листа. Не поєднується з іншими
+          промокодами, накопичувальною знижкою, сертифікатами та акційними
+          позиціями.
         </mj-text>
       </mj-column>
     </mj-section>
     <!-- Update -->
-    <mj-section css-class="card-grid" background-color="#F1ECE6">
+    <mj-section css-class="card-grid middle-section" background-color="#F1ECE6">
       <mj-column width="100%">
         <mj-text
           align="center"
@@ -135,7 +157,7 @@
           font-size="30px"
           font-weight="400"
           line-height="38px"
-          css-class="h2"
+          css-class="h2 c-green"
           padding-top="24px"
           padding-bottom="16px"
         >
@@ -149,7 +171,7 @@
           font-size="16px"
           font-weight="400"
           line-height="24px"
-          css-class="t-body"
+          css-class="t-body c-ink"
           padding-top="0"
           padding-bottom="24px"
         >
@@ -157,7 +179,7 @@
         </mj-text>
       </mj-column>
 
-      <mj-column width="50%" padding="0 4px 4px 8px" css-class="card-col">
+      <mj-column padding="0 4px 4px 8px" css-class="card-col">
         <mj-text padding="0">
           <table
             role="presentation"
@@ -171,6 +193,7 @@
               border-radius: 12px;
               border-collapse: separate;
             "
+            class="card-section card-border"
           >
             <tr>
               <td valign="top" style="padding: 24px">
@@ -195,6 +218,7 @@
                           object-fit: cover;
                           border-radius: 8px;
                         "
+                        class="img-card"
                       />
                     </td>
                   </tr>
@@ -211,6 +235,7 @@
                           color: #171717;
                           padding-bottom: 16px;
                         "
+                        class="h3 c-ink"
                       >
                         Hillary Smart Hyaluronic
                       </div>
@@ -223,9 +248,10 @@
                           padding-bottom: 16px;
                           min-height: 109px;
                         "
-                        class="full-text"
+                        class="t-body c-ink full-text"
                       >
-                        Зволожувальна сироватка для щоденного догляду за шкірою обличчя.
+                        Зволожувальна сироватка для щоденного догляду за шкірою
+                        обличчя.
                       </div>
                     </td>
                   </tr>
@@ -240,11 +266,12 @@
                             font-size: 16px;
                             font-weight: 400;
                             line-height: 20px;
-                            color: #324734;
+                            color: #171717;
                             text-decoration: none;
                             display: inline-block;
                             padding-top: 8px;
                           "
+                          class="t-body c-ink"
                           >Замовити знову</a
                         >
                       </mj-text>
@@ -257,7 +284,7 @@
         </mj-text>
       </mj-column>
 
-      <mj-column width="50%" padding="0 8px 4px 4px">
+      <mj-column padding="0 8px 4px 4px" css-class="card-col">
         <mj-text padding="0">
           <table
             role="presentation"
@@ -271,6 +298,7 @@
               border-radius: 12px;
               border-collapse: separate;
             "
+            class="card-section card-border"
           >
             <tr>
               <td valign="top" style="padding: 24px">
@@ -295,6 +323,7 @@
                           object-fit: cover;
                           border-radius: 8px;
                         "
+                        class="img-card"
                       />
                     </td>
                   </tr>
@@ -311,6 +340,7 @@
                           color: #171717;
                           padding-bottom: 16px;
                         "
+                        class="h3 c-ink"
                       >
                         Hillary VitaSun Daily Defense Cream SPF 50+
                       </div>
@@ -322,8 +352,10 @@
                           color: #171717;
                           padding-bottom: 16px;
                         "
+                        class="t-body c-ink"
                       >
-                        Сонцезахисний крем від UVA та UVB променів, який допомагає стримувати фотопошкодження й раннє старіння.
+                        Сонцезахисний крем від UVA та UVB променів, який
+                        допомагає стримувати фотопошкодження й раннє старіння.
                       </div>
                     </td>
                   </tr>
@@ -338,11 +370,12 @@
                             font-size: 16px;
                             font-weight: 400;
                             line-height: 20px;
-                            color: #324734;
+                            color: #171717;
                             text-decoration: none;
                             display: inline-block;
                             padding-top: 8px;
                           "
+                          class="t-body c-ink"
                           >Замовити знову</a
                         >
                       </mj-text>
@@ -358,7 +391,7 @@
     <!-- Propose -->
     <mj-section
       mj-class="block-box"
-      css-class="block-box"
+      css-class="block-box light-section"
       background-color="#F8F7F4"
     >
       <mj-column width="100%">
@@ -369,9 +402,9 @@
           font-size="30px"
           font-weight="400"
           line-height="38px"
-          css-class="h2"
+          css-class="h2 c-green"
           padding-top="0"
-          padding-bottom="16px"
+          padding-bottom="24px"
         >
           Ще один варіант до уваги
         </mj-text>
@@ -383,7 +416,7 @@
             cellspacing="0"
             border="0"
             width="100%"
-            class="card--contain"
+            class="card--contain card-section card-border"
             style="
               background-color: #ffffff;
               border: 1px solid #dedede;
@@ -427,8 +460,10 @@
                     font-weight: 400;
                     line-height: 25px;
                     color: #171717;
-                    margin: 0 0 12px 0;
+                    padding-top: 0;
+                    padding-bottom: 16px;
                   "
+                  class="h4 c-ink"
                 >
                   Hillary Daily Care Complex for Normal &amp; Dry Skin
                 </div>
@@ -438,10 +473,14 @@
                     font-weight: 400;
                     line-height: 21px;
                     color: #171717;
-                    margin: 0 0 8px 0;
+                    padding-top: 0;
+                    padding-bottom: 24px;
                   "
+                  class="t-body-sm c-ink"
                 >
-                  Набір для щоденного догляду за нормальною та сухою шкірою. Добре стає поруч із SPF, коли хочеться готової пари замість окремої позиції.
+                  Набір для щоденного догляду за нормальною та сухою шкірою.
+                  Добре стає поруч із SPF, коли хочеться готової пари замість
+                  окремої позиції.
                 </div>
                 <div>
                   <a
@@ -472,7 +511,7 @@
     <!-- CTA -->
     <mj-section
       mj-class="block-box"
-      css-class="block-box"
+      css-class="block-box middle-section"
       background-color="#F1ECE6"
     >
       <mj-column width="100%">
@@ -483,7 +522,7 @@
           font-size="30px"
           font-weight="400"
           line-height="38px"
-          css-class="h2"
+          css-class="h2 c-green"
           padding-top="0"
           padding-bottom="16px"
         >
@@ -497,7 +536,7 @@
           font-size="16px"
           font-weight="400"
           line-height="24px"
-          css-class="t-body"
+          css-class="t-body c-ink"
           padding-top="0"
           padding-bottom="24px"
         >

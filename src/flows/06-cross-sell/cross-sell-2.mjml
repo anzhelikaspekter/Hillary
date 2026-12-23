@@ -7,7 +7,7 @@
     <!-- Hero -->
     <mj-section
       mj-class="block-box"
-      css-class="block-box hero-section"
+      css-class="block-box light-section"
       background-color="#F8F7F4"
     >
       <mj-column width="100%">
@@ -29,11 +29,24 @@
           font-size="36px"
           font-weight="400"
           line-height="44px"
-          css-class="h1"
+          css-class="h1 c-green"
           padding-top="0"
           padding-bottom="16px"
         >
-          Ще трохи турботи про себе
+          <h1
+            style="
+              margin: 0;
+              padding: 0;
+              font-family: Helvetica, Arial, sans-serif;
+              font-size: 36px;
+              font-weight: 400;
+              line-height: 44px;
+              color: #4b574d;
+            "
+            class="h1 c-green"
+          >
+            Ще трохи турботи про себе
+          </h1>
         </mj-text>
 
         <mj-text
@@ -43,7 +56,7 @@
           font-size="16px"
           font-weight="400"
           line-height="24px"
-          css-class="t-body"
+          css-class="t-body c-ink"
           padding-top="0"
           padding-bottom="24px"
         >
@@ -65,6 +78,7 @@
               border-radius: 12px;
               border-collapse: separate;
             "
+            class="card-section card-border"
           >
             <tr>
               <td style="padding: 24px 24px 16px 24px">
@@ -105,7 +119,7 @@
                     color: #171717;
                     padding-bottom: 4px;
                   "
-                  css-class="h3"
+                  class="h3 c-ink"
                 >
                   Hillary Smart Hyaluronic
                 </div>
@@ -117,7 +131,7 @@
                     color: #666666;
                     padding-bottom: 16px;
                   "
-                  css-class="t-caption"
+                  class="t-caption c-secondary"
                 >
                   Сироватка для обличчя
                 </div>
@@ -130,7 +144,7 @@
                     color: #171717;
                     padding-bottom: 8px;
                   "
-                  css-class="h4"
+                  class="h4 c-ink"
                 >
                   Опис продукту
                 </div>
@@ -142,7 +156,7 @@
                     color: #171717;
                     padding-bottom: 16px;
                   "
-                  css-class="t-body"
+                  class="t-body c-ink"
                 >
                   Гіалуронова сироватка на кожен день.
                 </div>
@@ -155,7 +169,7 @@
                     color: #171717;
                     padding-bottom: 8px;
                   "
-                  css-class="h4"
+                  class="h4 c-ink"
                 >
                   Основні переваги
                 </div>
@@ -167,7 +181,7 @@
                     color: #171717;
                     padding-bottom: 24px;
                   "
-                  css-class="t-body"
+                  class="t-body c-ink"
                 >
                   Зволожує шкіру, додає їй пружності й гладкості без відчуття липкості.
                 </div>
@@ -207,7 +221,7 @@
                               padding-right: 24px;
                               white-space: nowrap;
                             "
-                            css-class="t-body"
+                            class="t-body c-ink"
                           >
                             Ціна
                           </td>
@@ -223,7 +237,7 @@
                                 line-height: 32px;
                                 margin-right: 4px;
                               "
-                              css-class="h3"
+                              class="h3 c-ink"
                             >
                               549
                             </span>
@@ -233,7 +247,7 @@
                                 font-weight: 700;
                                 line-height: 24px;
                               "
-                              css-class="t-body"
+                              class="t-body c-ink"
                             >
                               грн
                             </span>
@@ -282,6 +296,7 @@
               border-radius: 12px;
               border-collapse: separate;
             "
+            class="card-section card-border"
           >
             <tr>
               <td style="padding: 24px 24px 16px 24px">
@@ -322,7 +337,7 @@
                     color: #171717;
                     padding-bottom: 4px;
                   "
-                  css-class="h3"
+                  class="h3 c-ink"
                 >
                   Hillary Corneotherapy Intense Care 5 oil’s
                 </div>
@@ -334,7 +349,7 @@
                     color: #666666;
                     padding-bottom: 16px;
                   "
-                  css-class="t-caption"
+                  class="t-caption c-secondary"
                 >
                   Крем для обличчя
                 </div>
@@ -347,7 +362,7 @@
                     color: #171717;
                     padding-bottom: 8px;
                   "
-                  css-class="h4"
+                  class="h4 c-ink"
                 >
                   Опис продукту
                 </div>
@@ -359,7 +374,7 @@
                     color: #171717;
                     padding-bottom: 16px;
                   "
-                  css-class="t-body"
+                  class="t-body c-ink"
                 >
                   Крем із комплексом олій для живлення та пом'якшення.
                 </div>
@@ -372,7 +387,7 @@
                     color: #171717;
                     padding-bottom: 8px;
                   "
-                  css-class="h4"
+                  class="h4 c-ink"
                 >
                   Основні переваги
                 </div>
@@ -384,7 +399,7 @@
                     color: #171717;
                     padding-bottom: 24px;
                   "
-                  css-class="t-body"
+                  class="t-body c-ink"
                 >
                   Прибирає відчуття сухості, заспокоює та захищає шкіру від вітру й перепадів температури.
                 </div>
@@ -424,7 +439,7 @@
                               padding-right: 24px;
                               white-space: nowrap;
                             "
-                            css-class="t-body"
+                            class="t-body c-ink"
                           >
                             Ціна
                           </td>
@@ -440,7 +455,7 @@
                                 line-height: 32px;
                                 margin-right: 4px;
                               "
-                              css-class="h3"
+                              class="h3 c-ink"
                             >
                               699
                             </span>
@@ -450,7 +465,7 @@
                                 font-weight: 700;
                                 line-height: 24px;
                               "
-                              css-class="t-body"
+                              class="t-body c-ink"
                             >
                               грн
                             </span>
@@ -504,7 +519,7 @@
     <!-- CTA -->
     <mj-section
       mj-class="block-box"
-      css-class="block-box"
+      css-class="block-box light-section"
       background-color="#F8F7F4"
     >
       <mj-column width="100%">
@@ -515,7 +530,7 @@
           font-size="30px"
           font-weight="400"
           line-height="38px"
-          css-class="h2"
+          css-class="h2 c-green"
           padding-top="0"
           padding-bottom="16px"
         >
@@ -529,7 +544,7 @@
           font-size="16px"
           font-weight="400"
           line-height="24px"
-          css-class="t-body"
+          css-class="t-body c-ink"
           padding-top="0"
           padding-bottom="24px"
         >

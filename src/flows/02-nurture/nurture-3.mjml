@@ -7,7 +7,7 @@
     <!-- Hero -->
     <mj-section
       mj-class="block-box"
-      css-class="block-box"
+      css-class="block-box light-section"
       background-color="#F8F7F4"
     >
       <mj-column width="100%">
@@ -29,11 +29,24 @@
           font-size="36px"
           font-weight="400"
           line-height="44px"
-          css-class="h1"
+          css-class="h1 c-green"
           padding-top="0"
           padding-bottom="16px"
         >
-          Улюблені засоби наших покупців
+          <h1
+            style="
+              margin: 0;
+              padding: 0;
+              font-family: Helvetica, Arial, sans-serif;
+              font-size: 36px;
+              font-weight: 400;
+              line-height: 44px;
+              color: #4b574d;
+            "
+            class="h1 c-green"
+          >
+            Улюблені засоби наших покупців
+          </h1>
         </mj-text>
 
         <mj-text
@@ -43,16 +56,17 @@
           font-size="16px"
           font-weight="400"
           line-height="24px"
-          css-class="t-body"
+          css-class="t-body c-ink"
           padding-top="0"
           padding-bottom="0"
         >
-          Подивіться на продукти, які частіше за інші обирають, радять знайомим і залишають у базовій схемі.
+          Подивіться на продукти, які частіше за інші обирають, радять знайомим
+          і залишають у базовій схемі.
         </mj-text>
       </mj-column>
     </mj-section>
     <!-- Bestsellers -->
-    <mj-section css-class="card-grid" background-color="#F1ECE6">
+    <mj-section css-class="card-grid middle-section" background-color="#F1ECE6">
       <mj-column width="100%">
         <mj-text
           mj-class="block-box"
@@ -62,7 +76,7 @@
           font-size="30px"
           font-weight="400"
           line-height="38px"
-          css-class="h2 block-box"
+          css-class="h2 block-box c-green"
           padding-bottom="8px"
         >
           Бестселери HiLLARY
@@ -75,7 +89,7 @@
           font-size="16px"
           font-weight="400"
           line-height="25px"
-          css-class="t-body"
+          css-class="t-body c-ink"
           padding-top="0"
           padding-bottom="24px"
         >
@@ -98,7 +112,7 @@
         />
       </mj-column>
 
-      <mj-column width="50%" padding="8px" css-class="card-col">
+      <mj-column padding="8px" css-class="card-col">
         <mj-text padding="0">
           <table
             role="presentation"
@@ -113,6 +127,7 @@
               border-collapse: separate;
               overflow: hidden;
             "
+            class="card-section card-border"
           >
             <tr>
               <td style="padding: 0; font-size: 0; line-height: 0">
@@ -144,6 +159,7 @@
                     color: #171717;
                     padding-bottom: 8px;
                   "
+                  class="h4 c-ink"
                 >
                   Hillary Smart Hyaluronic
                 </div>
@@ -153,10 +169,8 @@
                     font-weight: 400;
                     line-height: 21px;
                     color: #171717;
-                    height: auto;
-                    min-height: 63px;
                   "
-                  class="full-text"
+                  class="t-body c-ink"
                 >
                   Для зволоження та відчуття комфорту шкіри.
                 </div>
@@ -166,7 +180,7 @@
         </mj-text>
       </mj-column>
 
-      <mj-column width="50%" padding="8px" css-class="card-col">
+      <mj-column padding="8px" css-class="card-col">
         <mj-text padding="0">
           <table
             role="presentation"
@@ -181,6 +195,7 @@
               border-collapse: separate;
               overflow: hidden;
             "
+            class="card-section card-border"
           >
             <tr>
               <td style="padding: 0; font-size: 0; line-height: 0">
@@ -212,6 +227,7 @@
                     color: #171717;
                     padding-bottom: 8px;
                   "
+                  class="h3 c-ink"
                 >
                   Hillary Multi Niacinamid
                 </div>
@@ -221,8 +237,8 @@
                     font-weight: 400;
                     line-height: 21px;
                     color: #171717;
-                    height: auto;
                   "
+                  class="t-body c-ink"
                 >
                   Для контролю жирного блиску та догляду за проблемною шкірою.
                 </div>
@@ -244,7 +260,7 @@
     <!-- Reviews -->
     <mj-section
       mj-class="block-box"
-      css-class="block-box"
+      css-class="block-box light-section"
       background-color="#F8F7F4"
     >
       <mj-column width="100%">
@@ -255,7 +271,7 @@
           font-size="30px"
           font-weight="400"
           line-height="38px"
-          css-class="h2"
+          css-class="h2 c-green"
           padding-top="0"
           padding-bottom="8px"
         >
@@ -269,7 +285,7 @@
           font-size="16px"
           font-weight="400"
           line-height="24px"
-          css-class="t-body"
+          css-class="t-body c-ink"
           padding-top="0"
           padding-bottom="24px"
         >
@@ -278,243 +294,247 @@
 
         <mj-text padding="0">
           <table
-                role="presentation"
-                cellpadding="0"
-                cellspacing="0"
-                border="0"
-                width="100%"
-              >
-                <tr>
-                  <td style="padding-bottom: 8px">
-                    <table
-                      role="presentation"
-                      cellpadding="0"
-                      cellspacing="0"
-                      border="0"
-                      width="100%"
-                      style="
-                        background-color: #ffffff;
-                        border: 1px solid #dedede;
-                        border-radius: 8px;
-                        border-collapse: separate;
-                      "
-                    >
-                      <tr>
-                        <td style="padding: 16px">
-                          <table
-                            role="presentation"
-                            cellpadding="0"
-                            cellspacing="0"
-                            border="0"
-                            width="100%"
-                            style="margin-bottom: 16px"
+            role="presentation"
+            cellpadding="0"
+            cellspacing="0"
+            border="0"
+            width="100%"
+          >
+            <tr>
+              <td style="padding-bottom: 8px">
+                <table
+                  role="presentation"
+                  cellpadding="0"
+                  cellspacing="0"
+                  border="0"
+                  width="100%"
+                  style="
+                    background-color: #ffffff;
+                    border: 1px solid #dedede;
+                    border-radius: 8px;
+                    border-collapse: separate;
+                  "
+                  class="card-section card-border"
+                >
+                  <tr>
+                    <td style="padding: 16px">
+                      <table
+                        role="presentation"
+                        cellpadding="0"
+                        cellspacing="0"
+                        border="0"
+                        width="100%"
+                        style="margin-bottom: 16px"
+                      >
+                        <tr>
+                          <td
+                            valign="middle"
+                            width="50"
+                            style="width: 50px; padding-right: 16px"
                           >
-                            <tr>
-                              <td
-                                valign="middle"
-                                width="50"
-                                style="width: 50px; padding-right: 16px"
-                              >
-                                <img
-                                  src="../../../assets/products/nurture-product-5.png"
-                                  alt="Мініатюра Hillary Smart Hyaluronic"
-                                  width="50"
-                                  height="50"
-                                  style="
-                                    display: block;
-                                    width: 50px;
-                                    height: 50px;
-                                    object-fit: cover;
-                                    border: 1px solid #dedede;
-                                    border-radius: 8px;
-                                  "
-                                />
-                              </td>
-                              <td
-                                valign="middle"
-                                style="
-                                  font-family: Helvetica, Arial, sans-serif;
-                                "
-                              >
-                                <div
-                                  style="
-                                    font-size: 18px;
-                                    font-weight: 400;
-                                    line-height: 25px;
-                                    color: #171717;
-                                    padding-bottom: 4px;
-                                  "
-                                >
-                                  Hillary Smart Hyaluronic
-                                </div>
-                                <div
-                                  aria-label="5 з 5"
-                                  style="
-                                    font-size: 16px;
-                                    line-height: 24px;
-                                    letter-spacing: 2px;
-                                    color: #ea5734;
-                                  "
-                                  class="t-body"
-                                >
-                                  &#9733;&#9733;&#9733;&#9733;&#9733;
-                                </div>
-                              </td>
-                            </tr>
-                          </table>
+                            <img
+                              src="../../../assets/products/nurture-product-5.png"
+                              alt="Мініатюра Hillary Smart Hyaluronic"
+                              width="50"
+                              height="50"
+                              style="
+                                display: block;
+                                width: 50px;
+                                height: 50px;
+                                object-fit: cover;
+                                border: 1px solid #dedede;
+                                border-radius: 8px;
+                              "
+                            />
+                          </td>
+                          <td
+                            valign="middle"
+                            style="font-family: Helvetica, Arial, sans-serif"
+                          >
+                            <div
+                              style="
+                                font-size: 18px;
+                                font-weight: 400;
+                                line-height: 25px;
+                                color: #171717;
+                                padding-bottom: 4px;
+                              "
+                              class="h4 c-ink"
+                            >
+                              Hillary Smart Hyaluronic
+                            </div>
+                            <div
+                              aria-label="5 з 5"
+                              style="
+                                font-size: 16px;
+                                line-height: 24px;
+                                letter-spacing: 2px;
+                                color: #ea5734;
+                              "
+                              class="t-body c-amber"
+                            >
+                              &#9733;&#9733;&#9733;&#9733;&#9733;
+                            </div>
+                          </td>
+                        </tr>
+                      </table>
 
-                          <div
-                            style="
-                              font-family: Helvetica, Arial, sans-serif;
-                              font-size: 16px;
-                              font-style: italic;
-                              font-weight: 400;
-                              line-height: 24px;
-                              color: #171717;
-                              padding-top: 0;
-                              padding-bottom: 8px;
-                            "
-                            class="t-body"
-                          >
-                            &laquo;Користуюся вже тиждень і бачу помітну різницю: шкіра стала свіжою та сяючою. Дуже класна сироватка&raquo;
-                          </div>
-                          <div
-                            style="
-                              font-family: Helvetica, Arial, sans-serif;
-                              font-size: 12px;
-                              font-weight: 400;
-                              line-height: 17px;
-                              color: #ea5734;
-                            "
-                            class="t-caption"
-                          >
-                            Марія Дребот
-                          </div>
-                        </td>
-                      </tr>
-                    </table>
-                  </td>
-                </tr>
+                      <div
+                        style="
+                          font-family: Helvetica, Arial, sans-serif;
+                          font-size: 16px;
+                          font-style: italic;
+                          font-weight: 400;
+                          line-height: 24px;
+                          color: #171717;
+                          padding-top: 0;
+                          padding-bottom: 8px;
+                        "
+                        class="t-body c-ink"
+                      >
+                        &laquo;Користуюся вже тиждень і бачу помітну різницю:
+                        шкіра стала свіжою та сяючою. Дуже класна
+                        сироватка&raquo;
+                      </div>
+                      <div
+                        style="
+                          font-family: Helvetica, Arial, sans-serif;
+                          font-size: 12px;
+                          font-weight: 400;
+                          line-height: 17px;
+                          color: #ea5734;
+                        "
+                        class="t-caption c-amber"
+                      >
+                        Марія Дребот
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
 
-                <tr>
-                  <td>
-                    <table
-                      role="presentation"
-                      cellpadding="0"
-                      cellspacing="0"
-                      border="0"
-                      width="100%"
-                      style="
-                        background-color: #ffffff;
-                        border: 1px solid #dedede;
-                        border-radius: 8px;
-                        border-collapse: separate;
-                      "
-                    >
-                      <tr>
-                        <td style="padding: 16px">
-                          <table
-                            role="presentation"
-                            cellpadding="0"
-                            cellspacing="0"
-                            border="0"
-                            width="100%"
-                            style="margin-bottom: 16px"
+            <tr>
+              <td>
+                <table
+                  role="presentation"
+                  cellpadding="0"
+                  cellspacing="0"
+                  border="0"
+                  width="100%"
+                  style="
+                    background-color: #ffffff;
+                    border: 1px solid #dedede;
+                    border-radius: 8px;
+                    border-collapse: separate;
+                  "
+                  class="card-section card-border"
+                >
+                  <tr>
+                    <td style="padding: 16px">
+                      <table
+                        role="presentation"
+                        cellpadding="0"
+                        cellspacing="0"
+                        border="0"
+                        width="100%"
+                        style="margin-bottom: 16px"
+                      >
+                        <tr>
+                          <td
+                            valign="middle"
+                            width="50"
+                            style="width: 50px; padding-right: 16px"
                           >
-                            <tr>
-                              <td
-                                valign="middle"
-                                width="50"
-                                style="width: 50px; padding-right: 16px"
-                              >
-                                <img
-                                  src="../../../assets/products/nurture-product-6.png"
-                                  alt="Мініатюра Hillary Multi Niacinamid"
-                                  width="50"
-                                  height="50"
-                                  style="
-                                    display: block;
-                                    width: 50px;
-                                    height: 50px;
-                                    object-fit: cover;
-                                    border: 1px solid #dedede;
-                                    border-radius: 8px;
-                                  "
-                                />
-                              </td>
-                              <td
-                                valign="middle"
-                                style="
-                                  font-family: Helvetica, Arial, sans-serif;
-                                "
-                              >
-                                <div
-                                  style="
-                                    font-size: 18px;
-                                    font-weight: 400;
-                                    line-height: 25px;
-                                    color: #171717;
-                                    padding-bottom: 4px;
-                                  "
-                                >
-                                  Hillary Multi Niacinamid
-                                </div>
-                                <div
-                                  aria-label="5 з 5"
-                                  style="
-                                    font-size: 16px;
-                                    line-height: 24px;
-                                    letter-spacing: 2px;
-                                    color: #ea5734;
-                                  "
-                                  class="t-body"
-                                >
-                                  &#9733;&#9733;&#9733;&#9733;&#9733;
-                                </div>
-                              </td>
-                            </tr>
-                          </table>
+                            <img
+                              src="../../../assets/products/nurture-product-6.png"
+                              alt="Мініатюра Hillary Multi Niacinamid"
+                              width="50"
+                              height="50"
+                              style="
+                                display: block;
+                                width: 50px;
+                                height: 50px;
+                                object-fit: cover;
+                                border: 1px solid #dedede;
+                                border-radius: 8px;
+                              "
+                            />
+                          </td>
+                          <td
+                            valign="middle"
+                            style="font-family: Helvetica, Arial, sans-serif"
+                          >
+                            <div
+                              style="
+                                font-size: 18px;
+                                font-weight: 400;
+                                line-height: 25px;
+                                color: #171717;
+                                padding-bottom: 4px;
+                              "
+                              class="h4 c-ink"
+                            >
+                              Hillary Multi Niacinamid
+                            </div>
+                            <div
+                              aria-label="5 з 5"
+                              style="
+                                font-size: 16px;
+                                line-height: 24px;
+                                letter-spacing: 2px;
+                                color: #ea5734;
+                              "
+                              class="t-body c-amber"
+                            >
+                              &#9733;&#9733;&#9733;&#9733;&#9733;
+                            </div>
+                          </td>
+                        </tr>
+                      </table>
 
-                          <div
-                            style="
-                              font-family: Helvetica, Arial, sans-serif;
-                              font-size: 16px;
-                              font-style: italic;
-                              font-weight: 400;
-                              line-height: 24px;
-                              color: #171717;
-                              padding-top: 0;
-                              padding-bottom: 8px;
-                            "
-                            class="t-body"
-                          >
-                            &laquo;Сироватка дуже сподобалася. Легка текстура, швидко вбирається, не залишає липкості. Шкіра стала більш гладенькою та доглянутою&raquo;.
-                          </div>
-                          <div
-                            style="
-                              font-family: Helvetica, Arial, sans-serif;
-                              font-size: 12px;
-                              font-weight: 400;
-                              line-height: 17px;
-                              color: #ea5734;
-                            "
-                            class="t-caption"
-                          >
-                            Людмила
-                          </div>
-                        </td>
-                      </tr>
-                    </table>
-                  </td>
-                </tr>
-              </table>
+                      <div
+                        style="
+                          font-family: Helvetica, Arial, sans-serif;
+                          font-size: 16px;
+                          font-style: italic;
+                          font-weight: 400;
+                          line-height: 24px;
+                          color: #171717;
+                          padding-top: 0;
+                          padding-bottom: 8px;
+                        "
+                        class="t-body c-ink"
+                      >
+                        &laquo;Сироватка дуже сподобалася. Легка текстура,
+                        швидко вбирається, не залишає липкості. Шкіра стала
+                        більш гладенькою та доглянутою&raquo;.
+                      </div>
+                      <div
+                        style="
+                          font-family: Helvetica, Arial, sans-serif;
+                          font-size: 12px;
+                          font-weight: 400;
+                          line-height: 17px;
+                          color: #ea5734;
+                        "
+                        class="t-caption c-amber"
+                      >
+                        Людмила
+                      </div>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
         </mj-text>
       </mj-column>
     </mj-section>
     <!-- CTA -->
     <mj-section
       mj-class="block-box"
-      css-class="block-box"
+      css-class="block-box middle-section"
       background-color="#F1ECE6"
     >
       <mj-column width="100%">
@@ -525,7 +545,7 @@
           font-size="30px"
           font-weight="400"
           line-height="38px"
-          css-class="h1"
+          css-class="h2 c-green"
           padding-top="0"
           padding-bottom="16px"
         >
@@ -539,11 +559,12 @@
           font-size="16px"
           font-weight="400"
           line-height="24px"
-          css-class="t-body"
+          css-class="t-body c-ink"
           padding-top="0"
           padding-bottom="24px"
         >
-          Перегляньте популярні позиції HiLLARY та підберіть формулу під свої задачі.
+          Перегляньте популярні позиції HiLLARY та підберіть формулу під свої
+          задачі.
         </mj-text>
 
         <mj-button

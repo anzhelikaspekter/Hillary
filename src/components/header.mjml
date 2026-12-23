@@ -1,12 +1,23 @@
-<mj-section background-color="#F8F7F4" padding="24px 16px" css-class="m-px-16">
+<mj-section background-color="#F8F7F4" padding="24px 8px" css-class="header-section">
   <mj-column>
-    <mj-image
-      src="../../../assets/icons/logo-hillary.png"
-      href="#"
-      alt="HiLLARY Cosmetics"
-      width="120px"
-      align="center"
-      padding="0"
-    />
+    <mj-raw>
+      <tr>
+        <td align="center" style="padding: 0; text-align: center;">
+          <div class="logo-dark-wrap" style="display: block;">
+            <a
+              href="https://hillary.ua/?utm_content=header_logo"
+              style="display: inline-block; text-decoration: none;"
+            >
+              <img
+                src="../../../assets/icons/logo-hillary.png"
+                alt="HiLLARY Cosmetics"
+                width="188"
+                style="display: block; width: 188px; height: auto; border: 0; margin: 0 auto;"
+              />
+            </a>
+          </div>
+        </td>
+      </tr>
+    </mj-raw>
   </mj-column>
 </mj-section>
